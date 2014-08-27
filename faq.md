@@ -19,5 +19,5 @@ With Shaarli:
 
 ## What does Shaarli mean ?
 
-Shaarli is for **shaar**ing your **li**nk.
+Shaarli is for shaaring your links.
 
