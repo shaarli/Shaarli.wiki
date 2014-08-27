@@ -252,6 +252,7 @@ Here is the directory structure of Shaarli and the purpose of the different file
         log.txt : login/IPban log.
     cache/ : Directory containing the thumbnails cache. This directory is automatically created. You can erase it anytime you want.
     tmp/ : Temporary directory for compiled RainTPL templates. This directory is automatically created. You can erase it anytime you want.
+```
 
 ## Why not use a real database ? Files are slow !
 
