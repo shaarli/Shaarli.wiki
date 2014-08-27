@@ -2,7 +2,7 @@
 
 # Basic Usage
 
-## Add the sharing button (bookmarklet ) to your browser
+## Add the sharing button (bookmarklet) to your browser
 
  * Rendez vous sur votre Shaarli et connectez vous (bouton `Login`)
  * Allez dans le menu `Tools` dans la barre supérieure
