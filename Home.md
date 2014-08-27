@@ -267,4 +267,6 @@ The data file is only 3.7 Mb. It's read 99% of the time, and is probably already
  * filtered picture wall
  * add doc about feeds
  * add example screenshots (mediacru.sh is a good host)
+ * add developer documentation (storage architecture, classes and functions, security handling, ...)
+
 ...
