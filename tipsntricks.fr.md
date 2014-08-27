@@ -1,4 +1,4 @@
-# Tips & Tricks
+# Divers
 
 ### Personnalisation du thème
  * Vous pouvez modifiant l'apparence de votre Shaarli en entrant des règles CSS dans le fichier inc/user.css
