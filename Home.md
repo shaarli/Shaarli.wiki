@@ -1,13 +1,4 @@
-## Shaarli - Documentation
-### English
- * [FAQ](faq)
-
-### Français
-
- * [Utilisation](usage.fr)
- * [Divers](tipsntricks.fr)
-
-#Utilisation de Shaarli
+# Usage
 ## Ajout du bouton de partage (bookmarklet "Shaare link") à votre navigateur
 
  * Rendez vous sur votre Shaarli et connectez vous (bouton `Login`)
