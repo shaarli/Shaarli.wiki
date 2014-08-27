@@ -9,6 +9,8 @@
  * Voilà! Votre lien est partagé (vous pouvez bien sûr l'éditer avec le bouton d'édition)
 
 
+_This bookmarklet button in compatible with Firefox, Opera, Chrome and Safari. Under Opera, you can't drag'n drop the button: You have to right-click on it and add a bookmark to your personal toolbar. _
+
 #Autres exemples d'utilisation
 ##Utiliser Shaarli comme blog minimaliste (ou pour la prise de notes)
  * Rendez vous sur votre Shaarli et connectez vous (bouton `Login``)
