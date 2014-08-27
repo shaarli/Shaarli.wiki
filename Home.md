@@ -1,29 +1,46 @@
 # Shaarli wiki
-# Usage Examples
-Shaarli can be used:
 
- * to share, comment and save interesting links and news
- * to bookmark useful/frequent personal links (as private links) and share them between computers
- * as a minimal blog/microblog/writing platform (no character limit)
- * as a read-it-later list (for example items tagged `readlater`)
- * to draft and save articles/ideas
- * to keep code snippets
- * to keep notes and documentation
- * as a shared clipboard between machines
- * as a todo list
- * to store playlists (e.g. with the `music` or `video` tags)
- * to keep extracts/comments from webpages that may disappear
- * to keep track of ongoing discussions (for example items tagged `discussion`)
- * [to feed RSS aggregators](http://shaarli.chassegnouf.net/?9Efeiw) (planets) with specific tags
- * to feed other social networks, blogs... using RSS feeds and external services (dlvr.it, ifttt.com ...)
+<!-- MarkdownTOC depth=6 -->
+
+- Basic Usage
+    - Add the saring button ("Shaare link" bookmarklet ) to your browser
+    - Utilisation du bouton de partage
+    - Autres exemples d'utilisation
+        - tiliser Shaarli comme blog minimaliste (ou pour la prise de notes)
+- Usage Examples
+- Configuration
+    - Changing theme
+- Backup
+- I forgot my password !
+- Login bruteforce protection
+- Notes
+    - Exporting from Diigo
+    - Hosting problems
+    - Dates are not properly formatted
+    - My session expires ! I can't stay logged in
+    - pubsubhubbub support
+- Related software
+- Other links
+- FAQ
+    - Why did you create Shaarli ?
+    - Why use Shaarli and not Delicious/Diigo ?
+    - What does Shaarli mean ?
+- Technical details
+    - Directory structure
+    - Why not use a real database ? Files are slow !
+
+<!-- /MarkdownTOC -->
+
+
+
 
 # Basic Usage
 
-## Ajout du bouton de partage (bookmarklet "Shaare link") à votre navigateur
+## Add the saring button ("Shaare link" bookmarklet ) to your browser
 
  * Rendez vous sur votre Shaarli et connectez vous (bouton `Login`)
  * Allez dans le menu `Tools` dans la barre supérieure
- * Glissez  le bouton `Shaare link` dans la barre de marque-pages de votre  navigateur (ou faites un clic droit sur le bouton et choisissez  `Marque-page sur ce lien`)
+ * Glissez  le bouton `Shaare link` dans la barre de marque-pages de votre  navigateur
 
 
 
@@ -49,6 +66,24 @@ _This bookmarklet button in compatible with Firefox, Opera, Chrome and Safari. U
  * Voilà!  Votre article est publié (en mode privé pour les notes personnelles) et  vous pouvez y accéder depuis le permalien.
 
 
+
+# Usage Examples
+Shaarli can be used:
+
+ * to share, comment and save interesting links and news
+ * to bookmark useful/frequent personal links (as private links) and share them between computers
+ * as a minimal blog/microblog/writing platform (no character limit)
+ * as a read-it-later list (for example items tagged `readlater`)
+ * to draft and save articles/ideas
+ * to keep code snippets
+ * to keep notes and documentation
+ * as a shared clipboard between machines
+ * as a todo list
+ * to store playlists (e.g. with the `music` or `video` tags)
+ * to keep extracts/comments from webpages that may disappear
+ * to keep track of ongoing discussions (for example items tagged `discussion`)
+ * [to feed RSS aggregators](http://shaarli.chassegnouf.net/?9Efeiw) (planets) with specific tags
+ * to feed other social networks, blogs... using RSS feeds and external services (dlvr.it, ifttt.com ...)
 
 
 # Configuration
@@ -120,7 +155,7 @@ If you export your bookmark from Diigo, make sure you use the Delicious export, 
 
 
 
-### Hosting
+### Hosting problems
  * On **free.fr** : Please note that free uses php 5.1 and thus you will not have autocomplete in tag editing.  Don't forget to create a `sessions` directory at the root of your webspace. Change the file extension to `.php5` or create a `.htaccess` file in the directory where Shaarli is located containing:
 
 ```
@@ -175,7 +210,7 @@ Download [publisher.php](https://pubsubhubbub.googlecode.com/git/publisher_clien
  * [shaarli package](https://packages.debian.org/jessie/shaarli) in Debian
 
 
-### Other links
+# Other links
  * [Liens en vrac de sebsauvage](http://sebsauvage.net/links/) - the original Shaarli
  * [A large list of shaarlis](http://porneia.free.fr/pub/links/ou-est-shaarli.html)
  * [Adieu Delicious, Diigo et StumbleUpon. Salut Shaarli ! - sebsauvage.net](http://sebsauvage.net/rhaa/index.php?2011/09/16/09/29/58-adieu-delicious-diigo-et-stumbleupon-salut-shaarli-) (fr) _16/09/2011_
