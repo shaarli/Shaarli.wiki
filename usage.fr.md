@@ -23,3 +23,9 @@ _This bookmarklet button in compatible with Firefox, Opera, Chrome and Safari. U
  * Pour  partager seulement un texte (non lié à une URL), n'entrez aucune  adresse dans le champ de saisie et validez (`Add Link`)
  * Choisissez  un titre et écrivez votre article ou votre note dans la case  description, entrez quelques tags et cochez la case Privé (`Private`) si  besoin, puis validez (`Save`)
  * Voilà!  Votre article est publié (en mode privé pour les notes personnelles) et  vous pouvez y accéder depuis le permalien.
+
+# Backup
+You have two ways of backing up your database:
+* Backup the file `data/datastore.php` (by FTP or SSH). Restore by putting the file back in place.
+* Export your links (Menu `Tools` > `Export`). Restore by using the `Import` feature.
+
