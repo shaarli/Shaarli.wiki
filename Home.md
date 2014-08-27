@@ -1,4 +1,8 @@
-Welcome to the Shaarli wiki!
+## Shaarli - Documentation
+### English
 
- * [Usage \[fr\]](usage.fr)
- * [Tips & Tricks](tipsntricks)
+### Français
+
+ * [Utilisation](usage.fr)
+ * [Divers](tipsntricks.fr)
+
