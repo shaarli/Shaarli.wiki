@@ -263,7 +263,7 @@ It's not slow at all, is it ? And don't forget the database contains more than 1
 
 The data file is only 3.7 Mb. It's read 99% of the time, and is probably already in the operation system disk cache. So generating a page involves no I/O at all most of the time.
 
-# TODO
+# Wiki - TODO
  * Translate (new page can be called Home.fr, Home.es ...) and linked from Home
  * add doc about filtered feeds
  * filtered picture wall
