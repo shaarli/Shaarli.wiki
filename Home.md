@@ -1,3 +1,4 @@
+# Shaarli wiki
 # Usage Examples
 Shaarli can be used:
 
