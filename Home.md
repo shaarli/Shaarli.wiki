@@ -1,4 +1,6 @@
+
 # Usage
+
 ## Ajout du bouton de partage (bookmarklet "Shaare link") à votre navigateur
 
  * Rendez vous sur votre Shaarli et connectez vous (bouton `Login`)
@@ -6,7 +8,9 @@
  * Glissez  le bouton `Shaare link` dans la barre de marque-pages de votre  navigateur (ou faites un clic droit sur le bouton et choisissez  `Marque-page sur ce lien`)
 
 
+
 ## Utilisation du bouton de partage
+
  * Lorsque vous êtes sur une page que vous souhaitez partager avec Shaarli, cliquez sur le bookmarklet que vous venez d'ajouter.
  * Une  fenêtre s'ouvre, cliquez sur `Save`.
  * **Voilà! Votre lien est partagé.**
@@ -16,24 +20,21 @@
 
 _This bookmarklet button in compatible with Firefox, Opera, Chrome and Safari. Under Opera, you can't drag'n drop the button: You have to right-click on it and add a bookmark to your personal toolbar._
 
-#Autres exemples d'utilisation
-##Utiliser Shaarli comme blog minimaliste (ou pour la prise de notes)
+## Autres exemples d'utilisation
+
+###Utiliser Shaarli comme blog minimaliste (ou pour la prise de notes)
+
  * Rendez vous sur votre Shaarli et connectez vous (bouton `Login``)
  * Cliquez sur le bouton pour ajouetr un lien (`Add Link`)
  * Pour  partager seulement un texte (non lié à une URL), n'entrez aucune  adresse dans le champ de saisie et validez (`Add Link`)
  * Choisissez  un titre et écrivez votre article ou votre note dans la case  description, entrez quelques tags et cochez la case Privé (`Private`) si  besoin, puis validez (`Save`)
  * Voilà!  Votre article est publié (en mode privé pour les notes personnelles) et  vous pouvez y accéder depuis le permalien.
 
-# Backup
-You have two ways of backing up your database:
-* Backup the file `data/datastore.php` (by FTP or SSH). Restore by putting the file back in place.
-* Export your links (Menu `Tools` > `Export`). Restore by using the `Import` feature.
 
 
 
-# Divers
+# Configuration
 
-### Configuration
 To change the configuration, create the file `data/options.php`, example: 
 ```
     <?php
@@ -60,16 +61,40 @@ To change the configuration, create the file `data/options.php`, example:
  *   `UPDATECHECK_INTERVAL (86400)` : Delay between new Shaarli version check. 86400 seconds = 24 hours. Note that if you do not login for a week, Shaarli will not check for new version for a week.
 
 
-
-### Personnalisation du thème
+## Changing theme
  * Vous pouvez modifiant l'apparence de votre Shaarli en entrant des règles CSS dans le fichier inc/user.css
  * Ne modifiez pas le fichier inc/shaarli.css, il sera écrasé si vous effectuez une mise à jour de Shaarli
  * Des thèmes pour shaarli sont disponibles sur https://github.com/nodiscc/shaarli-themes
 
-### I forgot my password !
+
+
+# Backup
+
+You have two ways of backing up your database:
+* Backup the file `data/datastore.php` (by FTP or SSH). Restore by putting the file back in place.
+* Export your links (Menu `Tools` > `Export`). Restore by using the `Import` feature.
+
+
+
+
+
+
+# I forgot my password !
 
 Delete the file data/config.php and display the page again. You will be asked for a new login/password.
 
+
+
+# Login bruteforce protection
+Login form is protected against brute force attacks: 4 failed logins will ban the IP address from login for 30 minutes. Banned IPs can still browse links.
+
+The file `data/log.txt` shows all logins (successful or failed) and bans/lifted bans.
+
+To remove the current IP bans, delete the file `data/ipbans.php`
+
+
+
+# Notes
 ### Exporting from Diigo
 
 If you export your bookmark from Diigo, make sure you use the Delicious export, not the Netscape export. (Their Netscape export is broken, and they don't seem to be interested in fixing it.)
@@ -100,10 +125,13 @@ SetEnv PHP_VER 5
 
 
 
-#### Dates are not properly formatted
+### Dates are not properly formatted
 Shaarli tries to sniff the language of the browser (using HTTP_ACCEPT_LANGUAGE headers) and choose a date format accordingly. But Shaarli can only use the date formats (and more generaly speaking, the locales) provided by the webserver. So even if you have a browser in French, you may end up with dates in US format (it's the case on sebsauvage.net :-( )
 
-#### My session expires ! I can't stay logged in
+
+
+
+### My session expires ! I can't stay logged in
 This can be caused by several things:
 
 * Your php installation may not have a proper directory setup for session files. (eg. on Free.fr you need to create a  `session` directory on the root of your website.) You may need to create the session directory of set it up.
@@ -113,10 +141,15 @@ This can be caused by several things:
 * You may be using OperaTurbo or OperaMini, which use their own proxies which may change from time to time.
 * If you have another application on the same webserver where Shaarli is installed, these application may forcefully expire php sessions.
 
+
+
+
 ### pubsubhubbub support
+
 Download [publisher.php](https://pubsubhubbub.googlecode.com/git/publisher_clients/php/library/publisher.php) at the root of your Shaarli installation and set `$GLOBALS['config']['PUBSUBHUB_URL']` in your `config.php`
 
-### Related software
+
+# Related software
 
  * [Shaarli for Android](http://sebsauvage.net/links/?ZAyDzg) - Android application that adds Shaarli as a sharing provider
  * [shaarli-river](https://github.com/mknexen/shaarli-river) - an aggregator for shaarlis with many features 
@@ -124,38 +157,18 @@ Download [publisher.php](https://pubsubhubbub.googlecode.com/git/publisher_clien
  * [shaarli package](https://packages.debian.org/jessie/shaarli) in Debian
 
 
-### Directory structure
-
-Here is the directory structure of Shaarli and the purpose of the different files:
-
-```
-    index.php : Main program.
-    COPYING : Shaarli license.
-    inc/ : Includes (libraries, CSS…)
-        shaarli.css : Shaarli stylesheet.
-        jquery.min.js : jQuery javascript library.
-        jquery-ui.min.js : jQuery-UI javascript library.
-        jquery-MIT-LICENSE.txt: jQuery license.
-        jquery.lazyload.min.js: LazyLoad javascript library.
-        rain.tpl.class.php : RainTPL templating library.
-    tpl/ : RainTPL templates for Shaarli. They are used to build the pages.
-    images/ : Images and icons used in Shaarli.
-    data/ : Directory where data is stored (bookmark database, configuration, logs, banlist…)
-        config.php : Shaarli configuration (login, password, timezone, title…)
-        datastore.php : Your link database (compressed).
-        ipban.php : IP address ban system data.
-        lastupdatecheck.txt : Update check timestamp file (used to check every 24 hours if a new version of Shaarli is available).
-        log.txt : login/IPban log.
-    cache/ : Directory containing the thumbnails cache. This directory is automatically created. You can erase it anytime you want.
-    tmp/ : Temporary directory for compiled RainTPL templates. This directory is automatically created. You can erase it anytime you want.
-```
-
-
-### Other
+### Other links
  * [Adieu Delicious, Diigo et StumbleUpon. Salut Shaarli ! - sebsauvage.net](http://sebsauvage.net/rhaa/index.php?2011/09/16/09/29/58-adieu-delicious-diigo-et-stumbleupon-salut-shaarli-) (fr) _16/09/2011_
  * [Original ideas/fixme/TODO page](http://sebsauvage.net/wiki/doku.php?id=php:shaarli:ideas)
  * [Original discussion page](http://sebsauvage.net/wiki/doku.php?id=php:shaarli:discussion) (fr)
  * [Original revisions history](http://sebsauvage.net/wiki/doku.php?id=php:shaarli:history)
+
+
+```
+
+
+
+# FAQ
 
 ## Why did you create Shaarli ?
 
@@ -180,21 +193,9 @@ With Shaarli:
 
 Shaarli is for shaaring your links.
 
-## Why not use a real database ? Files are slow !
-
-Does browsing [this page](http://sebsauvage.net/links/) feel slow ? Try browsing older pages, too.
-
-It's not slow at all, is it ? And don't forget the database contains more than 16000 links, and it's on a shared host, with 32000 visitors/day for my website alone. And it's still damn fast. Why ?
-
-The data file is only 3.7 Mb. It's read 99% of the time, and is probably already in the operation system disk cache. So generating a page involves no I/O at all most of the time.
-
-## Login bruteforce protection
-Login form is protected against brute force attacks: 4 failed logins will ban the IP address from login for 30 minutes. Banned IPs can still browse links.
-
-The file `data/log.txt` shows all logins (successful or failed) and bans/lifted bans.
 
 
-## Technical details
+# Technical details
  * Application is protected against XSRF (Cross-site requests forgery): Forms which act on data (save,delete…) contain a token generated by the server. Any posted form which does not contain a valid token is rejected. Any token can only be used once. Token are attached to the session and cannot be reused in another session.
  * Sessions automatically expires after 60 minutes. Sessions are protected against highjacking: The sessionID cannot be used from a different IP address.
  * An .htaccess file protects the data file.
@@ -208,3 +209,36 @@ The file `data/log.txt` shows all logins (successful or failed) and bans/lifted 
 * Shaarli relies on `HTTP_REFERER` for some functions (like redirects and clicking on tags). If you have disabled or masqueraded `HTTP_REFERER` in your browser, some features of Shaarli may not work
 * `magic_quotes` is a horrible option of php which is often activated on servers. No serious developer should rely on this horror to secure their code against SQL injections. You should disable it (and Shaarli expects this option to be disabled). Nevertheless, I have added code to cope with magic_quotes on, so you should not be bothered even on crappy hosts.
 * Small hashes are used to make a link to an entry in Shaarli. They are unique. In fact, the date of the items (eg.20110923_150523) is hashed with CRC32, then converted to base64 and some characters are replaced. They are always 6 characters longs and use only A-Z a-z 0-9 - _ and @.
+
+## Directory structure
+
+Here is the directory structure of Shaarli and the purpose of the different files:
+
+```
+    index.php : Main program.
+    COPYING : Shaarli license.
+    inc/ : Includes (libraries, CSS…)
+        shaarli.css : Shaarli stylesheet.
+        jquery.min.js : jQuery javascript library.
+        jquery-ui.min.js : jQuery-UI javascript library.
+        jquery-MIT-LICENSE.txt: jQuery license.
+        jquery.lazyload.min.js: LazyLoad javascript library.
+        rain.tpl.class.php : RainTPL templating library.
+    tpl/ : RainTPL templates for Shaarli. They are used to build the pages.
+    images/ : Images and icons used in Shaarli.
+    data/ : Directory where data is stored (bookmark database, configuration, logs, banlist…)
+        config.php : Shaarli configuration (login, password, timezone, title…)
+        datastore.php : Your link database (compressed).
+        ipban.php : IP address ban system data.
+        lastupdatecheck.txt : Update check timestamp file (used to check every 24 hours if a new version of Shaarli is available).
+        log.txt : login/IPban log.
+    cache/ : Directory containing the thumbnails cache. This directory is automatically created. You can erase it anytime you want.
+    tmp/ : Temporary directory for compiled RainTPL templates. This directory is automatically created. You can erase it anytime you want.
+
+## Why not use a real database ? Files are slow !
+
+Does browsing [this page](http://sebsauvage.net/links/) feel slow ? Try browsing older pages, too.
+
+It's not slow at all, is it ? And don't forget the database contains more than 16000 links, and it's on a shared host, with 32000 visitors/day for my website alone. And it's still damn fast. Why ?
+
+The data file is only 3.7 Mb. It's read 99% of the time, and is probably already in the operation system disk cache. So generating a page involves no I/O at all most of the time.
