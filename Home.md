@@ -175,6 +175,8 @@ Download [publisher.php](https://pubsubhubbub.googlecode.com/git/publisher_clien
 
 
 ### Other links
+ * [Liens en vrac de sebsauvage](http://sebsauvage.net/links/) - the original Shaarli
+ * [A large list of shaarlis](http://porneia.free.fr/pub/links/ou-est-shaarli.html)
  * [Adieu Delicious, Diigo et StumbleUpon. Salut Shaarli ! - sebsauvage.net](http://sebsauvage.net/rhaa/index.php?2011/09/16/09/29/58-adieu-delicious-diigo-et-stumbleupon-salut-shaarli-) (fr) _16/09/2011_
  * [Original ideas/fixme/TODO page](http://sebsauvage.net/wiki/doku.php?id=php:shaarli:ideas)
  * [Original discussion page](http://sebsauvage.net/wiki/doku.php?id=php:shaarli:discussion) (fr)
