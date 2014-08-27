@@ -83,6 +83,14 @@ This can be caused by several things:
 ### pubsubhubbub support
 Download [publisher.php](https://pubsubhubbub.googlecode.com/git/publisher_clients/php/library/publisher.php) at the root of your Shaarli installation and set `$GLOBALS['config']['PUBSUBHUB_URL']` in your `config.php`
 
+### Related software
+
+ * [Shaarli for Android](http://sebsauvage.net/links/?ZAyDzg) - Android application that adds Shaarli as a sharing provider
+ * [shaarli-river](https://github.com/mknexen/shaarli-river) - an aggregator for shaarlis with many features 
+ * [Shaarlo](https://github.com/DMeloni/shaarlo) - an aggregator for shaarlis with many features ([Demo](http://shaarli.fr/))
+ * [shaarli package](https://packages.debian.org/jessie/shaarli) in Debian
+
+
 ### Directory structure
 
 Here is the directory structure of Shaarli and the purpose of the different files:
