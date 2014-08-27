@@ -2,7 +2,7 @@
 
 # Basic Usage
 
-## Add the sharing button ("Shaare link" bookmarklet ) to your browser
+## Add the sharing button (bookmarklet ) to your browser
 
  * Rendez vous sur votre Shaarli et connectez vous (bouton `Login`)
  * Allez dans le menu `Tools` dans la barre supérieure
@@ -10,7 +10,7 @@
 
 
 
-## Utilisation du bouton de partage
+## Using the bookmarklet
 
  * Lorsque vous êtes sur une page que vous souhaitez partager avec Shaarli, cliquez sur le bookmarklet que vous venez d'ajouter.
  * Une  fenêtre s'ouvre, cliquez sur `Save`.
