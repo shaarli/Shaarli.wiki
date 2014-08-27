@@ -183,8 +183,6 @@ Download [publisher.php](https://pubsubhubbub.googlecode.com/git/publisher_clien
  * [Original revisions history](http://sebsauvage.net/wiki/doku.php?id=php:shaarli:history)
 
 
-```
-
 
 
 # FAQ
