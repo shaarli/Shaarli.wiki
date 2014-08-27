@@ -1,5 +1,6 @@
 ## Shaarli - Documentation
 ### English
+ * [FAQ](faq)
 
 ### Français
 
