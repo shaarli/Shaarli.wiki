@@ -21,3 +21,10 @@ With Shaarli:
 
 Shaarli is for shaaring your links.
 
+## Why not use a real database ? Files are slow !
+
+Does browsing [this page](http://sebsauvage.net/links/) feel slow ? Try browsing older pages, too.
+
+It's not slow at all, is it ? And don't forget the database contains more than 16000 links, and it's on a shared host, with 32000 visitors/day for my website alone. And it's still damn fast. Why ?
+
+The data file is only 3.7 Mb. It's read 99% of the time, and is probably already in the operation system disk cache. So generating a page involves no I/O at all most of the time.
