@@ -17,3 +17,7 @@ With Shaarli:
 *     You can change the behaviour of the program.
 *     It's magnitude faster than most bookmarking services.
 
+## What does Shaarli mean ?
+
+Shaarli is for **shaar**ing your **li**nk.
+
