@@ -1,5 +1,33 @@
 # Divers
 
+### Configuration
+To change the configuration, create the file `data/options.php`, example: 
+```
+    <?php
+    $GLOBALS['config']['LINKS_PER_PAGE'] = 30;
+    $GLOBALS['config']['HIDE_TIMESTAMPS'] = true;
+    $GLOBALS['config']['ENABLE_THUMBNAILS'] = false;  
+    ?>
+```
+ The following parameters are available (parameters (default value)):
+
+ * `DATADIR ('data')` : This is the name of the subdirectory where Shaarli stores is data file. You can change it for better security.
+ * `CONFIG_FILE ($GLOBALS['config']['DATADIR'].'/config.php')` : Name of file which is used to store login/password.
+ * `DATASTORE ($GLOBALS['config']['DATADIR'].'/datastore.php')` : Name of file which contains the link database.
+ *  `LINKS_PER_PAGE (20)` : Default number of links per page displayed.
+ *  `IPBANS_FILENAME ($GLOBALS['config']['DATADIR'].'/ipbans.php')` : Name of file which records login attempts and IP bans.
+ *  `BAN_AFTER (4)` : An IP address will be banned after this many failed login attempts.
+ *  `BAN_DURATION (1800)` : Duration of ban (in seconds). (1800 seconds = 30 minutes)
+ *  `OPEN_SHAARLI (false)` : If you set this option to true, anyone will be able to add/modify/delete/import/exports links without having to login.
+ *   `HIDE_TIMESTAMPS (false)` : If you set this option to true, the date/time of each link will not be displayed (including in RSS Feed).
+ *   `ENABLE_THUMBNAILS (true)` : Enable/disable thumbnails.
+ *   `CACHEDIR ('cache')` : Directory where the thumbnails are stored.
+ *   `ENABLE_LOCALCACHE (true)` : If you have a limited quota on your webspace, you can set this option to false: Shaarli will not generate thumbnails which need to be cached locally (vimeo, flickr, etc.). Thumbnails will still be visible for the services which do not use the local cache (youtube.com, imgur.com, dailymotion.com, imageshack.us)
+ *   `UPDATECHECK_FILENAME ($GLOBALS['config']['DATADIR'].'/lastupdatecheck.txt')` : name of the file used to store available shaarli version.
+ *   `UPDATECHECK_INTERVAL (86400)` : Delay between new Shaarli version check. 86400 seconds = 24 hours. Note that if you do not login for a week, Shaarli will not check for new version for a week.
+
+
+
 ### Personnalisation du thème
  * Vous pouvez modifiant l'apparence de votre Shaarli en entrant des règles CSS dans le fichier inc/user.css
  * Ne modifiez pas le fichier inc/shaarli.css, il sera écrasé si vous effectuez une mise à jour de Shaarli
