@@ -1,5 +1,3 @@
-# Shaarli wiki
-
 # Basic Usage
 
 ## Add the sharing button (bookmarklet) to your browser
