@@ -1,4 +1,4 @@
 Welcome to the Shaarli wiki!
 
- * [Usage](usage.fr)
+ * [Usage \[fr\]](usage.fr)
  * [Tips & Tricks](tipsntricks)
