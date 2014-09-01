@@ -84,6 +84,9 @@ To change the configuration, create the file `data/options.php`, example:
  * Des thèmes pour shaarli sont disponibles sur https://github.com/nodiscc/shaarli-themes
 
 
+See also:
+ * [Download CSS styles for shaarlis listed in an opml file](https://github.com/shaarli/Shaarli/wiki/Download-CSS-styles-for-shaarlis-listed-in-an-opml-file)
+
 
 # Backup
 
