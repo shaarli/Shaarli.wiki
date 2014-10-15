@@ -1,6 +1,6 @@
 # Basic Usage
 
-## Add the sharing button (bookmarklet) to your browser
+### Add the sharing button (bookmarklet) to your browser
 
  * Rendez vous sur votre Shaarli et connectez vous (bouton `Login`)
  * Allez dans le menu `Tools` dans la barre supérieure
@@ -8,7 +8,7 @@
 
 
 
-## Using the bookmarklet
+### Using the bookmarklet
 
  * Lorsque vous êtes sur une page que vous souhaitez partager avec Shaarli, cliquez sur le bookmarklet que vous venez d'ajouter.
  * Une  fenêtre s'ouvre, cliquez sur `Save`.
@@ -19,19 +19,8 @@
 
 _This bookmarklet button in compatible with Firefox, Opera, Chrome and Safari. Under Opera, you can't drag'n drop the button: You have to right-click on it and add a bookmark to your personal toolbar._
 
-## Autres exemples d'utilisation
 
-###Utiliser Shaarli comme blog minimaliste (ou pour la prise de notes)
-
- * Rendez vous sur votre Shaarli et connectez vous (bouton `Login``)
- * Cliquez sur le bouton pour ajouetr un lien (`Add Link`)
- * Pour  partager seulement un texte (non lié à une URL), n'entrez aucune  adresse dans le champ de saisie et validez (`Add Link`)
- * Choisissez  un titre et écrivez votre article ou votre note dans la case  description, entrez quelques tags et cochez la case Privé (`Private`) si  besoin, puis validez (`Save`)
- * Voilà!  Votre article est publié (en mode privé pour les notes personnelles) et  vous pouvez y accéder depuis le permalien.
-
-
-
-# Usage Examples
+# Other usage examples
 Shaarli can be used:
 
  * to share, comment and save interesting links and news
@@ -48,6 +37,14 @@ Shaarli can be used:
  * to keep track of ongoing discussions (for example items tagged `discussion`)
  * [to feed RSS aggregators](http://shaarli.chassegnouf.net/?9Efeiw) (planets) with specific tags
  * to feed other social networks, blogs... using RSS feeds and external services (dlvr.it, ifttt.com ...)
+
+### Utiliser Shaarli comme blog minimaliste (ou pour la prise de notes)
+
+ * Rendez vous sur votre Shaarli et connectez vous (bouton `Login``)
+ * Cliquez sur le bouton pour ajouetr un lien (`Add Link`)
+ * Pour  partager seulement un texte (non lié à une URL), n'entrez aucune  adresse dans le champ de saisie et validez (`Add Link`)
+ * Choisissez  un titre et écrivez votre article ou votre note dans la case  description, entrez quelques tags et cochez la case Privé (`Private`) si  besoin, puis validez (`Save`)
+ * Voilà!  Votre article est publié (en mode privé pour les notes personnelles) et  vous pouvez y accéder depuis le permalien.
 
 
 # Configuration
@@ -78,10 +75,10 @@ To change the configuration, create the file `data/options.php`, example:
  *   `UPDATECHECK_INTERVAL (86400)` : Delay between new Shaarli version check. 86400 seconds = 24 hours. Note that if you do not login for a week, Shaarli will not check for new version for a week.
 
 
-## Changing theme
+### Changing theme
  * Vous pouvez modifiant l'apparence de votre Shaarli en entrant des règles CSS dans le fichier inc/user.css
  * Ne modifiez pas le fichier inc/shaarli.css, il sera écrasé si vous effectuez une mise à jour de Shaarli
- * Des thèmes pour shaarli sont disponibles sur https://github.com/nodiscc/shaarli-themes
+ * Des thèmes pour shaarli sont disponibles sur https://github.com/shaarli/shaarli-themes
 
 
 See also:
@@ -119,7 +116,10 @@ To remove the current IP bans, delete the file `data/ipbans.php`
 
 If you export your bookmark from Diigo, make sure you use the Delicious export, not the Netscape export. (Their Netscape export is broken, and they don't seem to be interested in fixing it.)
 
-
+### Changing timestamp for a link
+ * Look for `<input type="hidden" name="lf_linkdate" value="{$link.linkdate}">` in `tpl/editlink.tpl` (line 14)
+ * Remove `type="hidden"` from this line
+ * A new date/time field becomes available in the edit/new link dialog. You can set the timestamp manually by entering it in the format `YYYMMDD-HHMMS`.
 
 
 ### Hosting problems
@@ -190,13 +190,13 @@ Download [publisher.php](https://pubsubhubbub.googlecode.com/git/publisher_clien
 
 # FAQ
 
-## Why did you create Shaarli ?
+### Why did you create Shaarli ?
 
 I was a StumbleUpon user. Then I got fed up with they big toolbar. I switched to delicious, which was lighter, faster and more beautiful. Until Yahoo bought it. Then the export API broke all the time, delicious became slow and was ditched by Yahoo. I switched to Diigo, which is not bad, but does too much. And Diigo is sslllooooowww and their Firefox extension a bit buggy. And… oh… **their Firefox addon sends to Diigo every single URL you visit** (Don't believe me ? Use [Tamper Data](https://addons.mozilla.org/en-US/firefox/addon/tamper-data/) and open any page).
 
 Enough is enough. Saving simple links should not be a complicated heavy thing. I ditched them all and wrote my own: Shaarli. It's simple, but it does the job and does it well. And my data is not hosted on a foreign server, but on my server.
 
-## Why use Shaarli and not Delicious/Diigo ?
+### Why use Shaarli and not Delicious/Diigo ?
 
 With Shaarli:
 
@@ -209,7 +209,7 @@ With Shaarli:
 *     You can change the behaviour of the program.
 *     It's magnitude faster than most bookmarking services.
 
-## What does Shaarli mean ?
+### What does Shaarli mean ?
 
 Shaarli is for shaaring your links.
 
@@ -230,7 +230,7 @@ Shaarli is for shaaring your links.
 * `magic_quotes` is a horrible option of php which is often activated on servers. No serious developer should rely on this horror to secure their code against SQL injections. You should disable it (and Shaarli expects this option to be disabled). Nevertheless, I have added code to cope with magic_quotes on, so you should not be bothered even on crappy hosts.
 * Small hashes are used to make a link to an entry in Shaarli. They are unique. In fact, the date of the items (eg.20110923_150523) is hashed with CRC32, then converted to base64 and some characters are replaced. They are always 6 characters longs and use only A-Z a-z 0-9 - _ and @.
 
-## Directory structure
+### Directory structure
 
 Here is the directory structure of Shaarli and the purpose of the different files:
 
@@ -256,7 +256,7 @@ Here is the directory structure of Shaarli and the purpose of the different file
     tmp/ : Temporary directory for compiled RainTPL templates. This directory is automatically created. You can erase it anytime you want.
 ```
 
-## Why not use a real database ? Files are slow !
+### Why not use a real database ? Files are slow !
 
 Does browsing [this page](http://sebsauvage.net/links/) feel slow ? Try browsing older pages, too.
 
