@@ -175,7 +175,7 @@ Download [publisher.php](https://pubsubhubbub.googlecode.com/git/publisher_clien
 
 ### Misc hacks
 
- * [Example patch: add a new "via" field for links](Example-patch:-add-new-field-and-property-for-links)
+ * [Example patch: add a new "via" field for links](Example-patch---add-new-via-rfield-for-links)
  * [Copy a Shaarli installation over SSH SCP, serve it locally with php cli](Copy-a-Shaarli-installation-over-SSH-SCP,-serve-it-locally-with-php-cli)
 
 
