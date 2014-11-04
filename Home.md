@@ -165,7 +165,8 @@ This can be caused by several things:
 * You may be using OperaTurbo or OperaMini, which use their own proxies which may change from time to time.
 * If you have another application on the same webserver where Shaarli is installed, these application may forcefully expire php sessions.
 
-
+### `Sessions do not seem to work correctly on your server`
+Follow the instructions in the error message. Make sure you are accessing shaarli via a direct IP address or a proper hostname. If you have **no dots** in the hostname (e.g. `localhost` or `http://my-webserver/shaarli/`), some browsers will not store cookies at all (this respects the [HTTP cookie specification](http://curl.haxx.se/rfc/cookie_spec.html)).
 
 
 ### pubsubhubbub support
