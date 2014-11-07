@@ -6,18 +6,19 @@
  * Click the `Tools` button in the top bar
  * Drag the `Shaare link` button, and drop it to your browser's bookmarks bar.
 
+_This bookmarklet button in compatible with Firefox, Opera, Chrome and Safari. Under Opera, you can't drag'n drop the button: You have to right-click on it and add a bookmark to your personal toolbar._
 
 
 ### Share links using the _bookmarklet_
 
- * Lorsque vous êtes sur une page que vous souhaitez partager avec Shaarli, cliquez sur le bookmarklet que vous venez d'ajouter.
- * Une  fenêtre s'ouvre, cliquez sur `Save`.
- * **Voilà! Votre lien est partagé.**
- * Vous pouvez éditer votre article plus tard avec le bouton d'édition.
- * Vous pouvez remplir comme vous l'entendez le titre, la  description, et les tags de l'article pour le retrouver plus tard grâce à la recherche, le filtrage par tags (étiquettes)...
- * You can also check the “Private” box so that the link is saved but only visible to you. 
+ * When you are visiting a webpage you would like to share with Shaarli, click the _bookmarklet_ you just added.
+ * A window opens.
+  * You can freely edit title, description, tags... to find it later using the text search or tag filtering.
+  * You will be able to edit this link later using the edit button.
+  * You can also check the “Private” box so that the link is saved but only visible to you. 
+ * Click `Save`.**Voila! Your link is now shared.**
 
-_This bookmarklet button in compatible with Firefox, Opera, Chrome and Safari. Under Opera, you can't drag'n drop the button: You have to right-click on it and add a bookmark to your personal toolbar._
+
 
 
 # Other usage examples
