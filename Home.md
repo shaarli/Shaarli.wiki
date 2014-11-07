@@ -2,9 +2,9 @@
 
 ### Add the sharing button (_bookmarklet_) to your browser
 
- * Rendez vous sur votre Shaarli et connectez vous (bouton `Login`)
- * Allez dans le menu `Tools` dans la barre supérieure
- * Glissez  le bouton `Shaare link` dans la barre de marque-pages de votre  navigateur
+ * Open your Shaarli and `Login`
+ * Click the `Tools` button in the top bar
+ * Drag the `Shaare link` button, and drop it to your browser's bookmarks bar.
 
 
 
