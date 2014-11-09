@@ -108,11 +108,12 @@ Delete the file data/config.php and display the page again. You will be asked fo
 # Login bruteforce protection
 Login form is protected against brute force attacks: 4 failed logins will ban the IP address from login for 30 minutes. Banned IPs can still browse links.
 
-The file `data/log.txt` shows all logins (successful or failed) and bans/lifted bans.
-
 To remove the current IP bans, delete the file `data/ipbans.php`
 
+# List of all login attempts
 
+The file `data/log.txt` shows all logins (successful or failed) and bans/lifted bans.
+Search for `failed` in this file to look for unauthorized login attempts.
 
 # Notes
 ### Exporting from Diigo
