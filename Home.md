@@ -149,16 +149,7 @@ SetEnv PHP_VER 5
 ```
 
  * On hosts which forbid outgoing HTTP requests (such as free.fr), some thumbnails will not work.
- * On **lost-oasis** there is this message in the begining of rss/atom file :
-```
-<?
-// tout ce qui est charge ici (generalement des includes et require) est charge en permanence.
-?>
-```
-With this message rss don't work correctly, to suppress it just suppress the message under file :
-```
-php-include/prepend.php
-```
+ * On **lost-oasis**, RSS doesn't work correctly, because of this message at the begining of the RSS/ATOM feed : `<? // tout ce qui est charge ici (generalement des includes et require) est charge en permanence. ?>`. To fix this, remove this message from `php-include/prepend.php`
 
 ### Dates are not properly formatted
 Shaarli tries to sniff the language of the browser (using HTTP_ACCEPT_LANGUAGE headers) and choose a date format accordingly. But Shaarli can only use the date formats (and more generaly speaking, the locales) provided by the webserver. So even if you have a browser in French, you may end up with dates in US format (it's the case on sebsauvage.net :-( )
