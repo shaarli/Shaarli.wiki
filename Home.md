@@ -124,6 +124,9 @@ If you export your bookmark from Diigo, make sure you use the Delicious export, 
 
 To correctly import the tags from a [SemanticScuttle](http://semanticscuttle.sourceforge.net/) HTML export, edit the HTML file before importing and replace all occurences of `tags=` (lowercase) to `TAGS=` (uppercase).
 
+### Importing from Mister Wong
+See [this issue](https://github.com/sebsauvage/Shaarli/issues/146) for import tweaks.
+
 ### Changing timestamp for a link
  * Look for `<input type="hidden" name="lf_linkdate" value="{$link.linkdate}">` in `tpl/editlink.tpl` (line 14)
  * Remove `type="hidden"` from this line
