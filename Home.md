@@ -186,7 +186,7 @@ Download [publisher.php](https://pubsubhubbub.googlecode.com/git/publisher_clien
  * To display the array representing the data saved in datastore.php, use the following snippet
 
 ```
-`$data = "tZNdb9MwFIb... <Commented content inside datastore.php>";
+$data = "tZNdb9MwFIb... <Commented content inside datastore.php>";
 $out = unserialize(gzinflate(base64_decode($data)));
 echo "<pre>"; // Pretty printing is love, pretty printing is life
 print_r($out);
