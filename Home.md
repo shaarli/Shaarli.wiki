@@ -183,6 +183,17 @@ Download [publisher.php](https://pubsubhubbub.googlecode.com/git/publisher_clien
 
  * [Example patch: add a new "via" field for links](Example-patch---add-new-via-rfield-for-links)
  * [Copy a Shaarli installation over SSH SCP, serve it locally with php cli](Copy-a-Shaarli-installation-over-SSH-SCP,-serve-it-locally-with-php-cli)
+ * To display the array representing the data saved in datastore.php, use the following snippet
+
+```
+`$data = "tZNdb9MwFIb... <Commented content inside datastore.php>";
+$out = unserialize(gzinflate(base64_decode($data)));
+echo "<pre>"; // Pretty printing is love, pretty printing is life
+print_r($out);
+echo "</pre>";
+exit;
+```
+This will output the internal representation of the datastore, "unobfuscated" (if this can really be considered obfuscation)
 
 
 # Related software
