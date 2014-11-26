@@ -48,6 +48,15 @@ Shaarli can be used:
  * Voilà!  Votre article est publié (en mode privé pour les notes personnelles) et  vous pouvez y accéder depuis le permalien.
 
 
+### RSS Feeds or Picture Wall for a specific search/tag
+It is possible to filter RSS/ATOM feeds and Picture Wall on a Shaarli to **only display results of a specific search, or for a specific tag**. For example, if you want to subscribe only to links tagged `photography`:
+ * Go to the desired Shaarli instance.
+ * Search for the `photography` tag in the _Filter by tag_ box. Links tagged `photography` are displayed.
+ * Click on the `RSS Feed` button.
+ * You are presented with an RSS feed showing only these links. Subscribe to it to receive only updates with this tag.
+ * The same method also works for a full-text search (_Search_ box) and for the Picture Wall (want to only see pictures about `nature`?)
+ * You can also build the URL manually: `https://my.shaarli.domain/?do=rss&searchtags=nature`, `https://my.shaarli.domain/links/?do=picwall&searchterm=poney`
+
 # Configuration
 
 To change the configuration, create the file `data/options.php`, example: 
@@ -294,8 +303,6 @@ The data file is only 3.7 Mb. It's read 99% of the time, and is probably already
 
 # Wiki - TODO
  * Translate (new page can be called Home.fr, Home.es ...) and linked from Home
- * add doc about filtered feeds
- * filtered picture wall
  * add doc about feeds
  * add example screenshots (mediacru.sh is a good host)
  * add developer documentation (storage architecture, classes and functions, security handling, ...)
