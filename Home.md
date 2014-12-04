@@ -62,6 +62,8 @@ It is possible to filter RSS/ATOM feeds and Picture Wall on a Shaarli to **only 
  * The same method **also works for a full-text search** (_Search_ box) **and for the Picture Wall** (want to only see pictures about `nature`?)
  * You can also build the URL manually: `https://my.shaarli.domain/?do=rss&searchtags=nature`, `https://my.shaarli.domain/links/?do=picwall&searchterm=poney`
 
+[![doc](https://cdn.mediacru.sh/WZFw_uEHz_E0.png)](https://cdn.mediacru.sh/_IFVcEcFS_0V.png) [![music](https://cdn.mediacru.sh/yuLvnjNiRhvQ.png)](https://cdn.mediacru.sh/t7FxCi47Kw7W.png) [![picwall](https://cdn.mediacru.sh/ozGUkt6QeDCl.png)](https://cdn.mediacru.sh/SxhSlO88r-dG.png)
+
 # Configuration
 
 To change the configuration, create the file `data/options.php`, example: 
