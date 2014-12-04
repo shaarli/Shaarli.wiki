@@ -44,7 +44,7 @@ Shaarli can be used:
  * [to feed RSS aggregators](http://shaarli.chassegnouf.net/?9Efeiw) (planets) with specific tags
  * to feed other social networks, blogs... using RSS feeds and external services (dlvr.it, ifttt.com ...)
 
-### Utiliser Shaarli comme blog minimaliste (ou pour la prise de notes)
+### Using Shaarli as a blog, notepad, pastebin...
 
  * Rendez vous sur votre Shaarli et connectez vous (bouton `Login``)
  * Cliquez sur le bouton pour ajouetr un lien (`Add Link`)
