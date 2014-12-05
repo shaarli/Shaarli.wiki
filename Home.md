@@ -13,6 +13,7 @@ If you have any questions or ideas, please post them in our [general discussion]
 
 _This bookmarklet button in compatible with Firefox, Opera, Chrome and Safari. Under Opera, you can't drag'n drop the button: You have to right-click on it and add a bookmark to your personal toolbar._
 
+![](https://cdn.mediacru.sh/-2aG-liQ-UfK.png)
 
 ### Share links using the _bookmarklet_
 
