@@ -96,10 +96,9 @@ To change the configuration, create the file `data/options.php`, example:
 
 
 ### Changing theme
- * Vous pouvez modifiant l'apparence de votre Shaarli en entrant des règles CSS dans le fichier inc/user.css
- * Ne modifiez pas le fichier inc/shaarli.css, il sera écrasé si vous effectuez une mise à jour de Shaarli
- * Des thèmes pour shaarli sont disponibles sur https://github.com/shaarli/shaarli-themes
-
+ * Shaarli's apparence can be modified by editing CSS rules in `inc/user.css`. This file allows to overload some rules, or define a whole new theme.
+ * Do not delete `inc/shaarli.css`! Your changes would be overriden when updating Shaarli.
+ * Some themes are available at https://github.com/shaarli/shaarli-themes.
 
 See also:
  * [Download CSS styles for shaarlis listed in an opml file](https://github.com/shaarli/Shaarli/wiki/Download-CSS-styles-for-shaarlis-listed-in-an-opml-file)
@@ -111,16 +110,9 @@ You have two ways of backing up your database:
 * Backup the file `data/datastore.php` (by FTP or SSH). Restore by putting the file back in place.
 * Export your links (Menu `Tools` > `Export`). Restore by using the `Import` feature.
 
-
-
-
-
-
 # I forgot my password !
 
 Delete the file data/config.php and display the page again. You will be asked for a new login/password.
-
-
 
 # Login bruteforce protection
 Login form is protected against brute force attacks: 4 failed logins will ban the IP address from login for 30 minutes. Banned IPs can still browse links.
