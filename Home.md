@@ -48,9 +48,9 @@ Shaarli can be used:
 ### Using Shaarli as a blog, notepad, pastebin...
 
  * Rendez vous sur votre Shaarli et connectez vous (bouton `Login``)
- * Cliquez sur le bouton pour ajouetr un lien (`Add Link`)
+ * Cliquez sur le bouton pour ajouter un lien (`Add Link`)
  * Pour  partager seulement un texte (non lié à une URL), n'entrez aucune  adresse dans le champ de saisie et validez (`Add Link`)
- * Choisissez  un titre et écrivez votre article ou votre note dans la case  description, entrez quelques tags et cochez la case Privé (`Private`) si  besoin, puis validez (`Save`)
+ * Choisissez  un titre et écrivez votre article ou votre note dans la case description, entrez quelques tags et cochez la case Privé (`Private`) si  besoin, puis validez (`Save`)
  * Voilà!  Votre article est publié (en mode privé pour les notes personnelles) et  vous pouvez y accéder depuis le permalien.
 
 
