@@ -316,8 +316,9 @@ The data file is only 3.7 Mb. It's read 99% of the time, and is probably already
 
 # Wiki - TODO
  * Translate (new page can be called Home.fr, Home.es ...) and linked from Home
- * add doc about feeds
- * add example screenshots (mediacru.sh is a good host)
+ * add more screenshots (mediacru.sh is a good host)
  * add developer documentation (storage architecture, classes and functions, security handling, ...)
+ * Contact related projects
+ * Add a Table of Contents to the wiki (can be added to the sidebar)
 
 ...
