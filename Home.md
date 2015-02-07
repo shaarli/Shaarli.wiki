@@ -224,6 +224,7 @@ Unofficial but relatedd work on Shaarli. If you maintain one of these, please ge
  * [Shaarlimages](https://github.com/BoboTiG/shaarlimages) - An image-oriented aggregator for Shaarlis
  * [Shaarli Superhero Theme](https://github.com/AkibaTech/Shaarli---SuperHero-Theme) - A template/theme for Shaarli
  * [Limonade](https://github.com/misterair/limonade) - A fork of Shaarli with a new template
+ * [octopress-shaarli)(https://github.com/ahmet2mir/octopress-shaarli) - octoprress plugin to retrieve SHaarli links on the sidebara
 
 
 
