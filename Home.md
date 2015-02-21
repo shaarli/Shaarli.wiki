@@ -20,7 +20,7 @@ _This bookmarklet button in compatible with Firefox, Opera, Chrome and Safari. U
  * When you are visiting a webpage you would like to share with Shaarli, click the _bookmarklet_ you just added.
  * A window opens.
   * You can freely edit title, description, tags... to find it later using the text search or tag filtering.
-  * You will be able to edit this link later using the edit button.
+  * You will be able to edit this link later using the ![](https://raw.githubusercontent.com/shaarli/Shaarli/master/images/edit_icon.png) edit button.
   * You can also check the “Private” box so that the link is saved but only visible to you. 
  * Click `Save`.**Voila! Your link is now shared.**
 
