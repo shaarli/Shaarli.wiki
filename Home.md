@@ -109,6 +109,7 @@ See also:
 
 You have two ways of backing up your database:
 * Backup the file `data/datastore.php` (by FTP or SSH). Restore by putting the file back in place.
+ * Example command: `rsync -avzP my.server.com:/var/www/shaarli/data/datastore.php datastore-$(date +%Y-%m-%d_%H%M).php`
 * Export your links (Menu `Tools` > `Export`). Restore by using the `Import` feature.
 
 # I forgot my password !
