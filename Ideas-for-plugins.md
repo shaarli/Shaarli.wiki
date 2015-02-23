@@ -3,3 +3,4 @@ By listing these ideas here, we can keep the issues list a bit more clean, and h
 Also have a look at https://github.com/shaarli/Shaarli/issues/14 for other suggestions.
 
 * [Mozilla Social API integration](https://github.com/shaarli/Shaarli/issues/101)
+* [File sharing/Upload service integration](https://github.com/shaarli/Shaarli/issues/58)
