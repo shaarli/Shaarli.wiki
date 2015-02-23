@@ -194,7 +194,7 @@ Download [publisher.php](https://pubsubhubbub.googlecode.com/git/publisher_clien
 
 ### Misc hacks
 
- * [Example patch: add a new "via" field for links](Example-patch---add-new-via-rfield-for-links)
+ * [Example patch: add a new "via" field for links](Example-patch---add-new-via-field-for-links)
  * [Copy a Shaarli installation over SSH SCP, serve it locally with php cli](Copy-a-Shaarli-installation-over-SSH-SCP,-serve-it-locally-with-php-cli)
  * To display the array representing the data saved in datastore.php, use the following snippet
 
