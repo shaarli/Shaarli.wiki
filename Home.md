@@ -3,6 +3,8 @@ Welcome to the [Shaarli](https://github.com/shaarli/Shaarli/) wiki! Here you can
 
 If you have any questions or ideas, please post them in our [general discussion](https://github.com/shaarli/Shaarli/issues/44) or read the current [issues](https://github.com/shaarli/Shaarli/issues). If you've found a bug, please create a [new issue](https://github.com/shaarli/Shaarli/issues/new).
 
+If you'd like a feature added, see if it fits in the list of [Ideas for Plugins](Ideas-for-plugins) and update the corresponding bug report.
+
 # Basic Usage
 
 ### Add the sharing button (_bookmarklet_) to your browser
