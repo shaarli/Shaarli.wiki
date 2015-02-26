@@ -49,11 +49,11 @@ Shaarli can be used:
 
 ### Using Shaarli as a blog, notepad, pastebin...
 
- * Rendez vous sur votre Shaarli et connectez vous (bouton `Login``)
- * Cliquez sur le bouton pour ajouter un lien (`Add Link`)
- * Pour  partager seulement un texte (non lié à une URL), n'entrez aucune  adresse dans le champ de saisie et validez (`Add Link`)
- * Choisissez  un titre et écrivez votre article ou votre note dans la case description, entrez quelques tags et cochez la case Privé (`Private`) si  besoin, puis validez (`Save`)
- * Voilà!  Votre article est publié (en mode privé pour les notes personnelles) et  vous pouvez y accéder depuis le permalien.
+ * Go to your Shaarli setup and log in
+ * Click the `Add Link` button
+ * To share text only, do not enter any URL in the corresponding input field and click `Add Link`
+ * Pick a title and enter your article, or note, in the description field; add a few tags; optionally check `Private` then click `Save`
+ * Voilà!  Your article is now published (privately if you selected that option) and accessible using its permalink.
 
 
 ### RSS Feeds or Picture Wall for a specific search/tag
