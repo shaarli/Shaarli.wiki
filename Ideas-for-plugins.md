@@ -8,3 +8,4 @@ Also have a look at https://github.com/shaarli/Shaarli/issues/14 for other sugge
 * [Comment system](https://github.com/sebsauvage/Shaarli/issues/170)
 * [Syntax highlighting support](https://github.com/sebsauvage/Shaarli/pull/144)
 * [Piwik tracking code integration](https://github.com/sebsauvage/Shaarli/issues/81)
+* [Pingback support](https://github.com/sebsauvage/Shaarli/issues/75)
