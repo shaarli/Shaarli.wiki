@@ -100,7 +100,7 @@ To change the configuration, create the file `data/options.php`, example:
 
 ### Changing theme
  * Shaarli's apparence can be modified by editing CSS rules in `inc/user.css`. This file allows to overload some rules, or define a whole new theme.
- * Do not delete `inc/shaarli.css`! Your changes would be overriden when updating Shaarli.
+ * Do not edit `inc/shaarli.css`! Your changes would be overriden when updating Shaarli.
  * Some themes are available at https://github.com/shaarli/shaarli-themes.
 
 See also:
