@@ -5,3 +5,4 @@ Also have a look at https://github.com/shaarli/Shaarli/issues/14 for other sugge
 * [Mozilla Social API integration](https://github.com/shaarli/Shaarli/issues/101)
 * [File sharing/Upload service integration](https://github.com/shaarli/Shaarli/issues/58)
 * [Publish to social media services (twitter, facebook, ...)](https://github.com/sebsauvage/Shaarli/pull/70)
+* [Comment system](https://github.com/sebsauvage/Shaarli/issues/170)
