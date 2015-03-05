@@ -6,3 +6,4 @@ Also have a look at https://github.com/shaarli/Shaarli/issues/14 for other sugge
 * [File sharing/Upload service integration](https://github.com/shaarli/Shaarli/issues/58)
 * [Publish to social media services (twitter, facebook, ...)](https://github.com/sebsauvage/Shaarli/pull/70)
 * [Comment system](https://github.com/sebsauvage/Shaarli/issues/170)
+* [Syntax highlighting support](https://github.com/sebsauvage/Shaarli/pull/144)
