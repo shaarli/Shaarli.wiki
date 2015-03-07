@@ -5,6 +5,8 @@ If you have any questions or ideas, please join the [chat](https://gitter.im/sha
 
 If you'd like a feature added, see if it fits in the list of [Ideas for Plugins](Ideas-for-plugins) and update the corresponding bug report.
 
+_Note: A local copy of this documentation is included in the `doc/` directory of your Shaarli installation._
+
 # Basic Usage
 
 ### Add the sharing button (_bookmarklet_) to your browser
