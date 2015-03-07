@@ -15,7 +15,7 @@ If you'd like a feature added, see if it fits in the list of [Ideas for Plugins]
 
 _This bookmarklet button in compatible with Firefox, Opera, Chrome and Safari. Under Opera, you can't drag'n drop the button: You have to right-click on it and add a bookmark to your personal toolbar._
 
-![](https://cdn.mediacru.sh/-2aG-liQ-UfK.png)
+![](images/bookmarklet.png)
 
 ### Share links using the _bookmarklet_
 
@@ -65,7 +65,7 @@ It is possible to filter RSS/ATOM feeds and Picture Wall on a Shaarli to **only 
  * The same method **also works for a full-text search** (_Search_ box) **and for the Picture Wall** (want to only see pictures about `nature`?)
  * You can also build the URL manually: `https://my.shaarli.domain/?do=rss&searchtags=nature`, `https://my.shaarli.domain/links/?do=picwall&searchterm=poney`
 
-[![doc](https://cdn.mediacru.sh/WZFw_uEHz_E0.png)](https://cdn.mediacru.sh/_IFVcEcFS_0V.png) [![music](https://cdn.mediacru.sh/yuLvnjNiRhvQ.png)](https://cdn.mediacru.sh/t7FxCi47Kw7W.png) [![picwall](https://cdn.mediacru.sh/ozGUkt6QeDCl.png)](https://cdn.mediacru.sh/SxhSlO88r-dG.png)
+![](rss-filter-1.png) ![](rss-filter-2.png)
 
 # Configuration
 
@@ -327,7 +327,7 @@ The data file is only 3.7 Mb. It's read 99% of the time, and is probably already
 
 # Wiki - TODO
  * Translate (new page can be called Home.fr, Home.es ...) and linked from Home
- * add more screenshots (mediacru.sh is a good host)
+ * add more screenshots
  * add developer documentation (storage architecture, classes and functions, security handling, ...)
  * Contact related projects
  * Add a Table of Contents to the wiki (can be added to the sidebar)
