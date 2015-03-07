@@ -3,7 +3,7 @@ Welcome to the [Shaarli](https://github.com/shaarli/Shaarli/) wiki! Here you can
 
 If you have any questions or ideas, please join the [chat](https://gitter.im/shaarli/Shaarli) (also reachable via [IRC](https://irc.gitter.im/)), post them in our [general discussion](https://github.com/shaarli/Shaarli/issues/44) or read the current [issues](https://github.com/shaarli/Shaarli/issues). If you've found a bug, please create a [new issue](https://github.com/shaarli/Shaarli/issues/new).
 
-If you'd like a feature added, see if it fits in the list of [Ideas for Plugins](Ideas-for-plugins) and update the corresponding bug report.
+If you'd like a feature added, see if it fits in the list of [Ideas for Plugins](Ideas-for-plugins.md) and update the corresponding bug report.
 
 # Basic Usage
 
@@ -104,7 +104,7 @@ To change the configuration, create the file `data/options.php`, example:
  * Some themes are available at https://github.com/shaarli/shaarli-themes.
 
 See also:
- * [Download CSS styles for shaarlis listed in an opml file](https://github.com/shaarli/Shaarli/wiki/Download-CSS-styles-for-shaarlis-listed-in-an-opml-file)
+ * [Download CSS styles for shaarlis listed in an opml file](css-opml-extractor.md)
 
 
 # Backup
@@ -196,8 +196,8 @@ Download [publisher.php](https://pubsubhubbub.googlecode.com/git/publisher_clien
 
 ### Misc hacks
 
- * [Example patch: add a new "via" field for links](Example-patch---add-new-via-field-for-links)
- * [Copy a Shaarli installation over SSH SCP, serve it locally with php cli](Copy-a-Shaarli-installation-over-SSH-SCP,-serve-it-locally-with-php-cli)
+ * [Example patch: add a new "via" field for links](new-via-field.md)
+ * [Copy a Shaarli installation over SSH SCP, serve it locally with php cli](shaarli-ssh-scp-php-cli.md)
  * To display the array representing the data saved in datastore.php, use the following snippet
 
 ```
@@ -239,7 +239,7 @@ Unofficial but relatedd work on Shaarli. If you maintain one of these, please ge
  * [A list of working Shaarli aggregators](https://raw.githubusercontent.com/Oros42/find_shaarlis/master/annuaires.json)
  * [A list of some known Shaarlis](https://github.com/Oros42/shaarlis_list)
  * [Adieu Delicious, Diigo et StumbleUpon. Salut Shaarli ! - sebsauvage.net](http://sebsauvage.net/rhaa/index.php?2011/09/16/09/29/58-adieu-delicious-diigo-et-stumbleupon-salut-shaarli-) (fr) _16/09/2011 - the original post about Shaarli_
- * [Mentions of Shaarli in the press](Mentions-of-Shaarli-in-%22the-press%22)
+ * [Mentions of Shaarli in the press](shaarli-press.md)
  * [Original ideas/fixme/TODO page](http://sebsauvage.net/wiki/doku.php?id=php:shaarli:ideas)
  * [Original discussion page](http://sebsauvage.net/wiki/doku.php?id=php:shaarli:discussion) (fr)
  * [Original revisions history](http://sebsauvage.net/wiki/doku.php?id=php:shaarli:history)
