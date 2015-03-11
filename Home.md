@@ -1,3 +1,6 @@
+<!--
+Copyright (c) 2015 nodiscc
+-->
 # Shaarli wiki
 Welcome to the [Shaarli](https://github.com/shaarli/Shaarli/) wiki! Here you can find some info on how to use, configure, tweak and solve problems with your Shaarli. For general info, read the [README](https://github.com/shaarli/Shaarli/blob/master/README.md).
 
@@ -6,6 +9,51 @@ If you have any questions or ideas, please join the [chat](https://gitter.im/sha
 If you'd like a feature added, see if it fits in the list of [Ideas for Plugins](Ideas-for-plugins) and update the corresponding bug report.
 
 _Note: This documentation is available online at https://github.com/shaarli/Shaarli/wiki, and locally in the `doc/` directory of your Shaarli installation._
+
+------------------------------------------------------------------
+
+<!-- MarkdownTOC depth=4-->
+
+- [Basic Usage](#basic-usage)
+	- [Add the sharing button (_bookmarklet_) to your browser](#add-the-sharing-button-_bookmarklet_-to-your-browser)
+	- [Share links using the _bookmarklet_](#share-links-using-the-_bookmarklet_)
+- [Other usage examples](#other-usage-examples)
+	- [Using Shaarli as a blog, notepad, pastebin...](#using-shaarli-as-a-blog-notepad-pastebin)
+	- [RSS Feeds or Picture Wall for a specific search/tag](#rss-feeds-or-picture-wall-for-a-specific-searchtag)
+- [Configuration](#configuration)
+	- [Main data/options.php file](#main-dataoptionsphp-file)
+	- [Changing theme](#changing-theme)
+- [Backup](#backup)
+- [Login bruteforce protection](#login-bruteforce-protection)
+	- [List of all login attempts](#list-of-all-login-attempts)
+- [Troubleshooting](#troubleshooting)
+	- [I forgot my password !](#i-forgot-my-password-)
+	- [Exporting from Diigo](#exporting-from-diigo)
+	- [Importing from SemanticScuttle](#importing-from-semanticscuttle)
+	- [Importing from Mister Wong](#importing-from-mister-wong)
+	- [Hosting problems](#hosting-problems)
+	- [Dates are not properly formatted](#dates-are-not-properly-formatted)
+	- [Problems on CentOS servers](#problems-on-centos-servers)
+	- [My session expires ! I can't stay logged in](#my-session-expires--i-cant-stay-logged-in)
+	- [`Sessions do not seem to work correctly on your server`](#sessions-do-not-seem-to-work-correctly-on-your-server)
+	- [pubsubhubbub support](#pubsubhubbub-support)
+- [Notes](#notes)
+	- [Various hacks](#various-hacks)
+	- [Changing timestamp for a link](#changing-timestamp-for-a-link)
+- [Related software](#related-software)
+- [Other links](#other-links)
+- [FAQ](#faq)
+	- [Why did you create Shaarli ?](#why-did-you-create-shaarli-)
+	- [Why use Shaarli and not Delicious/Diigo ?](#why-use-shaarli-and-not-deliciousdiigo-)
+	- [What does Shaarli mean ?](#what-does-shaarli-mean-)
+- [Technical details](#technical-details)
+	- [Directory structure](#directory-structure)
+	- [Why not use a real database ? Files are slow !](#why-not-use-a-real-database--files-are-slow-)
+- [Wiki - TODO](#wiki---todo)
+
+<!-- /MarkdownTOC -->
+
+----------------------------------------
 
 # Basic Usage
 
@@ -71,6 +119,8 @@ It is possible to filter RSS/ATOM feeds and Picture Wall on a Shaarli to **only 
 
 # Configuration
 
+### Main data/options.php file
+
 To change the configuration, create the file `data/options.php`, example: 
 ```
     <?php
@@ -118,21 +168,25 @@ You have two ways of backing up your database:
 * **Export your links as HTML** (Menu `Tools` > `Export`). Restore by using the `Import` feature.
  * This can be done using the [shaarchiver](https://github.com/nodiscc/shaarchiver) tool. Example command: `./export-bookmarks.py --url=https://my.server.com/shaarli --username=myusername --password=mysupersecretpassword --download-dir=./ --type=all`
 
-# I forgot my password !
 
-Delete the file data/config.php and display the page again. You will be asked for a new login/password.
 
 # Login bruteforce protection
 Login form is protected against brute force attacks: 4 failed logins will ban the IP address from login for 30 minutes. Banned IPs can still browse links.
 
 To remove the current IP bans, delete the file `data/ipbans.php`
 
-# List of all login attempts
+## List of all login attempts
 
 The file `data/log.txt` shows all logins (successful or failed) and bans/lifted bans.
 Search for `failed` in this file to look for unauthorized login attempts.
 
-# Notes
+# Troubleshooting
+
+### I forgot my password !
+
+Delete the file data/config.php and display the page again. You will be asked for a new login/password.
+
+
 ### Exporting from Diigo
 
 If you export your bookmark from Diigo, make sure you use the Delicious export, not the Netscape export. (Their Netscape export is broken, and they don't seem to be interested in fixing it.)
@@ -143,11 +197,6 @@ To correctly import the tags from a [SemanticScuttle](http://semanticscuttle.sou
 
 ### Importing from Mister Wong
 See [this issue](https://github.com/sebsauvage/Shaarli/issues/146) for import tweaks.
-
-### Changing timestamp for a link
- * Look for `<input type="hidden" name="lf_linkdate" value="{$link.linkdate}">` in `tpl/editlink.tpl` (line 14)
- * Remove `type="hidden"` from this line
- * A new date/time field becomes available in the edit/new link dialog. You can set the timestamp manually by entering it in the format `YYYMMDD_HHMMS`.
 
 
 ### Hosting problems
@@ -196,12 +245,17 @@ Follow the instructions in the error message. Make sure you are accessing shaarl
 
 Download [publisher.php](https://pubsubhubbub.googlecode.com/git/publisher_clients/php/library/publisher.php) at the root of your Shaarli installation and set `$GLOBALS['config']['PUBSUBHUB_URL']` in your `config.php`
 
-
-### Misc hacks
+# Notes
+### Various hacks
 
  * [Example patch: add a new "via" field for links](Example-patch---add-new-via-field-for-links)
  * [Copy a Shaarli installation over SSH SCP, serve it locally with php cli](Copy-a-Shaarli-installation-over-SSH-SCP,-serve-it-locally-with-php-cli)
  * To display the array representing the data saved in datastore.php, use the following snippet
+
+### Changing timestamp for a link
+ * Look for `<input type="hidden" name="lf_linkdate" value="{$link.linkdate}">` in `tpl/editlink.tpl` (line 14)
+ * Remove `type="hidden"` from this line
+ * A new date/time field becomes available in the edit/new link dialog. You can set the timestamp manually by entering it in the format `YYYMMDD_HHMMS`.
 
 ```
 $data = "tZNdb9MwFIb... <Commented content inside datastore.php>";
