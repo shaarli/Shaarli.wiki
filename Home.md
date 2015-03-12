@@ -97,6 +97,8 @@ To change the configuration, create the file `data/options.php`, example:
  *  `OPEN_SHAARLI (false)` : If you set this option to true, anyone will be able to add/modify/delete/import/exports links without having to login.
  *   `HIDE_TIMESTAMPS (false)` : If you set this option to true, the date/time of each link will not be displayed (including in RSS Feed).
  *   `ENABLE_THUMBNAILS (true)` : Enable/disable thumbnails.
+ *   `RAINTPL_TMP (tmp/)` : Raintpl cache directory  (keep the trailing slash!)
+ *   `RAINTPL_TPL (tpl/) : Raintpl template directory (keep the trailing slash!). Edit this option if you want to change the rendering template (page structure) used by Shaarli. See [Changing template](#changing-template)
  *   `CACHEDIR ('cache')` : Directory where the thumbnails are stored.
  *   `ENABLE_LOCALCACHE (true)` : If you have a limited quota on your webspace, you can set this option to false: Shaarli will not generate thumbnails which need to be cached locally (vimeo, flickr, etc.). Thumbnails will still be visible for the services which do not use the local cache (youtube.com, imgur.com, dailymotion.com, imageshack.us)
  *   `UPDATECHECK_FILENAME ($GLOBALS['config']['DATADIR'].'/lastupdatecheck.txt')` : name of the file used to store available shaarli version.
@@ -115,6 +117,16 @@ To change the configuration, create the file `data/options.php`, example:
 See also:
  * [Download CSS styles for shaarlis listed in an opml file](https://github.com/shaarli/Shaarli/wiki/Download-CSS-styles-for-shaarlis-listed-in-an-opml-file)
 
+### Changing template
+
+| 💥 |  This feature is currently being worked on and will be improved in the next releases. Experimental.         |
+|---------|---------|
+
+ * Find the templae you'd like to install. See the list of available templates (TODO). Find it's git clone URL or download the zip archive for the template.
+ * In your Shaarli `tpl/` directory, run `git clone https://url/of/my-template/` or unpack the zip archive. There should now be a `my-template/` directory under the `tpl/` dir, containing directly all the template files.
+ * Edit `data/options.php` to have Shaarli use this template. Eg.
+
+    $GLOBALS['config']['RAINTPL_TPL'] = 'tpl/my-template/' ;
 
 # Backup
 
