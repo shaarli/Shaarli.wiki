@@ -126,7 +126,7 @@ See also:
  * In your Shaarli `tpl/` directory, run `git clone https://url/of/my-template/` or unpack the zip archive. There should now be a `my-template/` directory under the `tpl/` dir, containing directly all the template files.
  * Edit `data/options.php` to have Shaarli use this template. Eg.
 
-    $GLOBALS['config']['RAINTPL_TPL'] = 'tpl/my-template/' ;
+`$GLOBALS['config']['RAINTPL_TPL'] = 'tpl/my-template/' ;`
 
 # Backup
 
