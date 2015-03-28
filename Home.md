@@ -128,6 +128,8 @@ See also:
 
 `$GLOBALS['config']['RAINTPL_TPL'] = 'tpl/my-template/' ;`
 
+You can find a list of compatible templates in [Related Software](#Related-software)
+
 # Backup
 
 You have two ways of backing up your database:
@@ -244,6 +246,8 @@ Unofficial but relatedd work on Shaarli. If you maintain one of these, please ge
  * [shaarli-river](https://github.com/mknexen/shaarli-river) - an aggregator for shaarlis with many features 
  * [Shaarlo](https://github.com/DMeloni/shaarlo) - an aggregator for shaarlis with many features ([Demo](http://shaarli.fr/))
  * [kalvn/shaarli-blocks](https://github.com/kalvn/shaarli-blocks) - A template/theme for Shaarli
+ * [kalvn/Shaarli-Material](https://github.com/kalvn/Shaarli-Material) - 
+A theme (template) based on Google's Material Design for Shaarli, the superfast delicious clone.
  * [Vinm/Blue-theme-for Shaarli](https://github.com/Vinm/Blue-theme-for-Shaarli) - A template/theme for Shaarli ([unmaintained](https://github.com/Vinm/Blue-theme-for-Shaarli/issues/2), compatibility unknown)
  * [vivienhaese/shaarlitheme](https://github.com/vivienhaese/shaarlitheme) - A Shaarli fork meant to be run in an openshift instance
  * [tt-rss-shaarli](https://github.com/jcsaaddupuy/tt-rss-shaarli) - [TinyTiny RSS](http://tt-rss.org/) plugin that adds support for sharing articles with Shaarli
