@@ -269,7 +269,6 @@ A theme (template) based on Google's Material Design for Shaarli, the superfast 
  * [A list of working Shaarli aggregators](https://raw.githubusercontent.com/Oros42/find_shaarlis/master/annuaires.json)
  * [A list of some known Shaarlis](https://github.com/Oros42/shaarlis_list)
  * [Adieu Delicious, Diigo et StumbleUpon. Salut Shaarli ! - sebsauvage.net](http://sebsauvage.net/rhaa/index.php?2011/09/16/09/29/58-adieu-delicious-diigo-et-stumbleupon-salut-shaarli-) (fr) _16/09/2011 - the original post about Shaarli_
- * [Mentions of Shaarli in the press](Mentions-of-Shaarli-in-%22the-press%22)
  * [Original ideas/fixme/TODO page](http://sebsauvage.net/wiki/doku.php?id=php:shaarli:ideas)
  * [Original discussion page](http://sebsauvage.net/wiki/doku.php?id=php:shaarli:discussion) (fr)
  * [Original revisions history](http://sebsauvage.net/wiki/doku.php?id=php:shaarli:history)
