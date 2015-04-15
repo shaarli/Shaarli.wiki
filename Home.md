@@ -153,6 +153,7 @@ To change the configuration, create the file `data/options.php`, example:
  * `SHOW_ATOM (false)` : Show an `ATOM Feed` button next to the `Subscribe` (RSS) button. ATOM feeds are available at the address `?do=atom` regardless of this option.
  * `ARCHIVE_ORG (false)` : For each link, display a link to an archived version on archive.org
  * `ENABLE_RSS_PERMALINKS (true)`: choose whether the RSS item title link points directly to the link, or to the entry on Shaarli (permalink). `true` is the original Shaarli bahevior (point directly to the link)
+ * `HIDE_PUBLIC_LINKS (false)`: setting this to true hides all links, even public ones, for non-logged in users.
 
 
 ### Changing theme
