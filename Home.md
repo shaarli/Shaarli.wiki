@@ -171,7 +171,7 @@ See also:
 
 ### Changing template
 
-| 💥 |  This feature is currently being worked on and will be improved in the next releases. Experimental.         |
+| WARNING |  This feature is currently being worked on and will be improved in the next releases. Experimental.         |
 |---------|---------|
 
  * Find the template you'd like to install. See the list of available templates (TODO). Find it's git clone URL or download the zip archive for the template.
