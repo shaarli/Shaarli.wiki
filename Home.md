@@ -121,7 +121,7 @@ It is possible to filter RSS/ATOM feeds and Picture Wall on a Shaarli to **only 
  * The same method **also works for a full-text search** (_Search_ box) **and for the Picture Wall** (want to only see pictures about `nature`?)
  * You can also build the URL manually: `https://my.shaarli.domain/?do=rss&searchtags=nature`, `https://my.shaarli.domain/links/?do=picwall&searchterm=poney`
 
-![](rss-filter-1.png) ![](rss-filter-2.png)
+![](images/rss-filter-1.png) ![](images/rss-filter-2.png)
 
 # Configuration
 
