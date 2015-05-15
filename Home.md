@@ -294,7 +294,7 @@ Unofficial but relatedd work on Shaarli. If you maintain one of these, please ge
 ### Server apps
  * [shaarchiver](https://github.com/nodiscc/shaarchiver) - Archive your Shaarli bookmarks and their content
  * [shaarli-river](https://github.com/mknexen/shaarli-river) - An aggregator for shaarlis with many features 
- * [Shaarlo](https://github.com/DMeloni/shaarlo) - An aggregator for shaarlis with many features ([Demo](http://shaarli.fr/))
+ * [Shaarlo](https://github.com/DMeloni/shaarlo) - An aggregator for shaarlis with many features (a very popular running instance among french shaarliers: [shaarli.fr](http://shaarli.fr/))
  * [Shaarlimages](https://github.com/BoboTiG/shaarlimages) - An image-oriented aggregator for Shaarlis
  * [mknexen/shaarli-api](https://github.com/mknexen/shaarli-api) - A REST API for Shaarli
 
