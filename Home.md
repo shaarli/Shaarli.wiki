@@ -10,48 +10,50 @@ _Note: This documentation is available online at https://github.com/shaarli/Shaa
 
 <!-- MarkdownTOC depth=3 -->
 
-- [Basic Usage](#basic-usage)
-	- [Add the sharing button (_bookmarklet_) to your browser](#add-the-sharing-button-_bookmarklet_-to-your-browser)
-	- [Share links using the _bookmarklet_](#share-links-using-the-_bookmarklet_)
-- [Other usage examples](#other-usage-examples)
-	- [Using Shaarli as a blog, notepad, pastebin...](#using-shaarli-as-a-blog-notepad-pastebin)
-	- [RSS Feeds or Picture Wall for a specific search/tag](#rss-feeds-or-picture-wall-for-a-specific-searchtag)
-- [Configuration](#configuration)
-	- [Main data/options.php file](#main-dataoptionsphp-file)
-	- [Changing theme](#changing-theme)
-	- [Changing template](#changing-template)
-- [Backup](#backup)
-- [Troubleshooting](#troubleshooting)
-	- [I forgot my password !](#i-forgot-my-password-)
-	- [I'm locked out - Login bruteforce protection](#im-locked-out---login-bruteforce-protection)
-	- [List of all login attempts](#list-of-all-login-attempts)
-	- [Exporting from Diigo](#exporting-from-diigo)
-	- [Importing from SemanticScuttle](#importing-from-semanticscuttle)
-	- [Importing from Mister Wong](#importing-from-mister-wong)
-	- [Hosting problems](#hosting-problems)
-	- [Dates are not properly formatted](#dates-are-not-properly-formatted)
-	- [Problems on CentOS servers](#problems-on-centos-servers)
-	- [My session expires ! I can't stay logged in](#my-session-expires--i-cant-stay-logged-in)
-	- [`Sessions do not seem to work correctly on your server`](#sessions-do-not-seem-to-work-correctly-on-your-server)
-	- [pubsubhubbub support](#pubsubhubbub-support)
-- [Notes](#notes)
-	- [Various hacks](#various-hacks)
-	- [Changing timestamp for a link](#changing-timestamp-for-a-link)
-- [Related software](#related-software)
-	- [Server apps](#server-apps)
-	- [Android apps](#android-apps)
-	- [Themes & templates](#themes--templates)
-	- [Integrate Shaarli with other platforms](#integrate-shaarli-with-other-platforms)
-	- [Alternative to Shaarli](#alternative-to-shaarli)
-- [Other links](#other-links)
-- [FAQ](#faq)
-	- [Why did you create Shaarli ?](#why-did-you-create-shaarli-)
-	- [Why use Shaarli and not Delicious/Diigo ?](#why-use-shaarli-and-not-deliciousdiigo-)
-	- [What does Shaarli mean ?](#what-does-shaarli-mean-)
-- [Technical details](#technical-details)
-	- [Directory structure](#directory-structure)
-	- [Why not use a real database ? Files are slow !](#why-not-use-a-real-database--files-are-slow-)
-- [Wiki - TODO](#wiki---todo)
+- Basic Usage
+	- Add the sharing button (_bookmarklet_) to your browser
+	- Add Shaarli as a sharing service to Firefox
+	- Share links using the _bookmarklet_
+	- Sharing links using Firefox share
+- Other usage examples
+	- Using Shaarli as a blog, notepad, pastebin...
+	- RSS Feeds or Picture Wall for a specific search/tag
+- Configuration
+	- Main data/options.php file
+	- Changing theme
+	- Changing template
+- Backup
+- Troubleshooting
+	- I forgot my password !
+	- I'm locked out - Login bruteforce protection
+	- List of all login attempts
+	- Exporting from Diigo
+	- Importing from SemanticScuttle
+	- Importing from Mister Wong
+	- Hosting problems
+	- Dates are not properly formatted
+	- Problems on CentOS servers
+	- My session expires ! I can't stay logged in
+	- `Sessions do not seem to work correctly on your server`
+	- pubsubhubbub support
+- Notes
+	- Various hacks
+	- Changing timestamp for a link
+- Related software
+	- Server apps
+	- Android apps
+	- Themes & templates
+	- Integrate Shaarli with other platforms
+	- Alternative to Shaarli
+- Other links
+- FAQ
+	- Why did you create Shaarli ?
+	- Why use Shaarli and not Delicious/Diigo ?
+	- What does Shaarli mean ?
+- Technical details
+	- Directory structure
+	- Why not use a real database ? Files are slow !
+- Wiki - TODO
 
 <!-- /MarkdownTOC -->
 
@@ -71,6 +73,14 @@ _This bookmarklet button in compatible with Firefox, Opera, Chrome and Safari. U
 
 ![](images/bookmarklet.png)
 
+
+### Add Shaarli as a sharing service to Firefox
+
+ * Open your Shaarli and `Login`
+ * Click the `Tools` button in the top bar
+ * Click the `✚Add to Firefox social` button and accept the activation.
+
+
 ### Share links using the _bookmarklet_
 
  * When you are visiting a webpage you would like to share with Shaarli, click the _bookmarklet_ you just added.
@@ -81,6 +91,11 @@ _This bookmarklet button in compatible with Firefox, Opera, Chrome and Safari. U
  * Click `Save`.**Voila! Your link is now shared.**
 
 
+### Sharing links using Firefox share
+
+ * Add the sharing service as described above
+ * When you are visiting a webpage you would like to share with Shaarli, click the Firefox _Share_ button [[images/firefoxshare.png]]
+ * You can edit your link before and after saving, just like the bookmarklet above.
 
 
 # Other usage examples
