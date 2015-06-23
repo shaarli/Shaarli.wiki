@@ -430,6 +430,7 @@ Here is the directory structure of Shaarli and the purpose of the different file
 
 ### Development
 
+ * [Contributing to Shaarli](https://github.com/shaarli/Shaarli/tree/master/CONTRIBUTING.md)
  * [Running unit tests](Running-unit-tests)
  * Patches should try to stick to the [PHP Standard Recommendations](http://www.php-fig.org/psr/) (PSR), especially:
    * [PSR-1](http://www.php-fig.org/psr/psr-1/) - Basic Coding Standard
