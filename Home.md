@@ -10,50 +10,51 @@ _Note: This documentation is available online at https://github.com/shaarli/Shaa
 
 <!-- MarkdownTOC depth=3 -->
 
-- Basic Usage
-	- Add the sharing button (_bookmarklet_) to your browser
-	- Add Shaarli as a sharing service to Firefox
-	- Share links using the _bookmarklet_
-	- Sharing links using Firefox share
-- Other usage examples
-	- Using Shaarli as a blog, notepad, pastebin...
-	- RSS Feeds or Picture Wall for a specific search/tag
-- Configuration
-	- Main data/options.php file
-	- Changing theme
-	- Changing template
-- Backup
-- Troubleshooting
-	- I forgot my password !
-	- I'm locked out - Login bruteforce protection
-	- List of all login attempts
-	- Exporting from Diigo
-	- Importing from SemanticScuttle
-	- Importing from Mister Wong
-	- Hosting problems
-	- Dates are not properly formatted
-	- Problems on CentOS servers
-	- My session expires ! I can't stay logged in
-	- `Sessions do not seem to work correctly on your server`
-	- pubsubhubbub support
-- Notes
-	- Various hacks
-	- Changing timestamp for a link
-- Related software
-	- Server apps
-	- Android apps
-	- Themes & templates
-	- Integrate Shaarli with other platforms
-	- Alternative to Shaarli
-- Other links
-- FAQ
-	- Why did you create Shaarli ?
-	- Why use Shaarli and not Delicious/Diigo ?
-	- What does Shaarli mean ?
-- Technical details
-	- Directory structure
-	- Why not use a real database ? Files are slow !
-- Wiki - TODO
+- [Basic Usage](#basic-usage)
+	- [Add the sharing button (_bookmarklet_) to your browser](#add-the-sharing-button-_bookmarklet_-to-your-browser)
+	- [Add Shaarli as a sharing service to Firefox](#add-shaarli-as-a-sharing-service-to-firefox)
+	- [Share links using the _bookmarklet_](#share-links-using-the-_bookmarklet_)
+	- [Sharing links using Firefox share](#sharing-links-using-firefox-share)
+- [Other usage examples](#other-usage-examples)
+	- [Using Shaarli as a blog, notepad, pastebin...](#using-shaarli-as-a-blog-notepad-pastebin)
+	- [RSS Feeds or Picture Wall for a specific search/tag](#rss-feeds-or-picture-wall-for-a-specific-searchtag)
+- [Configuration](#configuration)
+	- [Main data/options.php file](#main-dataoptionsphp-file)
+	- [Changing theme](#changing-theme)
+	- [Changing template](#changing-template)
+- [Backup](#backup)
+- [Troubleshooting](#troubleshooting)
+	- [I forgot my password !](#i-forgot-my-password-)
+	- [I'm locked out - Login bruteforce protection](#im-locked-out---login-bruteforce-protection)
+	- [List of all login attempts](#list-of-all-login-attempts)
+	- [Exporting from Diigo](#exporting-from-diigo)
+	- [Importing from SemanticScuttle](#importing-from-semanticscuttle)
+	- [Importing from Mister Wong](#importing-from-mister-wong)
+	- [Hosting problems](#hosting-problems)
+	- [Dates are not properly formatted](#dates-are-not-properly-formatted)
+	- [Problems on CentOS servers](#problems-on-centos-servers)
+	- [My session expires ! I can't stay logged in](#my-session-expires--i-cant-stay-logged-in)
+	- [`Sessions do not seem to work correctly on your server`](#sessions-do-not-seem-to-work-correctly-on-your-server)
+	- [pubsubhubbub support](#pubsubhubbub-support)
+- [Notes](#notes)
+	- [Various hacks](#various-hacks)
+	- [Changing timestamp for a link](#changing-timestamp-for-a-link)
+- [Related software](#related-software)
+	- [Server apps](#server-apps)
+	- [Android apps](#android-apps)
+	- [Themes & templates](#themes--templates)
+	- [Integrate Shaarli with other platforms](#integrate-shaarli-with-other-platforms)
+	- [Alternative to Shaarli](#alternative-to-shaarli)
+- [Other links](#other-links)
+- [FAQ](#faq)
+	- [Why did you create Shaarli ?](#why-did-you-create-shaarli-)
+	- [Why use Shaarli and not Delicious/Diigo ?](#why-use-shaarli-and-not-deliciousdiigo-)
+	- [What does Shaarli mean ?](#what-does-shaarli-mean-)
+- [Technical details](#technical-details)
+	- [Directory structure](#directory-structure)
+	- [Development](#development)
+	- [Why not use a real database ? Files are slow !](#why-not-use-a-real-database--files-are-slow-)
+- [Wiki - TODO](#wiki---todo)
 
 <!-- /MarkdownTOC -->
 
@@ -400,22 +401,29 @@ Here is the directory structure of Shaarli and the purpose of the different file
 
 ```
     index.php : Main program.
+	application/ : Shaarli classes
+		├── LinkDB.php
+		└── Utils.php
+	tests/ : Shaarli unitary & functional tests
+		├── LinkDBTest.php
+		├── utils  # utilities to ease testing
+		│   └── ReferenceLinkDB.php
+		└── UtilsTest.php
     COPYING : Shaarli license.
     inc/ : Includes (libraries, CSS…)
-        shaarli.css : Shaarli stylesheet.
-        jquery.min.js : jQuery javascript library.
-        jquery-ui.min.js : jQuery-UI javascript library.
-        jquery-MIT-LICENSE.txt: jQuery license.
-        jquery.lazyload.min.js: LazyLoad javascript library.
-        rain.tpl.class.php : RainTPL templating library.
+    	├── awesomplete.*: tags autocompletion library
+    	├── blazy.*: picture wall lazy image loading library
+        ├── shaarli.css, reset.css : Shaarli stylesheet.
+        ├── qr.* : qr code generation library
+        └──rain.tpl.class.php : RainTPL templating library.
     tpl/ : RainTPL templates for Shaarli. They are used to build the pages.
     images/ : Images and icons used in Shaarli.
     data/ : Directory where data is stored (bookmark database, configuration, logs, banlist…)
-        config.php : Shaarli configuration (login, password, timezone, title…)
-        datastore.php : Your link database (compressed).
-        ipban.php : IP address ban system data.
-        lastupdatecheck.txt : Update check timestamp file (used to check every 24 hours if a new version of Shaarli is available).
-        log.txt : login/IPban log.
+        ├── config.php : Shaarli configuration (login, password, timezone, title…)
+        ├── datastore.php : Your link database (compressed).
+        ├── ipban.php : IP address ban system data.
+        ├── lastupdatecheck.txt : Update check timestamp file (used to check every 24 hours if a new version of Shaarli is available).
+        └──log.txt : login/IPban log.
     cache/ : Directory containing the thumbnails cache. This directory is automatically created. You can erase it anytime you want.
     tmp/ : Temporary directory for compiled RainTPL templates. This directory is automatically created. You can erase it anytime you want.
 ```
