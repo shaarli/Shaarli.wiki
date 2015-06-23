@@ -42,23 +42,3 @@ zend_extension=xdebug.so
 ```bash
 $ make test
 ```
-
-### Development notes
-The main aspects of the PR are to:
-* move the `LinkDB` class from `index.php` to its own file
-* add test coverage for its methods
- * nominal usage cases
- * some corner cases as well ;-)
-
-#### Syntax
-I've tried to stick to the [PHP Standard Recommendations](http://www.php-fig.org/psr/) (PSR), especially:
-* [PSR-1](http://www.php-fig.org/psr/psr-1/) - Basic Coding Standard
-* [PSR-2](http://www.php-fig.org/psr/psr-2/) - Coding Style Guide
-
-To this effect:
-* missing comments have been added
-* all comments have been unified to follow the same style
-* code syntax has been unified to follow the same style
- * indentation
- * spacing
- * braces, brackets
