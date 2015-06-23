@@ -420,6 +420,10 @@ Here is the directory structure of Shaarli and the purpose of the different file
     tmp/ : Temporary directory for compiled RainTPL templates. This directory is automatically created. You can erase it anytime you want.
 ```
 
+### Development
+
+ * [Running unit tests](Running-unit-tests)
+
 ### Why not use a real database ? Files are slow !
 
 Does browsing [this page](http://sebsauvage.net/links/) feel slow ? Try browsing older pages, too.
