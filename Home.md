@@ -139,9 +139,11 @@ It is possible to filter RSS/ATOM feeds and Picture Wall on a Shaarli to **only 
 
 # Configuration
 
-### Main data/options.php file
+### Main data/config.php file
 
-To change the configuration, create the file `data/options.php`, example: 
+Once your Shaarli's instance is installed, the file `data/config.php` containing all settings is generated. You can edit values in this file.
+
+Example: 
 ```
     <?php
     $GLOBALS['config']['LINKS_PER_PAGE'] = 30;
@@ -150,7 +152,9 @@ To change the configuration, create the file `data/options.php`, example:
     ?>
 ```
 
-**Do not edit config options in index.php! Your changes would be lost when you upgrade.** The following parameters are available (parameters (default value)):
+**Do not edit config options in index.php! Your changes would be lost.** 
+
+The following parameters are available (parameters (default value)):
 
  * `DATADIR ('data')` : This is the name of the subdirectory where Shaarli stores is data file. You can change it for better security.
  * `CONFIG_FILE ($GLOBALS['config']['DATADIR'].'/config.php')` : Name of file which is used to store login/password.
