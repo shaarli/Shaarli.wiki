@@ -9,8 +9,7 @@ See also:
 
 ## RainTPL template
 
-| WARNING |  This feature is currently being worked on and will be improved in the next releases. Experimental.         |
-|---------|---------|
+*WARNING - This feature is currently being worked on and will be improved in the next releases. Experimental.*
 
 * Find the template you'd like to install (see the list of [available templates](Related software))
 * Find it's git clone URL or download the zip archive for the template.
@@ -22,3 +21,34 @@ $GLOBALS['config']['RAINTPL_TPL'] = 'tpl/my-template/';
 ```
 
 A list of compatible templates is available in [[Related Software]].
+
+### Example installation: AlbinoMouse template
+With the following configuration:
+* Apache 2 / PHP 5.6
+* user sites are enabled, e.g. `/home/user/public_html/somedir` is served as `http://localhost/~user/somedir`
+* `http` is the name of the Apache user
+
+```bash
+$ cd ~/public_html
+
+# clone repositories
+$ git clone https://github.com/shaarli/Shaarli.git shaarli
+$ pushd shaarli/tpl
+$ git clone https://github.com/alexisju/albinomouse-template.git -b am-dev
+$ popd
+
+# set access rights for Apache
+$ chgrp -R http shaarli
+$ chmod g+rwx shaarli shaarli/cache shaarli/data shaarli/pagecache shaarli/tmp
+```
+
+Get config written:
+* go to the freshly installed site
+* fill the install form
+* log in to Shaarli
+
+Edit Shaarli's [configuration](Configuration):
+```bash
+# the file should be owned by Apache, thus not writeable => sudo
+$ sudo sed -i s=tpl=tpl/albinomouse-template=g shaarli/data/config.php
+```
