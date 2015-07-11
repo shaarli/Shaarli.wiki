@@ -19,7 +19,7 @@ _Note: This documentation is available online at https://github.com/shaarli/Shaa
 	- [Using Shaarli as a blog, notepad, pastebin...](#using-shaarli-as-a-blog-notepad-pastebin)
 	- [RSS Feeds or Picture Wall for a specific search/tag](#rss-feeds-or-picture-wall-for-a-specific-searchtag)
 - [Configuration](#configuration)
-	- [Main data/options.php file](#main-dataoptionsphp-file)
+	- [Main data/config.php file](#main-dataoptionsphp-file)
 	- [Changing theme](#changing-theme)
 	- [Changing template](#changing-template)
 - [Backup](#backup)
@@ -194,7 +194,7 @@ See also:
 
  * Find the template you'd like to install. See the list of available templates (TODO). Find it's git clone URL or download the zip archive for the template.
  * In your Shaarli `tpl/` directory, run `git clone https://url/of/my-template/` or unpack the zip archive. There should now be a `my-template/` directory under the `tpl/` dir, containing directly all the template files.
- * Edit `data/options.php` to have Shaarli use this template. Eg.
+ * Edit `data/config.php` to have Shaarli use this template. Eg.
 
 `$GLOBALS['config']['RAINTPL_TPL'] = 'tpl/my-template/' ;`
 
