@@ -19,7 +19,7 @@ _Note: This documentation is available online at https://github.com/shaarli/Shaa
 	- [Using Shaarli as a blog, notepad, pastebin...](#using-shaarli-as-a-blog-notepad-pastebin)
 	- [RSS Feeds or Picture Wall for a specific search/tag](#rss-feeds-or-picture-wall-for-a-specific-searchtag)
 - [Configuration](#configuration)
-	- [Main data/config.php file](#main-dataoptionsphp-file)
+	- [Main data/config.php file](#main-dataconfigphp-file)
 	- [Changing theme](#changing-theme)
 	- [Changing template](#changing-template)
 - [Backup](#backup)
@@ -141,43 +141,44 @@ It is possible to filter RSS/ATOM feeds and Picture Wall on a Shaarli to **only 
 
 ### Main data/config.php file
 
-Once your Shaarli's instance is installed, the file `data/config.php` containing all settings is generated. You can edit values in this file.
+Once your Shaarli instance is installed, the file `data/config.php` is generated. It contains all settings, and can be edited to customize values.
 
 Example: 
-```
-    <?php
-    $GLOBALS['config']['LINKS_PER_PAGE'] = 30;
-    $GLOBALS['config']['HIDE_TIMESTAMPS'] = true;
-    $GLOBALS['config']['ENABLE_THUMBNAILS'] = false;  
-    ?>
+```php
+<?php
+$GLOBALS['config']['LINKS_PER_PAGE'] = 30;
+$GLOBALS['config']['HIDE_TIMESTAMPS'] = true;
+$GLOBALS['config']['ENABLE_THUMBNAILS'] = false;  
+?>
 ```
 
 **Do not edit config options in index.php! Your changes would be lost.** 
 
-The following parameters are available (parameters (default value)):
+The following parameters are available:
 
- * `DATADIR ('data')` : This is the name of the subdirectory where Shaarli stores is data file. You can change it for better security.
- * `CONFIG_FILE ($GLOBALS['config']['DATADIR'].'/config.php')` : Name of file which is used to store login/password.
- * `DATASTORE ($GLOBALS['config']['DATADIR'].'/datastore.php')` : Name of file which contains the link database.
- *  `LINKS_PER_PAGE (20)` : Default number of links per page displayed.
- *  `IPBANS_FILENAME ($GLOBALS['config']['DATADIR'].'/ipbans.php')` : Name of file which records login attempts and IP bans.
- *  `BAN_AFTER (4)` : An IP address will be banned after this many failed login attempts.
- *  `BAN_DURATION (1800)` : Duration of ban (in seconds). (1800 seconds = 30 minutes)
- *  `OPEN_SHAARLI (false)` : If you set this option to true, anyone will be able to add/modify/delete/import/exports links without having to login.
- *   `HIDE_TIMESTAMPS (false)` : If you set this option to true, the date/time of each link will not be displayed (including in RSS Feed).#related-software
- *   `ENABLE_THUMBNAILS (true)` : Enable/disable thumbnails.
- *   `RAINTPL_TMP (tmp/)` : Raintpl cache directory  (keep the trailing slash!)
- *   `RAINTPL_TPL (tpl/)` : Raintpl template directory (keep the trailing slash!). Edit this option if you want to change the rendering template (page structure) used by Shaarli. See [Changing template](#changing-template)
- *   `CACHEDIR ('cache')` : Directory where the thumbnails are stored.
- *   `ENABLE_LOCALCACHE (true)` : If you have a limited quota on your webspace, you can set this option to false: Shaarli will not generate thumbnails which need to be cached locally (vimeo, flickr, etc.). Thumbnails will still be visible for the services which do not use the local cache (youtube.com, imgur.com, dailymotion.com, imageshack.us)
- *   `UPDATECHECK_FILENAME ($GLOBALS['config']['DATADIR'].'/lastupdatecheck.txt')` : name of the file used to store available shaarli version.
- *   `UPDATECHECK_INTERVAL (86400)` : Delay between new Shaarli version check. 86400 seconds = 24 hours. Note that if you do not login for a week, Shaarli will not check for new version for a week.
- * `ENABLE_UPDATECHECK`: Determines whether Shaarli check for new releases at https://github.com/shaarli/Shaarli
- * `SHOW_ATOM (false)` : Show an `ATOM Feed` button next to the `Subscribe` (RSS) button. ATOM feeds are available at the address `?do=atom` regardless of this option.
- * `ARCHIVE_ORG (false)` : For each link, display a link to an archived version on archive.org
- * `ENABLE_RSS_PERMALINKS (true)`: choose whether the RSS item title link points directly to the link, or to the entry on Shaarli (permalink). `true` is the original Shaarli bahevior (point directly to the link)
- * `HIDE_PUBLIC_LINKS (false)`: setting this to true hides all links, even public ones, for non-logged in users.
-
+| Parameter | Default value | Description |
+|------|-------|--------------------------|
+| `DATADIR` | `'data'` | Subdirectory where Shaarli stores its data files. You can change it for better security. |
+| `CONFIG_FILE` | `$GLOBALS['config']['DATADIR'].'/config.php'` | File used to store login and password hash |
+| `DATASTORE` | `$GLOBALS['config']['DATADIR'].'/datastore.php'` | File containing the link database |
+| `LINKS_PER_PAGE` | `20` | Number of links displayed per page |
+| `IPBANS_FILENAME` | `$GLOBALS['config']['DATADIR'].'/ipbans.php'` | File recording failed login attempts and IP bans |
+| `BAN_AFTER` | `4` | Login failure treshold before being banned |
+| `BAN_DURATION` | `1800` (30 minutes) | Duration of an IP ban, in seconds |
+| `OPEN_SHAARLI` | `false` | If set to `true`, everyone will be able to add, edit and remove links, as well as configure Shaarli |
+| `HIDE_TIMESTAMPS` | `false` | Do not show link timestamps |
+| `ENABLE_THUMBNAILS` | `true` | Enable image thumbnails |
+| `RAINTPL_TMP` | `'tmp/'` | RainTPL cache directory (keep the trailing slash!) |
+| `RAINTPL_TPL` | `'tpl/'` | RainTPL template directory (keep the trailing slash!) |
+| `CACHEDIR` | `'cache'` | Thumbnail cache directory |
+| `ENABLE_LOCALCACHE` | `true` | Set to `false` to disable local thumbnail cache, e.g. due to limited disk quotas |
+| `UPDATECHECK_FILENAME` | `$GLOBALS['config']['DATADIR'].'/lastupdatecheck.txt'` | File to store the latest Shaarli version |
+| `UPDATECHECK_INTERVAL` | `86400` (24 hours) | Delay between version checks (requires to be logged in) |
+| `ENABLE_UPDATECHECK` | set during installation | Whether Shaarli checks for new releases at https://github.com/shaarli/Shaarli |
+| `SHOW_ATOM` | `false` | Show an `ATOM Feed` button next to the `Subscribe` (RSS) button. ATOM feeds are available at the address `?do=atom` regardless of this option. |
+| `ARCHIVE_ORG` | `false` | For each link, display a link to an archived version on archive.org |
+| `ENABLE_RSS_PERMALINKS` | `true` | Whether the RSS item title link points directly to the link (`true`), or to the entry on Shaarli (permalink) (`false`) |
+| `HIDE_PUBLIC_LINKS` | `false` | Hide all links to non-logged users |
 
 ### Changing theme
  * Shaarli's apparence can be modified by editing CSS rules in `inc/user.css`. This file allows to override rules defined in the main `inc/shaarli.css` (only add changed rules), or define a whole new theme.
