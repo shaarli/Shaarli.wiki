@@ -52,3 +52,69 @@ Every hook function has a `$data` parameter. Its content differs for each hooks.
 #### Filling templates placeholder
 
 #### Data manipulation
+
+### It's not working!
+
+Use `demo_plugin` as a functional example. It covers most of the plugin system features.
+
+If it's still not working, please [open an issue](https://github.com/shaarli/Shaarli/issues/new).
+
+### Hooks
+
+#### render_header
+
+##### Data
+
+##### Template placeholders
+
+#### render_includes
+
+##### Data
+
+##### Template placeholders
+
+#### render_footer
+
+##### Data
+
+##### Template placeholders
+
+#### render_linklist
+
+##### Data
+
+##### Template placeholders
+
+#### render_editlink
+
+##### Data
+
+##### Template placeholders
+
+#### render_tools
+
+##### Data
+
+##### Template placeholders
+
+#### render_picwall
+
+##### Data
+
+##### Template placeholders
+
+#### render_tagcloud
+
+##### Data
+
+##### Template placeholders
+
+#### render_daily
+
+##### Data
+
+##### Template placeholders
+
+#### savelink
+
+##### Data
