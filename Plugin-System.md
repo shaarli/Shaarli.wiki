@@ -1,4 +1,6 @@
-## What can I do with plugins?
+## Developper API
+
+### What can I do with plugins?
 
 The plugin system let you:
 
@@ -6,7 +8,7 @@ The plugin system let you:
   * alter data before templates rendering.
   * alter data before saving new links.
 
-## How can I create a plugin for Shaarli?
+### How can I create a plugin for Shaarli?
 
 First, chose a plugin name, such as `demo_plugin`.
 
@@ -21,7 +23,7 @@ You should have the following tree view:
 |   |---| demo_plugin.php
 ```
 
-## Understanding hooks
+### Understanding hooks
 
 A plugin is a set of functions. Each function will be triggered by the plugin system at certain point in Shaarli execution.
 
@@ -37,9 +39,9 @@ For exemple, if my plugin want to add data to the header, this function is neede
 
 If this function is declared, and the plugin enabled, it will be called every time Shaarli is rendering the header.
 
-## Plugin's data
+### Plugin's data
 
-### Parameters
+#### Parameters
 
 Every hook function has a `$data` parameter. Its content differs for each hooks.
 
@@ -47,6 +49,6 @@ Every hook function has a `$data` parameter. Its content differs for each hooks.
 
     return $data;
 
-### Filling templates placeholder
+#### Filling templates placeholder
 
-### Data manipulation
+#### Data manipulation
