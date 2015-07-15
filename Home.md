@@ -33,7 +33,7 @@ _Note: This documentation is available online at https://github.com/shaarli/Shaa
 	- [`Sessions do not seem to work correctly on your server`](#sessions-do-not-seem-to-work-correctly-on-your-server)
 	- [pubsubhubbub support](#pubsubhubbub-support)
 - [Plugins](#plugins)
-        - [Plugin System Developper API](#plugins-system-dev-api)
+	- [Plugin System Developper API](#plugins-system-dev-api)
 - [Notes](#notes)
 	- [Various hacks](#various-hacks)
 	- [Changing timestamp for a link](#changing-timestamp-for-a-link)
