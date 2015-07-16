@@ -1,3 +1,43 @@
+[**I am a user.** Plugin User Guide.](#plugin-user-guide)
+
+[**I am a template designer.** Guide for template designer.](#guide-for-template-designer)
+
+[**I am a developper.** Developper API.](#developper-api)
+
+## Plugin User Guide
+
+### Manage plugins
+
+In `config.php`, change $GLOBALS['config']['ENABLED_PLUGINS'] array:
+
+```php
+$GLOBALS['config']['ENABLED_PLUGINS']
+```
+
+Full list:
+
+```php
+$GLOBALS['config']['ENABLED_PLUGINS'] = array(
+    'qrcode', 'archiveorg', 'readityourself', 'playvideos',
+    'wallabag', 'markdown', 'addlink_toolbar',
+);
+```
+
+### List of plugins
+
+Plugin maintained by the community:
+
+  * Archive.org
+  * Markdown
+  * Play videos
+  * QRCode
+  * Wallabag
+  * ReadItYourself
+  * Addlink in toolbar
+
+
+## Guide for template designer
+
 ## Developper API
 
 ### What can I do with plugins?
