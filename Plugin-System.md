@@ -63,31 +63,112 @@ If it's still not working, please [open an issue](https://github.com/shaarli/Sha
 
 #### render_header
 
+Triggered on every page.
+
+Allow plugin to add content in page headers.
+
 ##### Data
 
+`$data` is an array containing:
+
+  * `_PAGE_`: current target page (eg: `linklist`, `picwall`, etc.).
+  * `_LOGGEDIN_`: true if user is logged in, false otherwise.
+
 ##### Template placeholders
+
+Items can be displayed in templates by adding an entry in `$data['<placeholder>']` array.
+
+List of placeholders:
+
+  * buttons_toolbar: after the list of buttons in the header.
+
+![buttons_toolbar_example](http://i.imgur.com/ssJUOrt.png)
+
+  * fields_toolbar: after search fields in the header.
+
+> Note: This will only be called in linklist.
+
+![fields_toolbar_example](http://i.imgur.com/3GMifI2.png)
 
 #### render_includes
 
+Triggered on every page.
+
+Allow plugin to include their own CSS files.
+
 ##### Data
 
+`$data` is an array containing:
+
+  * `_PAGE_`: current target page (eg: `linklist`, `picwall`, etc.).
+  * `_LOGGEDIN_`: true if user is logged in, false otherwise.
+
 ##### Template placeholders
+
+Items can be displayed in templates by adding an entry in `$data['<placeholder>']` array.
+
+List of placeholders:
+
+  * css_files: called after loading default CSS.
+
+> Note: only add the path of the CSS file. E.g: `plugins/demo_plugin/custom_demo.css`.
 
 #### render_footer
 
+Triggered on every page.
+
+Allow plugin to add content in page footer and include their own JS files.
+
 ##### Data
 
+`$data` is an array containing:
+
+  * `_PAGE_`: current target page (eg: `linklist`, `picwall`, etc.).
+  * `_LOGGEDIN_`: true if user is logged in, false otherwise.
+
 ##### Template placeholders
+
+Items can be displayed in templates by adding an entry in `$data['<placeholder>']` array.
+
+List of placeholders:
+
+  * text: called after the end of the footer text.
+
+![text_example](http://i.imgur.com/L5S2YEH.png)
+
+  * js_files: called at the end of the page, to include custom JS scripts.
+
+> Note: only add the path of the JS file. E.g: `plugins/demo_plugin/custom_demo.js`.
 
 #### render_linklist
 
+Triggered when `linklist` is displayed (list of links, permalink, search, tag filtered, etc.).
+
+It allows to add content at the begining and end of the page, after every link displayed and to alter link data.
+
 ##### Data
+
+`$data` is an array containing:
+
+  * `_LOGGEDIN_`: true if user is logged in, false otherwise.
+  * All templates data, including links.
 
 ##### Template placeholders
 
+  * `action_plugin`: next to the button "private only" at the top and bottom of the page.
+  * `link_plugin`: for every link, between permalink and link URL.
+  * `plugin_start_zone`: before displaying the template content.
+  * `plugin_end_zone`: after displaying the template content.
+
 #### render_editlink
 
+
+
 ##### Data
+
+`$data` is an array containing:
+
+* All templates data.
 
 ##### Template placeholders
 
@@ -95,11 +176,20 @@ If it's still not working, please [open an issue](https://github.com/shaarli/Sha
 
 ##### Data
 
+`$data` is an array containing:
+
+* All templates data.
+
 ##### Template placeholders
 
 #### render_picwall
 
 ##### Data
+
+`$data` is an array containing:
+
+* `_LOGGEDIN_`: true if user is logged in, false otherwise.
+* All templates data.
 
 ##### Template placeholders
 
@@ -107,14 +197,33 @@ If it's still not working, please [open an issue](https://github.com/shaarli/Sha
 
 ##### Data
 
+`$data` is an array containing:
+
+* `_LOGGEDIN_`: true if user is logged in, false otherwise.
+* All templates data.
+
 ##### Template placeholders
 
 #### render_daily
 
 ##### Data
 
+`$data` is an array containing:
+
+  * `_LOGGEDIN_`: true if user is logged in, false otherwise.
+  * All templates data.
+
 ##### Template placeholders
 
 #### savelink
 
 ##### Data
+
+`$data` is an array containing the link being saved:
+
+  * title
+  * url
+  * description
+  * linkdate
+  * private
+  * tags
