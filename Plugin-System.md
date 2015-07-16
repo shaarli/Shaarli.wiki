@@ -61,6 +61,19 @@ If it's still not working, please [open an issue](https://github.com/shaarli/Sha
 
 ### Hooks
 
+| Hooks         | Description   |
+| ------------- |:-------------:|
+| [render_header](#render_header) | Allow plugin to add content in page headers. |
+| [render_includes](#render_includes) | Allow plugin to include their own CSS files. |
+| [render_footer](#render_footer) | Allow plugin to add content in page footer and include their own JS files. | 
+| [render_linklist](#render_linklist) | It allows to add content at the begining and end of the page, after every link displayed and to alter link data. |
+| [render_editlink](#render_editlink) |  . |
+| [render_picwall](#render_picwall) |  . |
+| [render_tagcloud](#render_tagcloud) |  . |
+| [render_daily](#render_daily) |  . |
+| [savelink](#savelink) |  . |
+
+
 #### render_header
 
 Triggered on every page.
@@ -155,14 +168,30 @@ It allows to add content at the begining and end of the page, after every link d
 
 ##### Template placeholders
 
+Items can be displayed in templates by adding an entry in `$data['<placeholder>']` array.
+
+List of placeholders:
   * `action_plugin`: next to the button "private only" at the top and bottom of the page.
+
+![action_plugin_example](http://i.imgur.com/Q12PWg0.png)
+
   * `link_plugin`: for every link, between permalink and link URL.
+
+![link_plugin_example](http://i.imgur.com/3oDPhWx.png)
+
   * `plugin_start_zone`: before displaying the template content.
+
+![plugin_start_zone_example](http://i.imgur.com/OVBkGy3.png)
+
   * `plugin_end_zone`: after displaying the template content.
+
+![plugin_end_zone_example](http://i.imgur.com/6IoRuop.png)
 
 #### render_editlink
 
+Triggered when the link edition form is displayed.
 
+Allow to add fields in the form, or display elements.
 
 ##### Data
 
@@ -171,6 +200,8 @@ It allows to add content at the begining and end of the page, after every link d
 * All templates data.
 
 ##### Template placeholders
+
+edit_link_plugin
 
 #### render_tools
 
