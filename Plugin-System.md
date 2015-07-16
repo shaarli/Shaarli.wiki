@@ -67,11 +67,12 @@ If it's still not working, please [open an issue](https://github.com/shaarli/Sha
 | [render_includes](#render_includes) | Allow plugin to include their own CSS files. |
 | [render_footer](#render_footer) | Allow plugin to add content in page footer and include their own JS files. | 
 | [render_linklist](#render_linklist) | It allows to add content at the begining and end of the page, after every link displayed and to alter link data. |
-| [render_editlink](#render_editlink) |  . |
-| [render_picwall](#render_picwall) |  . |
-| [render_tagcloud](#render_tagcloud) |  . |
-| [render_daily](#render_daily) |  . |
-| [savelink](#savelink) |  . |
+| [render_editlink](#render_editlink) |  Allow to add fields in the form, or display elements. |
+| [render_tools](#render_tools) |  Allow to add content at the end of the page. |
+| [render_picwall](#render_picwall) |  Allow to add content at the top and bottom of the page. |
+| [render_tagcloud](#render_tagcloud) |  Allow to add content at the top and bottom of the page. |
+| [render_daily](#render_daily) |  Allow to add content at the top and bottom of the page, the bottom of each link and to alter data. |
+| [savelink](#savelink) | Allow to alter the link being saved in the datastore. |
 
 
 #### render_header
@@ -303,7 +304,7 @@ List of placeholders:
 
   * `link_plugin`: used at bottom of each link.
 
-http://i.imgur.com/hzhMfSZ.png
+![link_plugin_example](http://i.imgur.com/hzhMfSZ.png)
 
   * `plugin_start_zone`: before displaying the template content.
 
