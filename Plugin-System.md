@@ -171,6 +171,7 @@ It allows to add content at the begining and end of the page, after every link d
 Items can be displayed in templates by adding an entry in `$data['<placeholder>']` array.
 
 List of placeholders:
+
   * `action_plugin`: next to the button "private only" at the top and bottom of the page.
 
 ![action_plugin_example](http://i.imgur.com/Q12PWg0.png)
@@ -197,45 +198,45 @@ Allow to add fields in the form, or display elements.
 
 `$data` is an array containing:
 
-* All templates data.
+  * All templates data.
 
 ##### Template placeholders
 
-edit_link_plugin
+Items can be displayed in templates by adding an entry in `$data['<placeholder>']` array.
+
+List of placeholders:
+
+  * `edit_link_plugin`: after tags field.
+
+![edit_link_plugin_example](http://i.imgur.com/5u17Ens.png)
 
 #### render_tools
 
+Triggered when the "tools" page is displayed.
+
+Allow to add content at the end of the page.
+
 ##### Data
 
 `$data` is an array containing:
 
-* All templates data.
+  * All templates data.
 
 ##### Template placeholders
+
+Items can be displayed in templates by adding an entry in `$data['<placeholder>']` array.
+
+List of placeholders:
+
+  * `tools_plugin`: at the end of the page.
+
+![tools_plugin_example](http://i.imgur.com/Bqhu9oQ.png)
 
 #### render_picwall
 
-##### Data
+Triggered when picwall is displayed.
 
-`$data` is an array containing:
-
-* `_LOGGEDIN_`: true if user is logged in, false otherwise.
-* All templates data.
-
-##### Template placeholders
-
-#### render_tagcloud
-
-##### Data
-
-`$data` is an array containing:
-
-* `_LOGGEDIN_`: true if user is logged in, false otherwise.
-* All templates data.
-
-##### Template placeholders
-
-#### render_daily
+Allow to add content at the top and bottom of the page.
 
 ##### Data
 
@@ -246,7 +247,73 @@ edit_link_plugin
 
 ##### Template placeholders
 
+Items can be displayed in templates by adding an entry in `$data['<placeholder>']` array.
+
+List of placeholders:
+
+  * `plugin_start_zone`: before displaying the template content.
+
+  * `plugin_end_zone`: after displaying the template content.
+
+![plugin_start_end_zone_example](http://i.imgur.com/tVTQFER.png)
+
+#### render_tagcloud
+
+Triggered when tagcloud is displayed.
+
+Allow to add content at the top and bottom of the page.
+
+##### Data
+
+`$data` is an array containing:
+
+  * `_LOGGEDIN_`: true if user is logged in, false otherwise.
+  * All templates data.
+
+##### Template placeholders
+
+Items can be displayed in templates by adding an entry in `$data['<placeholder>']` array.
+
+List of placeholders:
+
+  * `plugin_start_zone`: before displaying the template content.
+
+  * `plugin_end_zone`: after displaying the template content.
+
+![plugin_start_end_zone_example](http://i.imgur.com/vHmyT3a.png)
+
+#### render_daily
+
+Triggered when tagcloud is displayed.
+
+Allow to add content at the top and bottom of the page, the bottom of each link and to alter data.
+
+##### Data
+
+`$data` is an array containing:
+
+  * `_LOGGEDIN_`: true if user is logged in, false otherwise.
+  * All templates data, including links.
+
+##### Template placeholders
+
+Items can be displayed in templates by adding an entry in `$data['<placeholder>']` array.
+
+List of placeholders:
+
+  * `link_plugin`: used at bottom of each link.
+
+http://i.imgur.com/hzhMfSZ.png
+
+  * `plugin_start_zone`: before displaying the template content.
+
+  * `plugin_end_zone`: after displaying the template content.
+
 #### savelink
+
+Triggered when a link is save (new link or edit).
+
+Allow to alter the link being saved in the datastore.
 
 ##### Data
 
