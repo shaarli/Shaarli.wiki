@@ -1,8 +1,8 @@
 [**I am a user.** Plugin User Guide.](#plugin-user-guide)
 
-[**I am a template designer.** Guide for template designer.](#guide-for-template-designer)
-
 [**I am a developper.** Developper API.](#developper-api)
+
+[**I am a template designer.** Guide for template designer.](#guide-for-template-designer)
 
 ## Plugin User Guide
 
@@ -36,7 +36,7 @@ Plugin maintained by the community:
   * Addlink in toolbar
 
 
-## Guide for template designer
+
 
 ## Developper API
 
@@ -396,3 +396,5 @@ Allow to alter the link being saved in the datastore.
   * linkdate
   * private
   * tags
+
+## Guide for template designer
