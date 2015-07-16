@@ -29,16 +29,13 @@ $GLOBALS['config']['ENABLED_PLUGINS'] = array(
 
 Plugin maintained by the community:
 
-  * Archive.org
-  * Markdown
-  * Play videos
-  * QRCode
-  * Wallabag
-  * ReadItYourself
-  * Addlink in toolbar
-
-
-
+  * Archive.org - add a clickable icon to every link to archive.org.
+  * Addlink in toolbar - add a field to paste new links URL in toolbar.
+  * Markdown - write and display Shaare in Markdown.
+  * Play videos - popup to play all videos displayed in linklist.
+  * QRCode - add a clickable icon generating a QRCode for every link.
+  * ReadItYourself - add a clickable icon for ReadItYourself.
+  * Wallabag - add a clickable icon for Wallabag.
 
 ## Developper API
 
