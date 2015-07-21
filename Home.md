@@ -24,10 +24,7 @@ _Note: This documentation is available online at https://github.com/shaarli/Shaa
 	- [Various hacks](#various-hacks)
 	- [Changing timestamp for a link](#changing-timestamp-for-a-link)
 - [Other links](#other-links)
-- [FAQ](#faq)
-	- [Why did you create Shaarli ?](#why-did-you-create-shaarli-)
-	- [Why use Shaarli and not Delicious/Diigo ?](#why-use-shaarli-and-not-deliciousdiigo-)
-	- [What does Shaarli mean ?](#what-does-shaarli-mean-)
+- [[FAQ]]
 - [Technical details](#technical-details)
 	- [[Directory structure]]
 	- [Development](#development)
@@ -160,28 +157,7 @@ This will output the internal representation of the datastore, "unobfuscated" (i
 
 # FAQ
 
-### Why did you create Shaarli ?
 
-I was a StumbleUpon user. Then I got fed up with they big toolbar. I switched to delicious, which was lighter, faster and more beautiful. Until Yahoo bought it. Then the export API broke all the time, delicious became slow and was ditched by Yahoo. I switched to Diigo, which is not bad, but does too much. And Diigo is sslllooooowww and their Firefox extension a bit buggy. And… oh… **their Firefox addon sends to Diigo every single URL you visit** (Don't believe me ? Use [Tamper Data](https://addons.mozilla.org/en-US/firefox/addon/tamper-data/) and open any page).
-
-Enough is enough. Saving simple links should not be a complicated heavy thing. I ditched them all and wrote my own: Shaarli. It's simple, but it does the job and does it well. And my data is not hosted on a foreign server, but on my server.
-
-### Why use Shaarli and not Delicious/Diigo ?
-
-With Shaarli:
-
-*     The data is yours: It's hosted on your server.
-*     Never fear of having your data locked-in.
-*     Never fear to have your data sold to third party.
-*     Your private links are not hosted on a third party server.
-*     You are not tracked by browser addons (like Diigo does)
-*     You can change the look and feel of the pages if you want.
-*     You can change the behaviour of the program.
-*     It's magnitude faster than most bookmarking services.
-
-### What does Shaarli mean ?
-
-Shaarli is for shaaring your links.
 
 
 
