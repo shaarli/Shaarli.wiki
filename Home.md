@@ -29,7 +29,7 @@ _Note: This documentation is available online at https://github.com/shaarli/Shaa
 	- [Why use Shaarli and not Delicious/Diigo ?](#why-use-shaarli-and-not-deliciousdiigo-)
 	- [What does Shaarli mean ?](#what-does-shaarli-mean-)
 - [Technical details](#technical-details)
-	- [Directory structure](#directory-structure)
+	- [[Directory structure]]
 	- [Development](#development)
 	- [Why not use a real database ? Files are slow !](#why-not-use-a-real-database--files-are-slow-)
 - [[TODO]]
@@ -199,39 +199,6 @@ Shaarli is for shaaring your links.
 * Shaarli relies on `HTTP_REFERER` for some functions (like redirects and clicking on tags). If you have disabled or masqueraded `HTTP_REFERER` in your browser, some features of Shaarli may not work
 * `magic_quotes` is a horrible option of php which is often activated on servers. No serious developer should rely on this horror to secure their code against SQL injections. You should disable it (and Shaarli expects this option to be disabled). Nevertheless, I have added code to cope with magic_quotes on, so you should not be bothered even on crappy hosts.
 * Small hashes are used to make a link to an entry in Shaarli. They are unique. In fact, the date of the items (eg.20110923_150523) is hashed with CRC32, then converted to base64 and some characters are replaced. They are always 6 characters longs and use only A-Z a-z 0-9 - _ and @.
-
-### Directory structure
-
-Here is the directory structure of Shaarli and the purpose of the different files:
-
-```
-    index.php : Main program.
-	application/ : Shaarli classes
-		├── LinkDB.php
-		└── Utils.php
-	tests/ : Shaarli unitary & functional tests
-		├── LinkDBTest.php
-		├── utils  # utilities to ease testing
-		│   └── ReferenceLinkDB.php
-		└── UtilsTest.php
-    COPYING : Shaarli license.
-    inc/ : Includes (libraries, CSS…)
-    	├── awesomplete.*: tags autocompletion library
-    	├── blazy.*: picture wall lazy image loading library
-        ├── shaarli.css, reset.css : Shaarli stylesheet.
-        ├── qr.* : qr code generation library
-        └──rain.tpl.class.php : RainTPL templating library.
-    tpl/ : RainTPL templates for Shaarli. They are used to build the pages.
-    images/ : Images and icons used in Shaarli.
-    data/ : Directory where data is stored (bookmark database, configuration, logs, banlist…)
-        ├── config.php : Shaarli configuration (login, password, timezone, title…)
-        ├── datastore.php : Your link database (compressed).
-        ├── ipban.php : IP address ban system data.
-        ├── lastupdatecheck.txt : Update check timestamp file (used to check every 24 hours if a new version of Shaarli is available).
-        └──log.txt : login/IPban log.
-    cache/ : Directory containing the thumbnails cache. This directory is automatically created. You can erase it anytime you want.
-    tmp/ : Temporary directory for compiled RainTPL templates. This directory is automatically created. You can erase it anytime you want.
-```
 
 ### Development
 
