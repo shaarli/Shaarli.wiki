@@ -1,0 +1,31 @@
+
+- [[Home]]
+- Installation
+ - Server requirements
+ - Server configuration
+ - Shaarli configuration
+- Usage
+ - Sharing button (bookmarklet)
+ - Firefox share
+ - Shaarli as a blog, notepad, pastebin
+ - RSS feeds
+- How To
+ - Backup your links
+ - Import and export links
+ - Copy an existing installation over SSH, serve it locally
+ - Download CSS styles from an OPML list
+ - Report an issue
+- [[Troubleshooting]]
+- Development
+ - Coding guidelines
+ - Directory structure
+ - 3rd party libraries
+ - [[Plugin system]]
+ - Static analysis
+ - [[Theming]]
+ - Unit tests
+- About
+ - FAQ
+ - Other links
+ - [[Related software]]
+ - TODO
