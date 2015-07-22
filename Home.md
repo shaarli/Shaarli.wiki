@@ -10,14 +10,7 @@ _Note: This documentation is available online at https://github.com/shaarli/Shaa
 
 <!-- MarkdownTOC depth=3 -->
 
-- [Basic Usage](#basic-usage)
-	- [Add the sharing button (_bookmarklet_) to your browser](#add-the-sharing-button-_bookmarklet_-to-your-browser)
-	- [Add Shaarli as a sharing service to Firefox](#add-shaarli-as-a-sharing-service-to-firefox)
-	- [Share links using the _bookmarklet_](#share-links-using-the-_bookmarklet_)
-	- [Sharing links using Firefox share](#sharing-links-using-firefox-share)
-- [Other usage examples](#other-usage-examples)
-	- [Using Shaarli as a blog, notepad, pastebin...](#using-shaarli-as-a-blog-notepad-pastebin)
-	- [RSS Feeds or Picture Wall for a specific search/tag](#rss-feeds-or-picture-wall-for-a-specific-searchtag)
+- [[Usage]]
 - [Backup](#backup)
 - [[Troubleshooting]]
 - [Notes](#notes)
@@ -35,80 +28,6 @@ _Note: This documentation is available online at https://github.com/shaarli/Shaa
 
 ------------------------------------------------------------------
 
-# Basic Usage
-
-### Add the sharing button (_bookmarklet_) to your browser
-
- * Open your Shaarli and `Login`
- * Click the `Tools` button in the top bar
- * Drag the **`✚Shaare link` button**, and drop it to your browser's bookmarks bar.
-
-_This bookmarklet button in compatible with Firefox, Opera, Chrome and Safari. Under Opera, you can't drag'n drop the button: You have to right-click on it and add a bookmark to your personal toolbar._
-
-![](images/bookmarklet.png)
-
-
-### Add Shaarli as a sharing service to Firefox
-
- * Open your Shaarli and `Login`
- * Click the `Tools` button in the top bar
- * Click the `✚Add to Firefox social` button and accept the activation.
-
-
-### Share links using the _bookmarklet_
-
- * When you are visiting a webpage you would like to share with Shaarli, click the _bookmarklet_ you just added.
- * A window opens.
-  * You can freely edit title, description, tags... to find it later using the text search or tag filtering.
-  * You will be able to edit this link later using the ![](https://raw.githubusercontent.com/shaarli/Shaarli/master/images/edit_icon.png) edit button.
-  * You can also check the “Private” box so that the link is saved but only visible to you. 
- * Click `Save`.**Voila! Your link is now shared.**
-
-
-### Sharing links using Firefox share
-
- * Add the sharing service as described above
- * When you are visiting a webpage you would like to share with Shaarli, click the Firefox _Share_ button [[images/firefoxshare.png]]
- * You can edit your link before and after saving, just like the bookmarklet above.
-
-
-# Other usage examples
-Shaarli can be used:
-
- * to share, comment and save interesting links and news
- * to bookmark useful/frequent personal links (as private links) and share them between computers
- * as a minimal blog/microblog/writing platform (no character limit)
- * as a read-it-later list (for example items tagged `readlater`)
- * to draft and save articles/ideas
- * to keep code snippets
- * to keep notes and documentation
- * as a shared clipboard between machines
- * as a todo list
- * to store playlists (e.g. with the `music` or `video` tags)
- * to keep extracts/comments from webpages that may disappear
- * to keep track of ongoing discussions (for example items tagged `discussion`)
- * [to feed RSS aggregators](http://shaarli.chassegnouf.net/?9Efeiw) (planets) with specific tags
- * to feed other social networks, blogs... using RSS feeds and external services (dlvr.it, ifttt.com ...)
-
-### Using Shaarli as a blog, notepad, pastebin...
-
- * Go to your Shaarli setup and log in
- * Click the `Add Link` button
- * To share text only, do not enter any URL in the corresponding input field and click `Add Link`
- * Pick a title and enter your article, or note, in the description field; add a few tags; optionally check `Private` then click `Save`
- * Voilà!  Your article is now published (privately if you selected that option) and accessible using its permalink.
-
-
-### RSS Feeds or Picture Wall for a specific search/tag
-It is possible to filter RSS/ATOM feeds and Picture Wall on a Shaarli to **only display results of a specific search, or for a specific tag**. For example, if you want to subscribe only to links tagged `photography`:
- * Go to the desired Shaarli instance.
- * Search for the `photography` tag in the _Filter by tag_ box. Links tagged `photography` are displayed.
- * Click on the `RSS Feed` button.
- * You are presented with an RSS feed showing only these links. Subscribe to it to receive only updates with this tag.
- * The same method **also works for a full-text search** (_Search_ box) **and for the Picture Wall** (want to only see pictures about `nature`?)
- * You can also build the URL manually: `https://my.shaarli.domain/?do=rss&searchtags=nature`, `https://my.shaarli.domain/links/?do=picwall&searchterm=poney`
-
-![](images/rss-filter-1.png) ![](images/rss-filter-2.png)
 
 # Backup
 
