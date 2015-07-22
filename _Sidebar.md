@@ -4,11 +4,10 @@
  - Server requirements
  - [[Server configuration]]
  - [[Shaarli configuration]]
-- Usage
+- [[Usage]]
  - [[Sharing button]] (bookmarklet)
  - [[Firefox share]]
- - Shaarli as a blog, notepad, pastebin
- - RSS feeds
+ - [[RSS feeds]]
 - How To
  - Backup your links
  - Import and export links
