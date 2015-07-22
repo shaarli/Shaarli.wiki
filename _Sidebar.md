@@ -5,8 +5,8 @@
  - [[Server configuration]]
  - [[Shaarli configuration]]
 - Usage
- - Sharing button (bookmarklet)
- - Firefox share
+ - [[Sharing button]] (bookmarklet)
+ - [[Firefox share]]
  - Shaarli as a blog, notepad, pastebin
  - RSS feeds
 - How To
