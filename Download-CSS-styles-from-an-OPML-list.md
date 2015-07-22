@@ -1,7 +1,7 @@
 ###Download CSS styles for shaarlis listed in an opml file
 Example php script:
 
-```
+```php
 <!---- ?php -->
 <!---- Copyright (c) 2014 Nicolas Delsaux (https://github.com/Riduidel) -->
 <!---- License: zlib (http://www.gzip.org/zlib/zlib_license.html) -->
