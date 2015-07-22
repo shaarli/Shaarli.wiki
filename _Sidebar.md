@@ -1,29 +1,28 @@
-
 - [[Home]]
 - Installation
- - Server requirements
- - [[Server configuration]]
- - [[Shaarli configuration]]
+    - Server requirements
+    - [[Server configuration]]
+    - [[Shaarli configuration]]
 - [[Usage]]
- - [[Sharing button]] (bookmarklet)
- - [[Firefox share]]
- - [[RSS feeds]]
+    - [[Sharing button]] (bookmarklet)
+    - [[Firefox share]]
+    - [[RSS feeds]]
 - How To
- - [[Backup, restore, import and export]]
- - [[Copy an existing installation over SSH and serve it locally]]
- - [[Download CSS styles from an OPML list]]
- - Report an issue
+    - [[Backup, restore, import and export]]
+    - [[Copy an existing installation over SSH and serve it locally]]
+    - [[Download CSS styles from an OPML list]]
+    - Report an issue
 - [[Troubleshooting]]
 - [[Development]]
- - Coding guidelines
- - [[Directory structure]]
- - 3rd party libraries
- - [[Plugin system]]
- - [[Security]]
- - Static analysis
- - [[Theming]]
- - [[Unit tests]]
+    - Coding guidelines
+    - [[Directory structure]]
+    - 3rd party libraries
+    - [[Plugin system]]
+    - [[Security]]
+    - Static analysis
+    - [[Theming]]
+    - [[Unit tests]]
 - About
- - [[FAQ]]
- - [[Community & Related software]]
- - [[TODO]]
+    - [[FAQ]]
+    - [[Community & Related software]]
+    - [[TODO]]
