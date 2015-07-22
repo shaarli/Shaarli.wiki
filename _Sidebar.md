@@ -9,10 +9,9 @@
  - [[Firefox share]]
  - [[RSS feeds]]
 - How To
- - Backup your links
- - Import and export links
- - Copy an existing installation over SSH, serve it locally
- - Download CSS styles from an OPML list
+ - [[Backup, restore, import and export]]
+ - [[Copy an existing installation over SSH and serve it locally]]
+ - [[Download CSS styles from an OPML list]]
  - Report an issue
 - [[Troubleshooting]]
 - Development
