@@ -28,7 +28,7 @@ _Note: This documentation is available online at https://github.com/shaarli/Shaa
 	- [[Directory structure]]
 	- [Development](#development)
 	- [Why not use a real database ? Files are slow !](#why-not-use-a-real-database--files-are-slow-)
-- [[Community - Related software]]
+- [[Community & Related software]]
 - [[TODO]]
 
 <!-- /MarkdownTOC -->
