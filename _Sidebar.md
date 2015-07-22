@@ -14,11 +14,12 @@
  - [[Download CSS styles from an OPML list]]
  - Report an issue
 - [[Troubleshooting]]
-- Development
+- [[Development]]
  - Coding guidelines
  - [[Directory structure]]
  - 3rd party libraries
  - [[Plugin system]]
+ - [[Security]]
  - Static analysis
  - [[Theming]]
  - [[Unit tests]]
