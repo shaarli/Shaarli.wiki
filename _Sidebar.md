@@ -2,8 +2,8 @@
 - [[Home]]
 - Installation
  - Server requirements
- - Server configuration
- - Shaarli configuration
+ - [[Server configuration]]
+ - [[Shaarli configuration]]
 - Usage
  - Sharing button (bookmarklet)
  - Firefox share
