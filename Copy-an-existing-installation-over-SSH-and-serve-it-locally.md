@@ -1,6 +1,6 @@
 Example bash script:
 
-```
+```bash
 #!/bin/bash
 #Description: Copy a Shaarli installation over SSH/SCP, serve it locally with php-cli
 #Will create a local-shaarli/ directory when you run it, backup your Shaarli there, and serve it locally.
@@ -53,7 +53,7 @@ _main
 
 This outputs:
 
-```
+```bash
 $ ./local-shaarli.sh
 PHP 5.6.0RC4 Development Server started at Mon Sep  1 21:56:19 2014
 Listening on http://localhost:7431
