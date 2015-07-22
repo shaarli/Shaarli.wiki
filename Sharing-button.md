@@ -4,7 +4,7 @@
  * Click the `Tools` button in the top bar
  * Drag the **`✚Shaare link` button**, and drop it to your browser's bookmarks bar.
 
-_This bookmarklet button in compatible with Firefox, Opera, Chrome and Safari. Under Opera, you can't drag'n drop the button: You have to right-click on it and add a bookmark to your personal toolbar._
+_This bookmarklet button is compatible with Firefox, Opera, Chrome and Safari. Under Opera, you can't drag'n drop the button: You have to right-click on it and add a bookmark to your personal toolbar._
 
 ![](images/bookmarklet.png)
 
