@@ -18,14 +18,13 @@
 - [[Troubleshooting]]
 - Development
  - Coding guidelines
- - Directory structure
+ - [[Directory structure]]
  - 3rd party libraries
  - [[Plugin system]]
  - Static analysis
  - [[Theming]]
- - Unit tests
+ - [[Unit tests]]
 - About
- - FAQ
- - Other links
- - [[Related software]]
- - TODO
+ - [[FAQ]]
+ - [[Community & Related software]]
+ - [[TODO]]
