@@ -17,7 +17,7 @@
     - Coding guidelines
     - [[Directory structure]]
     - 3rd party libraries
-    - [[Plugin system]]
+    - [[Plugin System]]
     - [[Security]]
     - Static analysis
     - [[Theming]]
