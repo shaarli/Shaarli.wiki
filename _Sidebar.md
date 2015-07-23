@@ -19,7 +19,7 @@
     - 3rd party libraries
     - [[Plugin System]]
     - [[Security]]
-    - Static analysis
+    - [[Static analysis]]
     - [[Theming]]
     - [[Unit tests]]
 - About
