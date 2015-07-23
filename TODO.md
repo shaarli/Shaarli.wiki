@@ -1,3 +1,3 @@
-* translate (new page can be called Home.fr, Home.es ... and linked from Home)
 * add more screenshots
-* add developer documentation (storage architecture, classes and functions, security handling, ...)
+* improve developer documentation: storage architecture, classes and functions, security handling...
+* add server configuration examples: lighthttpd, nginx
