@@ -1,7 +1,7 @@
 ## Login
 ### I forgot my password!
 
-Delete the file data/config.php and display the page again. You will be asked for a new login/password.
+Delete the file `data/config.php` and display the page again. You will be asked for a new login/password.
 
 ### I'm locked out - Login bruteforce protection
 Login form is protected against brute force attacks: 4 failed logins will ban the IP address from login for 30 minutes. Banned IPs can still browse links.
@@ -41,7 +41,7 @@ Shaarli tries to sniff the language of the browser (using HTTP_ACCEPT_LANGUAGE h
 On **CentOS**/RedHat derivatives, you may need to install the `php-mbstring` package.
 
 
-### My session expires ! I can't stay logged in
+### My session expires! I can't stay logged in
 This can be caused by several things:
 
 * Your php installation may not have a proper directory setup for session files. (eg. on Free.fr you need to create a  `session` directory on the root of your website.) You may need to create the session directory of set it up.
