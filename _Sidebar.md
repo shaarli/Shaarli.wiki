@@ -14,7 +14,7 @@
     - Report an issue
 - [[Troubleshooting]]
 - [[Development]]
-    - Coding guidelines
+    - [[Coding guidelines]]
     - [[Directory structure]]
     - 3rd party libraries
     - [[Plugin System]]
