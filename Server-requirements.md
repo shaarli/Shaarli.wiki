@@ -25,5 +25,5 @@ PHP 7.0 information:
 ### Extensions
 Extension | Required? | Usage
 ---|:---:|---
-[`php-mbstring`](http://php.net/manual/en/book.mbstring.php) | CentOS, Fedora, RHEL, Windows | multibyte string support
+[`php-mbstring`](http://php.net/manual/en/book.mbstring.php) | CentOS, Fedora, RHEL, Windows | multibyte (Unicode) string support
 [`php-gd`](http://php.net/manual/en/book.image.php) | - | thumbnail resizing
