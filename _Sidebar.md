@@ -11,7 +11,6 @@
     - [[Backup, restore, import and export]]
     - [[Copy an existing installation over SSH and serve it locally]]
     - [[Download CSS styles from an OPML list]]
-    - Report an issue
 - [[Troubleshooting]]
 - [[Development]]
     - [[Coding guidelines]]
