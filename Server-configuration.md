@@ -1,4 +1,8 @@
-*Example host/virtualhost configurations for popular web servers*
+*Example virtual host configurations for popular web servers*
+
+- [Apache](#apache)
+- [LightHttpd](#lighthttpd) (empty)
+- [Nginx](#nginx) (WIP)
 
 ## Prerequisites
 * Shaarli is installed in a directory readable/writeable by the user
