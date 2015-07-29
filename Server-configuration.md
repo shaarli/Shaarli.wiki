@@ -17,7 +17,7 @@ Related guides:
 
 ## Apache
 ### Minimal
-```xml
+```apache
 <VirtualHost *:80>
     ServerName   shaarli.my-domain.org
     DocumentRoot /absolute/path/to/shaarli/
@@ -30,7 +30,7 @@ See:
 * [Apache/PHP - error log per VirtualHost](http://stackoverflow.com/q/176) (StackOverflow)
 * [PHP: php_value vs php_admin_value and the use of php_flag explained](PHP: php_value vs php_admin_value and the use of php_flag explained)
 
-```xml
+```apache
 <VirtualHost *:80>
     ServerName   shaarli.my-domain.org
     DocumentRoot /absolute/path/to/shaarli/
@@ -47,7 +47,7 @@ See:
 ```
 
 ### Standard - Keep access and error logs
-```xml
+```apache
 <VirtualHost *:80>
     ServerName   shaarli.my-domain.org
     DocumentRoot /absolute/path/to/shaarli/
@@ -59,7 +59,9 @@ See:
 ```
 
 ### Paranoid - Redirect HTTP (:80) to HTTPS (:443)
-```xml
+See [Server-side TLS](https://wiki.mozilla.org/Security/Server_Side_TLS#Apache) (Mozilla).
+
+```apache
 <VirtualHost *:443>
     ServerName   shaarli.my-domain.org
     DocumentRoot /absolute/path/to/shaarli/
