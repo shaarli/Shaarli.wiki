@@ -138,7 +138,7 @@ listen.owner = john
 listen.group = users
 ```
 
-```bash
+```nginx
 # /etc/nginx/nginx.conf
 user john users;
 
@@ -150,7 +150,7 @@ http {
 ### Minimal
 _WARNING: Use for development only!_ 
 
-```
+```nginx
 user john users;
 worker_processes  1;
 events {
@@ -196,7 +196,7 @@ The previous setup is sufficient for development purposes, but has several major
 
 To solve this, we will split Nginx configuration in several parts, that will be included when needed:
 
-```
+```nginx
 # /etc/nginx/deny.conf
 location ~ /\. {
     # deny access to dotfiles
@@ -213,7 +213,7 @@ location ~ ~$ {
 }
 ```
 
-```
+```nginx
 # /etc/nginx/php.conf
 location ~ (index)\.php$ {
     # proxy PHP requests to PHP-FPM
@@ -223,7 +223,7 @@ location ~ (index)\.php$ {
 }
 ```
 
-```
+```nginx
 # /etc/nginx/static_assets.conf
 location ~* \.(?:ico|css|js|gif|jpe?g|png)$ {
     expires    max;
@@ -232,7 +232,7 @@ location ~* \.(?:ico|css|js|gif|jpe?g|png)$ {
 }
 ```
 
-```
+```nginx
 # /etc/nginx/nginx.conf
 [...]
 
