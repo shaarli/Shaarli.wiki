@@ -15,7 +15,7 @@
 - [[Development]]
     - [[Coding guidelines]]
     - [[Directory structure]]
-    - 3rd party libraries
+    - [[3rd party libraries]]
     - [[Plugin System]]
     - [[Security]]
     - [[Static analysis]]
