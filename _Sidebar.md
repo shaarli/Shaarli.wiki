@@ -13,6 +13,7 @@
     - [[Download CSS styles from an OPML list]]
 - [[Troubleshooting]]
 - [[Development]]
+    - [[GnuPG signature]]
     - [[Coding guidelines]]
     - [[Directory structure]]
     - [[3rd party libraries]]
