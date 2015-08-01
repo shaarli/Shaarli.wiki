@@ -1,13 +1,16 @@
-[Gnu Privacy Guard](https://gnupg.org/) (GnuPG) is an Open Source implementation of the [Pretty Good Privacy](https://en.wikipedia.org/wiki/Pretty_Good_Privacy#OpenPGP) (OpenPGP) specification. Its main purposes are digital authentication, signature and encryption.
+[Gnu Privacy Guard](https://gnupg.org/) (GnuPG) is an Open Source implementation of the [Pretty Good 
+Privacy](https://en.wikipedia.org/wiki/Pretty_Good_Privacy#OpenPGP) (OpenPGP) specification. Its main purposes are digital authentication, 
+signature and encryption.
 
 It is often used by the [FLOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software) community to verify:
-- Linux package signatures: Debian [SecureApt](https://wiki.debian.org/SecureApt), ArchLinux [Master Keys](https://www.archlinux.org/master-keys/)
+- Linux package signatures: Debian [SecureApt](https://wiki.debian.org/SecureApt), ArchLinux [Master 
+Keys](https://www.archlinux.org/master-keys/)
 - [SCM](https://en.wikipedia.org/wiki/Revision_control) releases & maintainer identity
 
 ## Generate a GPG key
 See [Generating a GPG key for Git tagging](http://stackoverflow.com/a/16725717).
 
-Phase One:
+### gpg - provide identity information
 ```bash
 $ gpg --gen-key
 
@@ -31,11 +34,12 @@ disks) during the prime generation; this gives the random number
 generator a better chance to gain enough entropy.
 ```
 
+### gpg - entropy interlude
 At this point, you will:
 - be prompted for a secure password to protect your key (the input method will depend on your Desktop Environment and configuration)
 - be asked to use your machine's input devices (mouse, keyboard, etc.) to generate random entropy; this step _may take some time_ 
 
-Phase Two:
+### gpg - key creation confirmation
 ```bash
 gpg: key A9D53A3E marked as ultimately trusted
 public and secret key created and signed.
@@ -49,10 +53,26 @@ uid       [ultimate] Marvin the Paranoid Android <marvin@h2g2.net>
 sub   rsa2048/8C0EACF1 2015-07-31
 ```
 
-## Create and push a GPG-signed tag
-See  [Git - Maintaining a project - Tagging your releases](http://git-scm.com/book/en/v2/Distributed-Git-Maintaining-a-Project#Tagging-Your-Releases).
+### gpg - submit your public key to a PGP server (Optional)
+``` bash
+$ gpg --keyserver pgp.mit.edu --send-keys A9D53A3E
+```
 
-Step 1: bump Shaarli's version
+## Create and push a GPG-signed tag
+See  [Git - Maintaining a project - Tagging your 
+releases](http://git-scm.com/book/en/v2/Distributed-Git-Maintaining-a-Project#Tagging-Your-Releases).
+
+### Prerequisites
+This guide assumes that you have:
+- a GPG key matching your GitHub authentication credentials
+    - i.e., the email address identified by the GPG key is the same as the one in your `~/.gitconfig` 
+- a GitHub fork of Shaarli
+- a local clone of your Shaarli fork, with the following remotes:
+    - `origin` pointing to your GitHub fork
+    - `upstream` pointing to the main Shaarli repository
+- maintainer permissions on the main Shaarli repository (to push the signed tag)
+
+### Bump Shaarli's version
 ```bash
 $ cd /path/to/shaarli
 
@@ -71,9 +91,10 @@ $ git commit -s -m "Bump version to v0.5.0"
 $ git push origin v0.5.0
 ```
 
-Step 2: create a Pull Request and merge it
+### Create and merge a Pull Request
+This one is pretty straightforward ;-)
 
-Step 3: release a signed tag
+### Create and push a signed tag
 ```bash
 # update your local copy
 $ git checkout master
