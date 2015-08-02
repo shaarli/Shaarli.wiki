@@ -11,7 +11,7 @@ See also:
 
 *WARNING - This feature is currently being worked on and will be improved in the next releases. Experimental.*
 
-* Find the template you'd like to install (see the list of [available templates](Related software))
+* Find the template you'd like to install (see the list of [[available templates|Theming#community-themes--templates]])
 * Find it's git clone URL or download the zip archive for the template.
 * In your Shaarli `tpl/` directory, run `git clone https://url/of/my-template/` or unpack the zip archive.
  * There should now be a `my-template/` directory under the `tpl/` dir, containing directly all the template files.
@@ -55,7 +55,7 @@ Get config written:
 * fill the install form
 * log in to Shaarli
 
-Edit Shaarli's [configuration](Configuration):
+Edit Shaarli's [[configuration|Shaarli configuration]]:
 ```bash
 # the file should be owned by Apache, thus not writeable => sudo
 $ sudo sed -i s=tpl=tpl/albinomouse-template=g shaarli/data/config.php
