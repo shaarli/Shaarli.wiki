@@ -42,7 +42,7 @@ $ cd ~/public_html
 # clone repositories
 $ git clone https://github.com/shaarli/Shaarli.git shaarli
 $ pushd shaarli/tpl
-$ git clone https://github.com/alexisju/albinomouse-template.git -b am-dev
+$ git clone https://github.com/alexisju/albinomouse-template.git
 $ popd
 
 # set access rights for Apache
