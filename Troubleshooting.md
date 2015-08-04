@@ -1,6 +1,7 @@
 ## Browser
 ### Redirections issues (HTTP Referer)
-Depending on its configuration, your browser may remove or alter (spoof) HTTP referers.
+Depending on its configuration and installed plugins, the browser may remove or alter (spoof) HTTP referers, thus preventing Shaarli from properly redirecting between pages.
+
 See:
 - [HTTP referer](https://en.wikipedia.org/wiki/HTTP_referer) (Wikipedia)
 - [Improve online privacy by controlling referrer information](http://www.ghacks.net/2015/01/22/improve-online-privacy-by-controlling-referrer-information/)
