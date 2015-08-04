@@ -1,4 +1,4 @@
-![logo](../images/doc-logo.png)
+# Shaarli wiki
 
 Welcome to the [Shaarli](https://github.com/shaarli/Shaarli/) wiki!
 
