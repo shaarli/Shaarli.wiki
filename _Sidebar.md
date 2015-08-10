@@ -11,6 +11,7 @@
     - [[Backup, restore, import and export]]
     - [[Copy an existing installation over SSH and serve it locally]]
     - [[Download CSS styles from an OPML list]]
+    - [[Datastore hacks]]
 - [[Troubleshooting]]
 - [[Development]]
     - [[GnuPG signature]]
