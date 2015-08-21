@@ -1,5 +1,6 @@
 - [[Home]]
 - Installation
+    - [[Download]]
     - [[Server requirements]]
     - [[Server configuration]]
     - [[Shaarli configuration]]
