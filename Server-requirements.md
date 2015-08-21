@@ -10,7 +10,7 @@ Version | Status | Shaarli compatibility
 :---:|:---:|:---:
 5.6 | Supported | :white_check_mark:
 5.5 | Supported | :white_check_mark:
-5.4 | Supported | :white_check_mark:
+5.4 | EOL: 2015-09-14 | :white_check_mark:
 5.3 | EOL: 2014-08-14 | :white_check_mark:
 
 See also:
