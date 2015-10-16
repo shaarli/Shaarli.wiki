@@ -1,8 +1,8 @@
-> Note: Plugin current status - in developpement (not merged into master).
+> Note: Plugin current status - in development (not merged into master).
 
 [**I am a user.** Plugin User Guide.](#plugin-user-guide)
 
-[**I am a developper.** Developper API.](#developper-api)
+[**I am a developer.** Developer API.](#developper-api)
 
 [**I am a template designer.** Guide for template designer.](#guide-for-template-designer)
 
@@ -37,7 +37,7 @@ Plugin maintained by the community:
   * ReadItYourself - add a clickable icon for ReadItYourself.
   * Wallabag - add a clickable icon for Wallabag.
 
-## Developper API
+## Developer API
 
 ### What can I do with plugins?
 
