@@ -4,6 +4,7 @@
 
 Once your Shaarli instance is installed, the file `data/config.php` is generated:
 * it contains all settings, and can be edited to customize values
+* it defines which [plugins](Plugin-System) are enabled
 * its values override those defined in `index.php`
 
 ## File and directory permissions
@@ -30,6 +31,8 @@ On a Linux distribution:
 - if you have a domain / subdomain to serve Shaarli, [configure the server](Server-configuration) accordingly
 
 ## Example `data/config.php`
+See also [[Plugin System]].
+
 ```php
 <?php 
 // User login
@@ -59,6 +62,10 @@ $GLOBALS['disablesessionprotection'] = false;
 
 // Whether new links are private by default
 $GLOBALS['privateLinkByDefault'] = false;
+
+// Enabled plugins
+// Note: each plugin may provide further settings through its own "config.php"
+$GLOBALS['config']['ENABLED_PLUGINS'] = array('addlink_toolbar', 'qrcode');
 
 // Subdirectory where Shaarli stores its data files.
 // You can change it for better security.
