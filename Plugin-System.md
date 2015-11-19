@@ -2,7 +2,7 @@
 
 [**I am a user.** Plugin User Guide.](#plugin-user-guide)
 
-[**I am a developer.** Developer API.](#developper-api)
+[**I am a developer.** Developer API.](#developer-api)
 
 [**I am a template designer.** Guide for template designer.](#guide-for-template-designer)
 
