@@ -3,6 +3,7 @@
     - [[Download]]
     - [[Server requirements]]
     - [[Server configuration]]
+    - [[Shaarli installation]]
     - [[Shaarli configuration]]
 - [[Usage]]
     - [[Sharing button]] (bookmarklet)
