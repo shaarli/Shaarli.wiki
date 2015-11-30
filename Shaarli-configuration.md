@@ -141,3 +141,7 @@ $GLOBALS['config']['PUBSUBHUB_URL'] = '';
 $GLOBALS['config']['SHOW_ATOM'] = false;
 ?>
 ```
+
+## Additional configuration
+
+The playvideos plugin may require that you adapt your server's [Content Security Policy](https://github.com/shaarli/Shaarli/blob/master/plugins/playvideos/README.md#troubleshooting) configuration to work properly.
