@@ -8,7 +8,7 @@
 ### Supported versions
 Version | Status | Shaarli compatibility
 :---:|:---:|:---:
-7   | RC2 | planned
+7.0 | Supported | Unitary tests passing
 5.6 | Supported | :white_check_mark:
 5.5 | Supported | :white_check_mark:
 5.4 | EOL: 2015-09-14 | :white_check_mark:
@@ -16,12 +16,6 @@ Version | Status | Shaarli compatibility
 
 See also:
 - [Travis configuration](https://github.com/shaarli/Shaarli/blob/master/.travis.yml)
-
-PHP 7 information:
-- Latest announcement: [RC6](http://php.net/archive/2015.php#id2015-10-29-1) // 2015-10-29
-- [TODOLIST](https://wiki.php.net/todo/php70)
-- [Recent bugs](https://bugs.php.net/search.php?limit=30&order_by=id&direction=DESC&cmd=display&status=Open&bug_type=All&phpver=7.0)
-- [Git repository](http://git.php.net/?p=php-src.git;a=shortlog;h=refs/heads/PHP-7.0.0)
 
 ### Extensions
 Extension | Required? | Usage
