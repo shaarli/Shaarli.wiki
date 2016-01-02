@@ -1,14 +1,6 @@
-## DockerHub repository
-The images can be found in the [`shaarli/shaarli`](https://hub.docker.com/r/shaarli/shaarli/)
-repository.
-
-### Image tags
-Production:
-- `latest` (master)
-- `stable`
-
-Development:
-- `dev`
+- [Docker usage](#docker-usage)
+- [Get and run a Shaarli image](#get-and-run-a-shaarli-image)
+- [Resources](#resources)
 
 ## Docker usage
 ### Basics
@@ -74,8 +66,22 @@ Digest: sha256:c584131da2ac1948aa3e66468a4424b6aea2f33acba7cec0b631bdb56254c4fe
 Status: Downloaded newer image for debian:wheezy
 ```
 
-### Run!
-#### Get the Shaarli image
+## Get and run a Shaarli image
+### DockerHub repository
+The images can be found in the [`shaarli/shaarli`](https://hub.docker.com/r/shaarli/shaarli/)
+repository.
+
+### Available image tags
+- `latest`: master branch (tarball release)
+- `stable`: stable branch (tarball release)
+- `dev`: master branch (Git clone)
+
+All images rely on:
+- [Debian 8 Jessie](https://hub.docker.com/_/debian/)
+- [PHP5-FPM](http://php-fpm.org/)
+- [Nginx](http://nginx.org/)
+
+### Download from DockerHub
 ```bash
 $ docker pull shaarli/shaarli
 latest: Pulling from shaarli/shaarli
@@ -94,7 +100,7 @@ Digest: sha256:f836b4627b958b3f83f59c332f22f02fcd495ace3056f2be2c4912bd8704cc98
 Status: Downloaded newer image for shaarli/shaarli:latest
 ```
 
-#### Create and start a new container from the image
+### Create and start a new container from the image
 ```bash
 # map the host's :8000 port to the container's :80 port
 $ docker create -p 8000:80 shaarli/shaarli
@@ -110,7 +116,7 @@ CONTAINER ID  IMAGE            COMMAND               CREATED         STATUS     
 d40b7af693d6  shaarli/shaarli  /usr/bin/supervisor  15 seconds ago  Up 4 seconds  0.0.0.0:8000->80/tcp  backstabbing_galileo
 ```
 
-#### Stop and destroy a container
+### Stop and destroy a container
 ```bash
 $ docker stop backstabbing_galileo  # those docker guys are really rude to physicists!
 backstabbing_galileo
