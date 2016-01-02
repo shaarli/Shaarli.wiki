@@ -2,17 +2,17 @@
 The images can be found in the [`shaarli/shaarli`](https://hub.docker.com/r/shaarli/shaarli/)
 repository.
 
-## Tags
+### Image tags
 Production:
-- `latest`: Shaarli master
-- `stable`: Shaarli stable
+- `latest` (master)
+- `stable`
 
 Development:
 - `dev`
 
 ## Docker usage
 ### Basics
-Install [Docker](https://www.docker.com/), by following the instruction relevant
+Install [Docker](https://www.docker.com/), by following the instructions relevant
 to your OS / distribution, and start the service.
 
 #### Search an image on [DockerHub](https://hub.docker.com/)
@@ -148,8 +148,3 @@ CONTAINER ID  IMAGE            COMMAND               CREATED         STATUS     
 - [Using supervisord](https://docs.docker.com/articles/using_supervisord/)
 - [Nginx in the foreground](http://nginx.org/en/docs/ngx_core_module.html#daemon)
 - [supervisord](http://supervisord.org/)
-
-### Host configuration
-- [Server requirements](https://github.com/shaarli/Shaarli/wiki/Server-requirements)
-- [Server configuration](https://github.com/shaarli/Shaarli/wiki/Server-configuration)
-- [Shaarli configuration](https://github.com/shaarli/Shaarli/wiki/Shaarli-configuration)
