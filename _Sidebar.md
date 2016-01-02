@@ -5,6 +5,7 @@
     - [[Server configuration]]
     - [[Shaarli installation]]
     - [[Shaarli configuration]]
+- [[Docker]]
 - [[Usage]]
     - [[Sharing button]] (bookmarklet)
     - [[Firefox share]]
