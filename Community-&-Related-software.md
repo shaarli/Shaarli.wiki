@@ -14,6 +14,10 @@ _TODO: contact repos owners to see if they'd like to standardize their work with
 - [Shaarli.fr/my](https://www.shaarli.fr/my.php) - Unofficial, unsupported (old fork) hosted Shaarlis provider, courtesy of [DMeloni](https://github.com/DMeloni)
 - [Shaarli Community](http://shaarferme.etudiant-libre.fr.nf/index.php) - Unknown Shaarli hoster (unsupported, old fork)
 
+### Third party plugins
+
+ * [autosave](https://github.com/kalvn/shaarli-plugin-autosave) - periodically saves contents of the _Edit link/Save link_ dialog to your browser's LocalStorage to avoid data loss when typing a long entry.
+
 ### Themes
 See [[Theming]] for the list of community-contributed themes, and an installation guide.
 
