@@ -8,7 +8,7 @@ PHP settings are defined in:
     - `/etc/php/conf.d/xdebug.ini`
 
 ### Locate .ini files
-Console environment:
+#### Console environment
 ```bash
 $ php --ini
 Configuration File (php.ini) Path: /etc/php
@@ -17,7 +17,7 @@ Scan for additional .ini files in: /etc/php/conf.d
 Additional .ini files parsed:      /etc/php/conf.d/xdebug.ini
 ```
 
-Server environment:
+#### Server environment
 - create a `phpinfo.php` script located in a path supported by the web server, e.g.
     - Apache (with user dirs enabled): `/home/myself/public_html/phpinfo.php`
     - `/var/www/test/phpinfo.php`
@@ -25,9 +25,7 @@ Server environment:
 - access the script from a web browser
 - look at the _Loaded Configuration File_ and _Scan this dir for additional .ini files_ entries
 ```php
-<?php
-phpinfo();
-?>
+<?php phpinfo(); ?>
 ```
 
 ## fail2ban
