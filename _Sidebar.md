@@ -3,6 +3,7 @@
     - [[Download]]
     - [[Server requirements]]
     - [[Server configuration]]
+    - [[Server security]]
     - [[Shaarli installation]]
     - [[Shaarli configuration]]
 - [[Docker]]
