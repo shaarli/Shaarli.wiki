@@ -2,13 +2,14 @@
 ### Release information
 - [PHP: Supported versions](http://php.net/supported-versions.php)
 - [PHP: Unsupported versions](http://php.net/eol.php) _(EOL - End Of Life)_
+- [PHP 7 Changelog](http://php.net/ChangeLog-7.php)
 - [PHP 5 Changelog](http://php.net/ChangeLog-5.php)
 - [PHP: Bugs](https://bugs.php.net/)
 
 ### Supported versions
 Version | Status | Shaarli compatibility
 :---:|:---:|:---:
-7.0 | Supported | Unitary tests passing
+7.0 | Supported | :white_check_mark:
 5.6 | Supported | :white_check_mark:
 5.5 | Supported | :white_check_mark:
 5.4 | EOL: 2015-09-14 | :white_check_mark:
