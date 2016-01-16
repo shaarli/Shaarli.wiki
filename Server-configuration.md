@@ -1,8 +1,8 @@
 *Example virtual host configurations for popular web servers*
 
 - [Apache](#apache)
-- [LightHttpd](#lighthttpd) (empty)
 - [Nginx](#nginx)
+- [fail2ban](#fail2ban) (optional)
 
 ## Prerequisites
 ### Shaarli
@@ -333,4 +333,21 @@ http {
         include php.conf;
     }
 }
+```
+
+## fail2ban
+`fail2ban` is an intrusion prevention framework that reads server (Apache, SSH, etc.) and uses `iptables` profiles to block brute-force attempts:
+- [Official website](http://www.fail2ban.org/wiki/index.php/Main_Page)
+- [Source code](https://github.com/fail2ban/fail2ban)
+
+### Read Shaarli logs to ban IPs
+`/etc/fail2ban/filter.d/shaarli-auth.conf`
+
+```ini
+# Fail2Ban configuration file for shaarli application authentication
+[INCLUDES]
+before = common.conf
+[Definition]
+failregex = \s-\s<HOST>\s-\sLogin failed for user.*$
+ignoreregex = 
 ```
