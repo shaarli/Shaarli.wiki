@@ -95,23 +95,6 @@ Use `demo_plugin` as a functional example. It covers most of the plugin system f
 
 If it's still not working, please [open an issue](https://github.com/shaarli/Shaarli/issues/new).
 
-### Plugin administration
-
-Your theme must include a plugin administration page: `pluginsadmin.html`.
-
-> Note: repo's template link needs to be added when the PR is merged.
-Use the default one as an example.
-
-Aside from classic RainTPL loops, plugins order is handle by JavaScript. You can just include `plugin_admin.js`, only if:
-
-  * you're using a table.
-  * you call orderUp() and orderUp() onclick on arrows.
-  * you add data-line and data-order to your rows.
-
-Otherwise, you can use your own JS as long as this field is send by the form:
-
-<input type="hidden" name="order_{$key}" value="{$counter}">
-
 ### Hooks
 
 | Hooks         | Description   |
@@ -381,6 +364,23 @@ Allow to alter the link being saved in the datastore.
   * tags
 
 ## Guide for template designer
+
+### Plugin administration
+
+Your theme must include a plugin administration page: `pluginsadmin.html`.
+
+> Note: repo's template link needs to be added when the PR is merged.
+Use the default one as an example.
+
+Aside from classic RainTPL loops, plugins order is handle by JavaScript. You can just include `plugin_admin.js`, only if:
+
+  * you're using a table.
+  * you call orderUp() and orderUp() onclick on arrows.
+  * you add data-line and data-order to your rows.
+
+Otherwise, you can use your own JS as long as this field is send by the form:
+
+<input type="hidden" name="order_{$key}" value="{$counter}">
 
 ### Placeholder system
 
