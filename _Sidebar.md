@@ -6,6 +6,7 @@
     - [[Server security]]
     - [[Shaarli installation]]
     - [[Shaarli configuration]]
+    - [[Plugin installation & configuration]]
 - [[Docker]]
 - [[Usage]]
     - [[Sharing button]] (bookmarklet)
