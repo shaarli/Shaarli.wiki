@@ -11,6 +11,7 @@
 - [[Plugin list]]
 - [[Usage]]
     - [[Sharing button]] (bookmarklet)
+    - [[Browsing and Searching]]
     - [[Firefox share]]
     - [[RSS feeds]]
 - How To
