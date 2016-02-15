@@ -38,7 +38,7 @@ Example configuration:
 - allow 3 login attempts per IP address
 - after 3 failures, permanently ban the corresponding IP adddress
 
-`/etc/fail2ban/jail.conf`
+`/etc/fail2ban/jail.local`
 ```ini
 [shaarli-auth]
 enabled  = true
