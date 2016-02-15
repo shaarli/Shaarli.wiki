@@ -2,6 +2,8 @@
 
 Status: DRAFT
 
+![](http://pix.toile-libre.org/upload/original/1455571378.png)
+
 ## Plain text search
 
 Use the `Search text` field to search in _any_ of the fields of all links (Title, URL, Description...)
