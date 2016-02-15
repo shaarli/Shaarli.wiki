@@ -18,3 +18,7 @@ Use the `-` operator before a tag (example `-uninteresting`) to prevent entries 
 ## Filtering RSS feeds/Picture wall
 
 RSS feeds can also be restricted to only return items matching a text/tag search: see [[RSS feeds]].
+
+## Hidden tags
+
+Tags starting with a dot `.` (example `.secret`) are private. They can only be seen and searched when logged in.
