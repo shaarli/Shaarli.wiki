@@ -53,3 +53,5 @@ echo "[info] list of accounts: $accounts"
 echo "[info] contents of $shaarli_base_dir:"
 tree -a -L 1 "$shaarli_base_dir"
 ```
+
+This script just serves as an example. More precise or complex (applying custom configuration, etc) automation is possible using configuration management software like [Ansible](https://www.ansible.com/)
