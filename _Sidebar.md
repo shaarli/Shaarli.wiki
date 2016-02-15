@@ -10,7 +10,7 @@
 - [[Docker]]
 - [[Plugin list]]
 - [[Usage]]
-    - [[Sharing button (bookmarklet)]]
+    - [[Sharing button]] (bookmarklet)
     - [[Firefox share]]
     - [[RSS feeds]]
 - How To
