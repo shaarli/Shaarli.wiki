@@ -14,3 +14,7 @@ Alternatively you can use the `Tag cloud` to discover all tags and click on any 
 ### Exclude results from search
 
 Use the `-` operator before a tag (example `-uninteresting`) to prevent entries tagged `uninteresting` from showing up in the search results.
+
+## Filtering RSS feeds/Picture wall
+
+RSS feeds can also be restricted to only return items matching a text/tag search: see [[RSS feeds]].
