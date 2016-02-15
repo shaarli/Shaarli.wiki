@@ -4,11 +4,12 @@ Status: DRAFT
 
 ## Plain text search
 
-Use the plain text search field to search in _any_ of the fields of all links (Title, URL, Description...)
+Use the `Search text` field to search in _any_ of the fields of all links (Title, URL, Description...)
 
 ## Tags search
 
-Use the Tags filtering field to restrict displayed links to entries tagged with one or multiple tags (use space to separate tags)
+Use the `Filter by tags` field to restrict displayed links to entries tagged with one or multiple tags (use space to separate tags).  
+Alternatively you can use the `Tag cloud` to discover all tags and click on any of them to display related links.
 
 ### Exclude results from search
 
