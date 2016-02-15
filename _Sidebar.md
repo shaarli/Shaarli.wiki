@@ -16,6 +16,7 @@
 - How To
     - [[Backup, restore, import and export]]
     - [[Copy an existing installation over SSH and serve it locally]]
+    - [[Create and serve multiple Shaarlis (farm)]]
     - [[Download CSS styles from an OPML list]]
     - [[Datastore hacks]]
 - [[Troubleshooting]]
