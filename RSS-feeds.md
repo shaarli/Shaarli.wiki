@@ -10,5 +10,7 @@ For example, if you want to subscribe only to links tagged `photography`:
 - You can also build the URLs manually: 
     - `https://my.shaarli.domain/?do=rss&searchtags=nature`
     - `https://my.shaarli.domain/links/?do=picwall&searchterm=poney`
+- You can use `permalinks` in the feed URL to get permalink to Shaares instead of direct link to shaared URL.
+    - E.G. `https://my.shaarli.domain/?permalinks`
 
 ![](images/rss-filter-1.png) ![](images/rss-filter-2.png)
