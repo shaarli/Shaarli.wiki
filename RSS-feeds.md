@@ -11,6 +11,9 @@ For example, if you want to subscribe only to links tagged `photography`:
     - `https://my.shaarli.domain/?do=rss&searchtags=nature`
     - `https://my.shaarli.domain/links/?do=picwall&searchterm=poney`
 - You can use `permalinks` in the feed URL to get permalink to Shaares instead of direct link to shaared URL.
-    - E.G. `https://my.shaarli.domain/?permalinks`
+    - E.G. `https://my.shaarli.domain/?do=atom&permalinks`.
+- You can use `nb` parameter in the feed URL to specify the number of Shaares you want in a feed (default if not specified: `50`). The keyword `all` is available if you want everything.
+    - `https://my.shaarli.domain/?do=atom&permalinks&nb=42`
+    - `https://my.shaarli.domain/?do=atom&permalinks&nb=all`
 
 ![](images/rss-filter-1.png) ![](images/rss-filter-2.png)
