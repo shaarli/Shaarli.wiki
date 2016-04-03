@@ -16,6 +16,7 @@
     - [[RSS feeds]]
 - How To
     - [[Backup, restore, import and export]]
+    - [[Upgrade from original sebsauvage/Shaarli]]
     - [[Copy an existing installation over SSH and serve it locally]]
     - [[Create and serve multiple Shaarlis (farm)]]
     - [[Download CSS styles from an OPML list]]
