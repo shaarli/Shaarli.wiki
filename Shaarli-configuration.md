@@ -139,6 +139,9 @@ $GLOBALS['config']['PUBSUBHUB_URL'] = '';
 // Show an ATOM Feed button next to the Subscribe (RSS) button.
 // ATOM feeds are available at the address ?do=atom regardless of this option.
 $GLOBALS['config']['SHOW_ATOM'] = false;
+
+// Set this to true if the redirector requires encoded URL, false otherwise.
+$GLOBALS['config']['REDIRECTOR_URLENCODE'] = true;
 ?>
 ```
 
