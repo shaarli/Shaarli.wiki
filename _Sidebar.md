@@ -28,6 +28,7 @@
     - [[Directory structure]]
     - [[3rd party libraries]]
     - [[Plugin System]]
+    - [[Release Shaarli]]
     - [[Security]]
     - [[Static analysis]]
     - [[Theming]]
