@@ -57,6 +57,8 @@ $GLOBALS['config']['ENABLED_PLUGINS'] = array(
 
 ### Plugin usage
 
+#### Official plugins
+
 Usage of each plugin is documented in it's README file:
 
  * `addlink-toolbar`: Adds the addlink input on the linklist page
