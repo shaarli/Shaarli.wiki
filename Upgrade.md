@@ -116,6 +116,9 @@ Writing objects: 100% (3317/3317), done.
 Total 3317 (delta 2050), reused 3301 (delta 2034)
 ```
 
+#### Step 3: configuration
+After migrating, access to your fresh Shaarli installation from a web browser; the configuration will then be automatically updated, and new settings added to `data/config.php` (see [[Shaarli configuration]] for more details).
+
 ## Upgrading from release archives
 ### Updating a community Shaarli
 
