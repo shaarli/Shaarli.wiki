@@ -12,6 +12,17 @@ It is recommended to backup this repository _before_ starting updating/upgrading
 - users with SSH access: copy or archive the directory to a temporary location
 - users with FTP access: download a local copy of your Shaarli installation using your favourite client
 
+## Upgrading from release archives
+All tagged revisions can be downloaded as tarballs or ZIP archives from the [releases](https://github.com/shaarli/Shaarli/releases) page.
+
+Alternatively, we recommend using the releases from the `stable` branch, which are available as:
+- gzipped tarball - https://github.com/shaarli/Shaarli/archive/stable.tar.gz
+- ZIP archive - https://github.com/shaarli/Shaarli/archive/stable.zip
+
+Once downloaded, extract the archive locally and update your remote installation (e.g. via FTP) -be sure you keep the contents of the `data` directory!
+
+After upgrading, access your fresh Shaarli installation from a web browser; the configuration will then be automatically updated, and new settings added to `data/config.php` (see [[Shaarli configuration]] for more details).
+
 ## Upgrading with Git
 ### Updating a community Shaarli
 If you have installed Shaarli from the [community Git repository](Download#clone-with-git-recommended), simply [pull new changes](https://www.git-scm.com/docs/git-pull) from your local clone:
@@ -75,8 +86,6 @@ remote: Total 3015 (delta 446), reused 457 (delta 446), pack-reused 2550
 Receiving objects: 100% (3015/3015), 2.59 MiB | 918.00 KiB/s, done.
 Resolving deltas: 100% (1899/1899), completed with 48 local objects.
 From https://github.com/shaarli/Shaarli
- * [new branch]      ff-share-description -> origin/ff-share-description
- * [new branch]      legacy     -> origin/legacy
  * [new branch]      master     -> origin/master
  * [new branch]      stable     -> origin/stable
 [...]
@@ -113,13 +122,8 @@ Counting objects: 3317, done.
 Delta compression using up to 8 threads.
 Compressing objects: 100% (1237/1237), done.
 Writing objects: 100% (3317/3317), done.
-Total 3317 (delta 2050), reused 3301 (delta 2034)
+Total 3317 (delta 2050), reused 3301 (delta 2034)to
 ```
 
 #### Step 3: configuration
-After migrating, access to your fresh Shaarli installation from a web browser; the configuration will then be automatically updated, and new settings added to `data/config.php` (see [[Shaarli configuration]] for more details).
-
-## Upgrading from release archives
-### Updating a community Shaarli
-
-### Upgrading from Sebsauvage's repository
+After migrating, access your fresh Shaarli installation from a web browser; the configuration will then be automatically updated, and new settings added to `data/config.php` (see [[Shaarli configuration]] for more details).
