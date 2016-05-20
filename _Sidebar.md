@@ -1,7 +1,7 @@
 - [[Home]]
 - Setup
     - [[Download]]
-    - [[Upgrade]]
+    - [[Upgrade and migration]]
     - [[Server requirements]]
     - [[Server configuration]]
     - [[Server security]]
