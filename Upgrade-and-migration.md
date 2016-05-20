@@ -12,10 +12,19 @@ It is recommended to backup this repository _before_ starting updating/upgrading
 - users with SSH access: copy or archive the directory to a temporary location
 - users with FTP access: download a local copy of your Shaarli installation using your favourite client
 
+### Migrating data from a previous installation
+As all user data is kept under `data`, this is the only directory you need to worry about when migrating to a new installation, which corresponds to the following steps:
+
+- backup the `data` directory
+- install or update Shaarli:
+    - fresh installation - see [[Download]]
+    - update - see the following sections
+- check or restore the `data directory`
+
 ## Upgrading from release archives
 All tagged revisions can be downloaded as tarballs or ZIP archives from the [releases](https://github.com/shaarli/Shaarli/releases) page.
 
-Alternatively, we recommend using the releases from the `stable` branch, which are available as:
+We _recommend_ using the releases from the `stable` branch, which are available as:
 - gzipped tarball - https://github.com/shaarli/Shaarli/archive/stable.tar.gz
 - ZIP archive - https://github.com/shaarli/Shaarli/archive/stable.zip
 
