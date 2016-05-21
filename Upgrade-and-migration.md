@@ -19,7 +19,7 @@ As all user data is kept under `data`, this is the only directory you need to wo
 - install or update Shaarli:
     - fresh installation - see [[Download]]
     - update - see the following sections
-- check or restore the `data directory`
+- check or restore the `data` directory
 
 ## Upgrading from release archives
 All tagged revisions can be downloaded as tarballs or ZIP archives from the [releases](https://github.com/shaarli/Shaarli/releases) page.
