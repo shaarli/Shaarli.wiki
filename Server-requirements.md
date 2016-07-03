@@ -11,7 +11,7 @@ Version | Status | Shaarli compatibility
 :---:|:---:|:---:
 7.0 | Supported | :white_check_mark:
 5.6 | Supported | :white_check_mark:
-5.5 | Supported | :white_check_mark:
+5.5 | EOL: 2016-07-10 | :white_check_mark:
 5.4 | EOL: 2015-09-14 | :white_check_mark:
 5.3 | EOL: 2014-08-14 | :white_check_mark:
 
@@ -23,5 +23,5 @@ Extension | Required? | Usage
 ---|:---:|---
 [`openssl`](http://php.net/manual/en/book.openssl.php) | All | OpenSSL, HTTPS
 [`php-mbstring`](http://php.net/manual/en/book.mbstring.php) | CentOS, Fedora, RHEL, Windows | multibyte (Unicode) string support
-[`php-gd`](http://php.net/manual/en/book.image.php) | - | thumbnail resizing
-[`php-intl`](http://php.net/manual/fr/book.intl.php) | Optional | Tag cloud intelligent sorting (eg. `e->è->f`)
+[`php-gd`](http://php.net/manual/en/book.image.php) | optional | thumbnail resizing
+[`php-intl`](http://php.net/manual/fr/book.intl.php) | optional | Localized text sorting (e.g. `e->è->f`)
