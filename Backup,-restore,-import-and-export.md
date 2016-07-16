@@ -1,3 +1,11 @@
+ * [Backup and restore the datastore file](#backup-and-restore-the-datastore-file)
+ * [Export links as...](#export-links-as)
+ * [Import links from...](#import-links-from)
+ * [Import Shaarli links to Firefox](#import-shaarli-links-to-firefox)
+
+
+----------------------
+
 ## Backup and restore the datastore file
 
 Backup the file `data/datastore.php` (by FTP or SSH). Restore by putting the file back in place.
