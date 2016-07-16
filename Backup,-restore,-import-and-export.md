@@ -54,4 +54,3 @@ You may be interested in these Firefox addons to manage links imported from Shaa
 
  * [Bookmark Deduplicator](https://addons.mozilla.org/en-US/firefox/addon/bookmark-deduplicator/) - provides an easy way to deduplicate your bookmarks
  * [TagSieve](https://addons.mozilla.org/en-US/firefox/addon/tagsieve/) - browse your bookmarks by their tags
- * [TagSieve](https://addons.mozilla.org/en-US/firefox/addon/tagsieve/)
