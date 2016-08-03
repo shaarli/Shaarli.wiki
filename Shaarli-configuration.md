@@ -199,7 +199,7 @@ It might be useful if your IP adress often changes.
         "WALLABAG_URL": "http://demo.wallabag.org",
         "WALLABAG_VERSION": "1"
     }
-}
+} ?>
 ```
 
 ## Additional configuration
