@@ -62,7 +62,7 @@ See also [Plugin System](Plugin-System.html).
 It might be useful if your IP adress often changes.  
 **ban_after**: Failed login attempts before being IP banned.  
 **ban_duration**: IP ban duration in seconds.  
-**open_shaarli**: Anyone can add a new link while logged out if enabled. 
+**open_shaarli**: Anyone can add a new link while logged out if enabled.  
 **trusted_proxies**: List of trusted IP which won't be banned after failed login attemps. Useful if Shaarli is behind a reverse proxy. 
 
 ### Resources
