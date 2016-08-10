@@ -26,5 +26,13 @@ _Use at your own risk!_
 
 To get the latest changes:
 ```bash
+# clone the repository
 $ git clone https://github.com/shaarli/Shaarli.git shaarli
+
+# update an existing repository
+$ cd path/to/shaarli
+$ git pull
+
+# install/update third-party dependencies
+$ composer update --no-dev
 ```
