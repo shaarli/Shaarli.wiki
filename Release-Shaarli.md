@@ -10,7 +10,7 @@ This guide assumes that you have:
     - `origin` pointing to your GitHub fork
     - `upstream` pointing to the main Shaarli repository
 - maintainer permissions on the main Shaarli repository (to push the signed tag)
-- [Pandoc](http://pandoc.org/) needs to be installed.
+- [Composer](https://getcomposer.org/) and [Pandoc](http://pandoc.org/) need to be installed
 
 ## Increment the version code, create and push a signed tag
 ### Bump Shaarli's version
