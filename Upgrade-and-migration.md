@@ -50,6 +50,17 @@ Fast-forward
  3 files changed, 3 insertions(+), 1 deletion(-)
 ```
 
+Shaarli >= `v0.8.x`: install/update third-party PHP dependencies using [Composer](https://getcomposer.org/):
+
+```bash
+$ composer update --no-dev
+
+Loading composer repositories with package information
+Updating dependencies
+  - Installing shaarli/netscape-bookmark-parser (v1.0.1)
+    Downloading: 100%
+```
+
 ### Migrating and upgrading from Sebsauvage's repository
 If you have installed Shaarli from [Sebsauvage's original Git repository](https://github.com/sebsauvage/Shaarli), you can use [Git remotes](https://git-scm.com/book/en/v2/Git-Basics-Working-with-Remotes) to update your working copy.
 
@@ -112,6 +123,17 @@ Switched to a new branch 'stable'
 $ git branch -vv
   master 029f75f [sebsauvage/master] Update README.md
 * stable 890afc3 [origin/stable] Merge pull request #509 from ArthurHoaro/v0.6.5
+```
+
+Shaarli >= `v0.8.x`: install/update third-party PHP dependencies using [Composer](https://getcomposer.org/):
+
+```bash
+$ composer update --no-dev
+
+Loading composer repositories with package information
+Updating dependencies
+  - Installing shaarli/netscape-bookmark-parser (v1.0.1)
+    Downloading: 100%
 ```
 
 Optionally, you can delete information related to the legacy version:
