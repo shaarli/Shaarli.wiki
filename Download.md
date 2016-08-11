@@ -1,13 +1,14 @@
-## Get Shaarli!
-### Latest stable revision
-This revision has been [released](https://github.com/shaarli/Shaarli/releases) and tested.
+# Get Shaarli!
 
-#### Clone with Git (recommended)
-```bash
-$ git clone https://github.com/shaarli/Shaarli.git -b stable shaarli
-```
+## Latest release (recommended)
 
-#### Download as an archive
+Get the latest changes [released](https://github.com/shaarli/Shaarli/releases) and tested by Shaarli contributors.
+
+## Stable version
+
+The stable version has been experienced by Shaarli users, and will receive security updates.
+
+### Download as an archive
 ```bash
 $ wget https://github.com/shaarli/Shaarli/archive/stable.zip
 $ unzip stable.zip
@@ -21,12 +22,19 @@ $ tar xvf stable.tar.gz
 $ mv Shaarli-stable shaarli
 ```
 
-### Development (mainline)
+### Clone with Git 
+```bash
+$ git clone https://github.com/shaarli/Shaarli.git -b stable shaarli
+# install/update third-party dependencies
+$ composer update --no-dev
+```
+
+## Development version (mainline)
 _Use at your own risk!_
 
 To get the latest changes:
 ```bash
-# clone the repository
+# clone the repository  
 $ git clone https://github.com/shaarli/Shaarli.git shaarli
 
 # update an existing repository
