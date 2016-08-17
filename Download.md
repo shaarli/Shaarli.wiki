@@ -23,6 +23,9 @@ $ mv Shaarli-stable shaarli
 ```
 
 ### Clone with Git 
+
+[Composer](https://getcomposer.org/) is required to build a functional Shaarli installation when pulling from git.
+
 ```bash
 $ git clone https://github.com/shaarli/Shaarli.git -b stable shaarli
 # install/update third-party dependencies
