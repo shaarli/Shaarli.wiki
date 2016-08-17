@@ -1,6 +1,6 @@
 - [[Home]]
 - Setup
-    - [[Download]]
+    - [[Download and Installation]]
     - [[Upgrade and migration]]
     - [[Server requirements]]
     - [[Server configuration]]
