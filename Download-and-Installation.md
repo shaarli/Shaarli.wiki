@@ -15,6 +15,8 @@ The current latest released version is `v0.7.0`.
 
 ### Download as an archive
 
+As a .zip archive:
+
 ```bash
 $ wget https://github.com/shaarli/Shaarli/archive/v0.7.0.zip
 $ unzip Shaarli-v0.7.0.zip
@@ -27,13 +29,16 @@ The stable version has been experienced by Shaarli users, and will receive secur
 
 ### Download as an archive
 
+As a .zip archive:
+
 ```bash
 $ wget https://github.com/shaarli/Shaarli/archive/stable.zip
 $ unzip stable.zip
 $ mv Shaarli-stable /path/to/shaarli/
 ```
 
-Tarballs are also available:
+As a .tar.gz archive :
+
 ```bash
 $ wget https://github.com/shaarli/Shaarli/archive/stable.tar.gz
 $ tar xvf stable.tar.gz
