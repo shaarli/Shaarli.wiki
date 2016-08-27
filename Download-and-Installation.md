@@ -50,7 +50,7 @@ $ composer update --no-dev
 
 # Installation
 
-To install Shaarli, simply place the files in a directory under your webserver's Document Root (or directly at the document root). And make sure your server is properly configured.
+To install Shaarli, simply place the files in a directory under your webserver's Document Root (or directly at the document root). Make sure your [server](Server-requirements) is properly [configured](Server-configuration).
 
 Once Shaarli is downloaded and files have been placed at the correct location, open it this location your favorite browser.
 
