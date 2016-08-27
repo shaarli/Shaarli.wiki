@@ -2,9 +2,9 @@
 
 To install Shaarli, simply place the files in a directory under your webserver's Document Root (or directly at the document root). Make sure your [server](Server-requirements) is properly [configured](Server-configuration).
 
---------------------------------------------------------
-
 Several releases are available:
+
+--------------------------------------------------------
 
 ## Latest release (recommended)
 
