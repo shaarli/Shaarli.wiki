@@ -2,9 +2,24 @@
 
 To install Shaarli, simply place the files in a directory under your webserver's Document Root (or directly at the document root). Make sure your [server](Server-requirements) is properly [configured](Server-configuration).
 
+
+-------------------------
+
+Several releases are available:
+
 ## Latest release (recommended)
 
-Get the latest changes [released](https://github.com/shaarli/Shaarli/releases) and tested by Shaarli contributors.
+Get the latest released version from the [releases](https://github.com/shaarli/Shaarli/releases) page.
+
+The current latest released version is `v0.7.0`.
+
+### Download as an archive
+
+```bash
+$ wget https://github.com/shaarli/Shaarli/archive/v0.7.0.zip
+$ unzip Shaarli-v0.7.0.zip
+$ mv Shaarli-v0.7.0 /path/to/shaarli/
+```
 
 ## Stable version
 
