@@ -1,5 +1,7 @@
 # Get Shaarli!
 
+To install Shaarli, simply place the files in a directory under your webserver's Document Root (or directly at the document root). Make sure your [server](Server-requirements) is properly [configured](Server-configuration).
+
 ## Latest release (recommended)
 
 Get the latest changes [released](https://github.com/shaarli/Shaarli/releases) and tested by Shaarli contributors.
@@ -9,17 +11,18 @@ Get the latest changes [released](https://github.com/shaarli/Shaarli/releases) a
 The stable version has been experienced by Shaarli users, and will receive security updates.
 
 ### Download as an archive
+
 ```bash
 $ wget https://github.com/shaarli/Shaarli/archive/stable.zip
 $ unzip stable.zip
-$ mv Shaarli-stable shaarli
+$ mv Shaarli-stable /path/to/shaarli/
 ```
 
 Tarballs are also available:
 ```bash
 $ wget https://github.com/shaarli/Shaarli/archive/stable.tar.gz
 $ tar xvf stable.tar.gz
-$ mv Shaarli-stable shaarli
+$ mv Shaarli-stable /path/to/shaarli/
 ```
 
 ### Clone with Git 
@@ -27,33 +30,35 @@ $ mv Shaarli-stable shaarli
 [Composer](https://getcomposer.org/) is required to build a functional Shaarli installation when pulling from git.
 
 ```bash
-$ git clone https://github.com/shaarli/Shaarli.git -b stable shaarli
+$ git clone https://github.com/shaarli/Shaarli.git -b stable /path/to/shaarli/
 # install/update third-party dependencies
+$ cd /path/to/shaarli/
 $ composer update --no-dev
 ```
 
 ## Development version (mainline)
+
 _Use at your own risk!_
 
-To get the latest changes:
+To get the latest changes from the `master` branch:
+
 ```bash
 # clone the repository  
-$ git clone https://github.com/shaarli/Shaarli.git shaarli
-
-# update an existing repository
-$ cd path/to/shaarli
-$ git pull
-
+$ git clone https://github.com/shaarli/Shaarli.git master /path/to/shaarli/
 # install/update third-party dependencies
+$ cd /path/to/shaarli
 $ composer update --no-dev
 ```
 
-# Installation
-
-To install Shaarli, simply place the files in a directory under your webserver's Document Root (or directly at the document root). Make sure your [server](Server-requirements) is properly [configured](Server-configuration).
+## Installation
 
 Once Shaarli is downloaded and files have been placed at the correct location, open it this location your favorite browser.
 
 ![install screenshot](http://i.imgur.com/wuMpDSN.png)
 
 Setup your Shaarli installation, and it's ready to use!
+
+
+## Updating Shaarli
+
+See [Upgrade and Migration](Upgrade-and-migration)
