@@ -22,6 +22,12 @@ $ unzip Shaarli-v0.7.0.zip
 $ mv Shaarli-v0.7.0 /path/to/shaarli/
 ```
 
+
+|  !  |In most cases, download Shaarli from the [releases](https://github.com/shaarli/Shaarli/releases) page. Cloning using `git` or downloading Github branches as zip files requires additional steps (see below).|
+|-----|--------------------------|
+
+
+
 --------------------------------------------------------
 
 ## Stable version
