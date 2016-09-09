@@ -23,7 +23,8 @@ HTTP settings are available by browsing `about:config`, here are the available s
 
 `network.http.referer.spoofSource` - Referer spoofing (~faking)
 - false (default): real referer
-- true: spoof referer (use target URI as referer) - known to break some functionality in Shaarli
+- true: spoof referer (use target URI as referer)
+  - known to break some functionality in Shaarli
 
 `network.http.referer.trimmingPolicy` - trim the URI not to send a full Referer
 - 0 (default): send full URI
