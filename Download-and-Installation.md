@@ -7,9 +7,7 @@ Several releases are available:
 --------------------------------------------------------
 
 ## Latest release (recommended)
-
 ### Download as an archive
-
 Get the latest released version from the [releases](https://github.com/shaarli/Shaarli/releases) page.
 
 **Download our *shaarli-full* archive** to include dependencies.
@@ -19,9 +17,9 @@ The current latest released version is `v0.8.0`
 Or in command lines:
 
 ```bash
-$ cd /path/to/shaarli/
 $ wget https://github.com/shaarli/Shaarli/releases/download/v0.8.0/shaarli-v0.8.0-full.zip
 $ unzip shaarli-v0.8.0-full.zip
+$ mv Shaarli /path/to/shaarli/
 ```
 
 |  !  |In most cases, download Shaarli from the [releases](https://github.com/shaarli/Shaarli/releases) page. Cloning using `git` or downloading Github branches as zip files requires additional steps (see below).|
