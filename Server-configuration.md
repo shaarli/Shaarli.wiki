@@ -107,6 +107,10 @@ Shaarli use `.htaccess` Apache files to deny access to files that shouldn't be d
 
 **Warning**: If you use Apache 2.2 or lower, you need [mod_version](https://httpd.apache.org/docs/current/mod/mod_version.html) to be installed and enabled.
 
+### Url Rewriting
+
+Apache module `mod_rewrite` must be enabled to use the REST API.
+
 ## LightHttpd
 
 ## Nginx
