@@ -1,5 +1,3 @@
-> Note: Plugin current status - in development (not merged into master).
-
 [**I am a developer.** Developer API.](#developer-api)
 
 [**I am a template designer.** Guide for template designer.](#guide-for-template-designer)
