@@ -12,13 +12,13 @@ Get the latest released version from the [releases](https://github.com/shaarli/S
 
 **Download our *shaarli-full* archive** to include dependencies.
 
-The current latest released version is `v0.8.2`
+The current latest released version is `v0.8.3`
 
 Or in command lines:
 
 ```bash
-$ wget https://github.com/shaarli/Shaarli/releases/download/v0.8.2/shaarli-v0.8.2-full.zip
-$ unzip shaarli-v0.8.2-full.zip
+$ wget https://github.com/shaarli/Shaarli/releases/download/v0.8.3/shaarli-v0.8.3-full.zip
+$ unzip shaarli-v0.8.3-full.zip
 $ mv Shaarli /path/to/shaarli/
 ```
 
