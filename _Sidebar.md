@@ -27,6 +27,7 @@
     - [[3rd party libraries]]
     - [[Plugin System]]
     - [[Release Shaarli]]
+    - [[Versioning and Branches]]
     - [[Security]]
     - [[Static analysis]]
     - [[Theming]]
