@@ -9,9 +9,9 @@ Shaarli's appearance can be modified by adding CSS rules to:
 - Shaarli < `v0.9.0`: `inc/user.css`
 - Shaarli >= `v0.9.0`: `data/user.css`
 
-This file allows overriding rules defined in the main `inc/shaarli.css` (only add changed rules), or define a whole new theme.
+This file allows overriding rules defined in the template CSS files (only add changed rules), or define a whole new theme.
 
-**Note**: Do not edit `inc/shaarli.css`! Your changes would be overridden when updating Shaarli.
+**Note**: Do not edit `tpl/default/css/shaarli.css`! Your changes would be overridden when updating Shaarli.
 
 See also [[Download CSS styles from an OPML list]]
 
