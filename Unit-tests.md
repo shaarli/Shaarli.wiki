@@ -125,3 +125,19 @@ If Xdebug has been installed and activated, two coverage reports will be generat
 * a summary in the console
 * a detailed HTML report with metrics for tested code
  * to open it in a web browser: `firefox coverage/index.html &`
+
+### Executing specific tests
+
+Add a `@group WIP` annotation in a test class or method comment, and then :
+
+    vendor/bin/phpunit --group WIP tests/
+
+Exemple:
+
+```
+/**
+ * Netscape bookmark import
+ * @group WIP
+ */
+class BookmarkImportTest extends PHPUnit_Framework_TestCase
+```
