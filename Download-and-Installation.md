@@ -30,7 +30,7 @@ $ mv Shaarli /path/to/shaarli/
 ```
 mkdir -p /path/to/shaarli && cd /path/to/shaarli/
 git clone -b v0.8 https://github.com/shaarli/Shaarli.git .
-composer update --no-dev
+composer install --no-dev
 ```
 
 --------------------------------------------------------
@@ -65,7 +65,7 @@ $ mv Shaarli-stable /path/to/shaarli/
 $ git clone https://github.com/shaarli/Shaarli.git -b stable /path/to/shaarli/
 # install/update third-party dependencies
 $ cd /path/to/shaarli/
-$ composer update --no-dev
+$ composer install --no-dev
 ```
 
 --------------------------------------------------------
@@ -81,7 +81,7 @@ To get the latest changes from the `master` branch:
 $ git clone https://github.com/shaarli/Shaarli.git -b master /path/to/shaarli/
 # install/update third-party dependencies
 $ cd /path/to/shaarli
-$ composer update --no-dev
+$ composer install --no-dev
 ```
 
 --------------------------------------------------------
