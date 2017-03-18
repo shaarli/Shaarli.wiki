@@ -308,7 +308,7 @@ http {
 
         location /shaarli/ {
             # Slim - rewrite URLs
-            try_files $uri /index.php$is_args$args;
+            try_files $uri /shaarli/index.php$is_args$args;
 
             access_log  /var/log/nginx/shaarli.access.log;
             error_log   /var/log/nginx/shaarli.error.log;
