@@ -179,6 +179,7 @@ Try to delete it and refresh your page while being logged in.
 #### `updates.txt` doesn't exists or doesn't contain `updateMethodDatastoreIds`
 
   1. Create `data/updates.txt` if it doesn't exist.
-  2. Paste this string in the new file `;updateMethodRenameDashTags;`
+  2. Paste this string in the update file `;updateMethodRenameDashTags;`
   3. Login to Shaarli.
   4. Delete the update file.
+  5. Refresh.
