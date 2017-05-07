@@ -42,8 +42,8 @@ TBA
 ```
 
 
-## Increment the version code, create and push a signed tag
-### Bump Shaarli's version
+## Increment the version code, updated docs, create and push a signed tag
+### Generate documentation
 ```bash
 $ cd /path/to/shaarli
 
@@ -51,15 +51,12 @@ $ cd /path/to/shaarli
 $ git fetch upstream
 $ git checkout upstream/master -b v0.5.0
 
-# bump the version number
-$ vim index.php shaarli_version.php
-
 # rebuild the documentation from the wiki
 $ make htmldoc
 
 # commit the changes
-$ git add index.php shaarli_version.php doc
-$ git commit -s -m "Bump version to v0.5.0"
+$ git add doc
+$ git commit -s -m "Generate documentation for v0.5.0"
 
 # push the commit on your GitHub fork
 $ git push origin v0.5.0
@@ -68,12 +65,32 @@ $ git push origin v0.5.0
 ### Create and merge a Pull Request
 This one is pretty straightforward ;-)
 
-### Create and push a signed tag
-```bash
-# update your local copy
+### Bump Shaarli version to v0.x branch
+
+```
 $ git checkout master
 $ git fetch upstream
 $ git pull upstream master
+
+# IF the branch doesn't exists
+$ git checkout -b v0.5
+# OR if the branch already exists
+$ git checkout v0.5
+$ git rebase upstream/master
+
+# Bump shaarli version from dev to v0.5.0
+$ vim shaarli_version.php
+$ git add shaarli_version
+$ git commit -s -m "Bump Shaarli version to v0.5.0"
+$ git push upstream v0.5
+```
+
+### Create and push a signed tag
+```bash
+# update your local copy
+$ git checkout v0.5
+$ git fetch upstream
+$ git pull upstream v0.5
 
 # create a signed tag
 $ git tag -s -m "Release v0.5.0" v0.5.0
@@ -103,7 +120,7 @@ gpg: Good signature from "VirtualTam <virtualtam@flibidi.net>" [ultimate]
 
 ## Publish the GitHub release
 ### Update release badges
-Update `README.md` so version badges display and point to the newly released Shaarli version(s).
+Update `README.md` so version badges display and point to the newly released Shaarli version(s), in the `master` branch.
 
 ### Create a GitHub release from a Git tag
 From the previously drafted release:
@@ -119,7 +136,9 @@ Users with a shared hosting may have:
 - no possibility to run scripts
 
 To ease Shaarli installations, it is possible to generate and upload additional release archives,
-that will contain Shaarli code plus all required third-party libraries:
+that will contain Shaarli code plus all required third-party libraries.
+
+**From the `v0.5` branch:**
 
 ```bash
 $ make release_archive
@@ -130,3 +149,20 @@ This will create the following archives:
 - `shaarli-vX.Y.Z-full.zip`
 
 The archives need to be manually uploaded on the previously created GitHub release.
+
+### Update `stable` and `latest` branches
+
+```
+$ git checkout latest
+# latest release
+$ git merge v0.5.0
+# fix eventual conflicts
+$ make test
+$ git push upstream latest
+$ git checkout stable
+# latest previous major
+$ git merge v0.4.5 
+# fix eventual conflicts
+$ make test
+$ git push upstream stable
+```
