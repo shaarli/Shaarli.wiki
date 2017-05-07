@@ -13,6 +13,7 @@
     - [[Browsing and Searching]]
     - [[Firefox share]]
     - [[RSS feeds]]
+    - [[REST API]]
 - How To
     - [[Backup, restore, import and export]]
     - [[Copy an existing installation over SSH and serve it locally]]
