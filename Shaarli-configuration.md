@@ -64,6 +64,7 @@ It might be useful if your IP adress often changes.
 **ban_duration**: IP ban duration in seconds.  
 **open_shaarli**: Anyone can add a new link while logged out if enabled.  
 **trusted_proxies**: List of trusted IP which won't be banned after failed login attemps. Useful if Shaarli is behind a reverse proxy. 
+**allowed_protocols**: List of allowed protocols in shaare URLs or markdown-rendered descriptions. Useful if you want to store `javascript:` links (bookmarklets) in Shaarli (default: `['ftp', 'ftps', 'magnet']`).
 
 ### Resources
 
@@ -123,6 +124,11 @@ It might be useful if your IP adress often changes.
         "trusted_proxies": [
             "1.2.3.4",
             "5.6.7.8"
+        ],
+        "allowed_protocols": [
+            'ftp',
+            'ftps',
+            'magnet'
         ]
     },
     "resources": {
