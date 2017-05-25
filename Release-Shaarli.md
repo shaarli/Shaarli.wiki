@@ -78,7 +78,7 @@ $ git checkout -b v0.5
 $ git checkout v0.5
 $ git rebase upstream/master
 
-# Bump shaarli version from dev to v0.5.0
+# Bump shaarli version from dev to 0.5.0, **without the `v`**
 $ vim shaarli_version.php
 $ git add shaarli_version
 $ git commit -s -m "Bump Shaarli version to v0.5.0"
