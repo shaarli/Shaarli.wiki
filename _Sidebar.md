@@ -10,6 +10,7 @@
 - [[Docker]]
     - [[Docker 101]]
     - [[Shaarli images]]
+    - [[Reverse proxy configuration]]
 - [[Usage]]
     - [[Sharing button]] (bookmarklet)
     - [[Browsing and Searching]]
