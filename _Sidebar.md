@@ -8,6 +8,8 @@
     - [[Shaarli configuration]]
     - [[Plugins]]
 - [[Docker]]
+    - [[Docker 101]]
+    - [[Shaarli images]]
 - [[Usage]]
     - [[Sharing button]] (bookmarklet)
     - [[Browsing and Searching]]
