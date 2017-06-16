@@ -1,4 +1,4 @@
-# Usage
+# Features
 
 ### Main features
 Shaarli is intended:

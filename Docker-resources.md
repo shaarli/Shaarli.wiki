@@ -1,10 +1,5 @@
-# Docker
+# Docker resources
 
-- [[Docker 101]]
-- [[Shaarli images]]
-- [Resources](#resources)
-
-## Resources
 ### Docker
 - [Interactive Docker training portal](https://www.katacoda.com/courses/docker/) on [Katakoda](https://www.katacoda.com/)
 - [Where are Docker images stored?](http://blog.thoward37.me/articles/where-are-docker-images-stored/)

@@ -7,12 +7,14 @@
     - [[Server security]]
     - [[Shaarli configuration]]
     - [[Plugins]]
-- [[Docker]]
+- Docker
     - [[Docker 101]]
     - [[Shaarli images]]
     - [[Reverse proxy configuration]]
-- [[Usage]]
-    - [[Sharing button]] (bookmarklet)
+    - [[Docker resources]]
+- Usage
+    - [[Features]]
+    - [[Bookmarklet]]
     - [[Browsing and Searching]]
     - [[Firefox share]]
     - [[RSS feeds]]
@@ -24,7 +26,9 @@
     - [[Download CSS styles from an OPML list]]
     - [[Datastore hacks]]
 - [[Troubleshooting]]
-- [[Development]]
+- Development:
+    - [[Development guidelines]]
+    - [[Continuous integration tools]]
     - [[GnuPG signature]]
     - [[Coding guidelines]]
     - [[Directory structure]]
