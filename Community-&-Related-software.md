@@ -59,4 +59,3 @@ See [[Theming]] for the list of community-contributed themes, and an installatio
 - [Shaarli alternatives](http://alternativeto.net/software/shaarli/) (alternativeto.net)
 - [Bookie](https://github.com/bookieio/bookie) - Another self-hostable, free bookmark sharing software, written in Python
 - [Unmark](https://github.com/plainmade/unmark) - An open source todo app for bookmarks ([Homepage](https://unmark.it/))
-- [Wordpress bookmarks](https://wordpress.org/plugins/wp-bookmarks/)
