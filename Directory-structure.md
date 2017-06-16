@@ -1,3 +1,5 @@
+# Directory structure
+
 Here is the directory structure of Shaarli and the purpose of the different files:
 
 ```bash

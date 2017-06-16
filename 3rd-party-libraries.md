@@ -1,3 +1,5 @@
+# 3rd-party Libraries
+
 ## CSS
 - Yahoo UI [CSS Reset](http://yuilibrary.com/yui/docs/cssreset/)
     - resets default CSS properties for all HTML elements (overriding browsers' default values)

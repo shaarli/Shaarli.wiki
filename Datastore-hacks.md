@@ -1,3 +1,5 @@
+# Datastore hacks
+
 ### Decode datastore content
 To display the array representing the data saved in `data/datastore.php`, use the following snippet:
 

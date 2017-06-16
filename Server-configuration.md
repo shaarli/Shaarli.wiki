@@ -1,3 +1,5 @@
+# Server configuration
+
 *Example virtual host configurations for popular web servers*
 
 - [Apache](#apache)

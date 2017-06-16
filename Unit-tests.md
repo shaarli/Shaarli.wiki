@@ -1,3 +1,4 @@
+# Unit tests
 
 ### Setup your environment for tests
 The framework used is [PHPUnit](https://phpunit.de/); it can be installed with [Composer](https://getcomposer.org/), which is a dependency management tool.

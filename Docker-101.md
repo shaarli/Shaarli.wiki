@@ -1,3 +1,5 @@
+# Docker 101
+
 ## Basics
 Install [Docker](https://www.docker.com/), by following the instructions relevant
 to your OS / distribution, and start the service.

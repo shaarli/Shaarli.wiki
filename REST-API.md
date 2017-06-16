@@ -1,3 +1,5 @@
+# REST API
+
 ## Usage
 
 See the [REST API documentation](http://shaarli.github.io/api-documentation/).

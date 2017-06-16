@@ -1,3 +1,5 @@
+# Development
+
 ## Guidelines
 Please have a look at the following pages:
 - [Contributing to Shaarli](https://github.com/shaarli/Shaarli/tree/master/CONTRIBUTING.md)

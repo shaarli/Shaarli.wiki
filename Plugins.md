@@ -1,3 +1,5 @@
+# Plugins
+
 ## Plugin installation
 
 There is a bunch of plugins shipped with Shaarli, where there is nothing to do to install them.

@@ -1,3 +1,5 @@
+# Usage
+
 ### Main features
 Shaarli is intended:
  * to share, comment and save interesting links and news

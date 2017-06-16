@@ -1,3 +1,5 @@
+# Server Security
+
 ## php.ini
 PHP settings are defined in:
 - a main configuration file, usually found under `/etc/php5/php.ini`; some distributions provide different configuration environments, e.g.

@@ -1,4 +1,7 @@
+# Server requirements
+
 ## PHP
+
 ### Release information
 - [PHP: Supported versions](http://php.net/supported-versions.php)
 - [PHP: Unsupported versions](http://php.net/eol.php) _(EOL - End Of Life)_

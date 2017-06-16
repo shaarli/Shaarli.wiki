@@ -1,4 +1,7 @@
+# Shaarli images
+
 ## Get and run a Shaarli image
+
 ### DockerHub repository
 The images can be found in the [`shaarli/shaarli`](https://hub.docker.com/r/shaarli/shaarli/)
 repository.

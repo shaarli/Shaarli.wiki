@@ -1,3 +1,5 @@
+# Versioning and Branches
+
 [**WORK IN PROGRESS**]
 
 It's important to understand how Shaarli branches work, especially if you're maintaining a 3rd party tools for Shaarli (theme, plugin, etc.), to be sure stay compatible.

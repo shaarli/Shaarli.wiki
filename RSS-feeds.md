@@ -1,3 +1,5 @@
+# RSS feeds
+
 ### Feeds options
 
 Feeds are available in ATOM with `?do=atom` and RSS with `do=RSS`.
