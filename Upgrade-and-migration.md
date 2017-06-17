@@ -1,6 +1,5 @@
-# Upgrade adnd migration
-
 ## Preparation
+
 ### Note your current version
 
 If anything goes wrong, it's important for us to know which version you're upgrading from.  
@@ -21,6 +20,7 @@ It is recommended to backup this repository _before_ starting updating/upgrading
 - users with FTP access: download a local copy of your Shaarli installation using your favourite client
 
 ### Migrating data from a previous installation
+
 As all user data is kept under `data`, this is the only directory you need to worry about when migrating to a new installation, which corresponds to the following steps:
 
 - backup the `data` directory
@@ -30,6 +30,7 @@ As all user data is kept under `data`, this is the only directory you need to wo
 - check or restore the `data` directory
 
 ## Recommended : Upgrading from release archives
+
 All tagged revisions can be downloaded as tarballs or ZIP archives from the [releases](https://github.com/shaarli/Shaarli/releases) page.
 
 We recommend that you use the latest release tarball with the `-full` suffix. It contains the dependencies, please read [[Download and installation]] for `git` complete instructions.
@@ -39,7 +40,9 @@ Once downloaded, extract the archive locally and update your remote installation
 After upgrading, access your fresh Shaarli installation from a web browser; the configuration and data store will then be automatically updated, and new settings added to `data/config.json.php` (see [[Shaarli configuration]] for more details).
 
 ## Upgrading with Git
+
 ### Updating a community Shaarli
+
 If you have installed Shaarli from the [community Git repository](Download#clone-with-git-recommended), simply [pull new changes](https://www.git-scm.com/docs/git-pull) from your local clone:
 
 ```bash
@@ -68,6 +71,7 @@ Updating dependencies
 ```
 
 ### Migrating and upgrading from Sebsauvage's repository
+
 If you have installed Shaarli from [Sebsauvage's original Git repository](https://github.com/sebsauvage/Shaarli), you can use [Git remotes](https://git-scm.com/book/en/v2/Git-Basics-Working-with-Remotes) to update your working copy.
 
 The following guide assumes that:
@@ -80,6 +84,7 @@ The following guide assumes that:
     - no untracked files are present
 
 #### Step 0: show repository information
+
 ```bash
 $ cd /path/to/shaarli
 
@@ -97,6 +102,7 @@ nothing to commit, working directory clean
 ```
 
 #### Step 1: update Git remotes
+
 ```
 $ git remote rename origin sebsauvage
 $ git remote -v
@@ -163,6 +169,7 @@ Total 3317 (delta 2050), reused 3301 (delta 2034)to
 ```
 
 #### Step 3: configuration
+
 After migrating, access your fresh Shaarli installation from a web browser; the configuration will then be automatically updated, and new settings added to `data/config.php` (see [[Shaarli configuration]] for more details).
 
 ## Troubleshooting

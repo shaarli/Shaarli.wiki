@@ -1,10 +1,8 @@
-# Backup, restore, import and export
 
  * [Backup and restore the datastore file](#backup-and-restore-the-datastore-file)
  * [Export links as...](#export-links-as)
  * [Import links from...](#import-links-from)
  * [Import Shaarli links to Firefox](#import-shaarli-links-to-firefox)
-
 
 ----------------------
 
@@ -34,11 +32,9 @@ Example command:
 
 ## Import links from...
 
-
 ### Diigo
 
 If you export your bookmark from Diigo, make sure you use the Delicious export, not the Netscape export. (Their Netscape export is broken, and they don't seem to be interested in fixing it.)
-
 
 ### Mister Wong
 

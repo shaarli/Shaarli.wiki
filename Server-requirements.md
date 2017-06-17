@@ -1,5 +1,3 @@
-# Server requirements
-
 ## PHP
 
 ### Release information

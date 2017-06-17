@@ -1,5 +1,3 @@
-# Shaarli configuration
-
 ## Foreword
 
 **Do not edit configuration options in index.php! Your changes would be lost.** 

@@ -1,5 +1,3 @@
-# Release Shaarli
-
 See  [Git - Maintaining a project - Tagging your 
 releases](http://git-scm.com/book/en/v2/Distributed-Git-Maintaining-a-Project#Tagging-Your-Releases).
 

@@ -1,5 +1,3 @@
-# Firefox Share
-
 ### Add Shaarli as a sharing service to Firefox
 
  * Open your Shaarli and `Login`

@@ -1,6 +1,5 @@
-# Unit tests
-
 ### Setup your environment for tests
+
 The framework used is [PHPUnit](https://phpunit.de/); it can be installed with [Composer](https://getcomposer.org/), which is a dependency management tool.
 
 Regarding Composer, you can either use:
@@ -8,6 +7,7 @@ Regarding Composer, you can either use:
 * a local version, downloadable [here](https://getcomposer.org/download/)
 
 #### Sample usage
+
 ```bash
 # system-wide version
 $ composer install
@@ -20,12 +20,14 @@ $ php composer.phar update
 ```
 
 #### Install Shaarli dev dependencies
+
 ```bash
 $ cd /path/to/shaarli
 $ composer update
 ```
 
 #### Install and enable Xdebug to generate PHPUnit coverage reports
+
 For Debian-based distros:
 ```bash
 $ aptitude install php5-xdebug
@@ -41,6 +43,7 @@ zend_extension=xdebug.so
 ```
 
 #### Run unit tests
+
 Successful test suite:
 ```bash
 $ make test
@@ -111,6 +114,7 @@ Tests: 36, Assertions: 63, Errors: 1, Failures: 2.
 ```
 
 #### Test results and coverage
+
 By default, PHPUnit will run all suitable tests found under the `tests` directory.
 
 Each test has 3 possible outcomes:
@@ -128,6 +132,7 @@ If Xdebug has been installed and activated, two coverage reports will be generat
  * to open it in a web browser: `firefox coverage/index.html &`
 
 ### Executing specific tests
+
 Add a [`@group`](https://phpunit.de/manual/current/en/appendixes.annotations.html#appendixes.annotations.group) annotation in a test class or method comment:
 
 ```php

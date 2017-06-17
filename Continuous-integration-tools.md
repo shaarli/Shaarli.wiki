@@ -1,12 +1,10 @@
-# Continuous integration tools
-
-### Local development
+## Local development
 A [`Makefile`](https://github.com/shaarli/Shaarli/blob/master/Makefile) is available to perform project-related operations:
 - Documentation - generate a local HTML copy of the GitHub wiki
 - [[Static analysis]] - check that the code is compliant to PHP conventions
 - [[Unit tests]] - ensure there are no regressions introduced by new commits
 
-### Automatic builds
+## Automatic builds
 [Travis CI](http://docs.travis-ci.com/) is a Continuous Integration build server, that runs a build:
 - each time a commit is merged to the mainline (`master` branch)
 - each time a Pull Request is submitted or updated

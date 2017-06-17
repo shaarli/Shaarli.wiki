@@ -1,5 +1,3 @@
-# Shaarli wiki
-
 Welcome to the [Shaarli](https://github.com/shaarli/Shaarli/) wiki!
 
 Here you can find some info on how to use, configure, tweak and solve problems with your Shaarli.

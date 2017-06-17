@@ -1,12 +1,12 @@
-# Theming
-
 ## Foreword
+
 There are two ways of customizing how Shaarli looks:
 
 1. by using a custom CSS to override Shaarli's CSS
 2. by using a full theme that provides its own RainTPL templates, CSS and Javascript resources
 
 ## Custom CSS
+
 Shaarli's appearance can be modified by adding CSS rules to:
 - Shaarli < `v0.9.0`: `inc/user.css`
 - Shaarli >= `v0.9.0`: `data/user.css`
@@ -18,6 +18,7 @@ This file allows overriding rules defined in the template CSS files (only add ch
 See also [[Download CSS styles from an OPML list]]
 
 ## Themes
+
 _WARNING - This feature is currently being worked on and will be improved in the next releases. Experimental._
 
 Installation:
@@ -29,11 +30,14 @@ Installation:
     - Shaarli >= `v0.9.0`: select the theme through the _Tools_ page
 
 ## Community CSS & themes
+
 ### Custom CSS
+
 - [mrjovanovic/serious-theme-shaarli](https://github.com/mrjovanovic/serious-theme-shaarli) - A serious theme for Shaarli
 - [shaarli/shaarli-themes](https://github.com/shaarli/shaarli-themes)
 
 ### Themes
+
 - [AkibaTech/Shaarli Superhero Theme](https://github.com/AkibaTech/Shaarli---SuperHero-Theme) - A template/theme for Shaarli
 - [alexisju/albinomouse-template](https://github.com/alexisju/albinomouse-template) - A full template for Shaarli
 - [ArthurHoaro/shaarli-launch](https://github.com/ArthurHoaro/shaarli-launch) - Customizable Shaarli theme
@@ -43,10 +47,12 @@ Installation:
 - [ManufacturaInd/shaarli-2004licious-theme](https://github.com/ManufacturaInd/shaarli-2004licious-theme) - A template/theme as a humble homage to the early looks of the del.icio.us site
 
 ### Shaarli forks
+
 - [misterair/Limonade](https://github.com/misterair/limonade) - A fork of (legacy) Shaarli with a new template
 - [vivienhaese/shaarlitheme](https://github.com/vivienhaese/shaarlitheme) - A Shaarli fork meant to be run in an openshift instance
 
 ## Example installation: AlbinoMouse theme
+
 With the following configuration:
 - Apache 2 / PHP 5.6
 - user sites are enabled, e.g. `/home/user/public_html/somedir` is served as `http://localhost/~user/somedir`

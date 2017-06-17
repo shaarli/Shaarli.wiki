@@ -1,5 +1,3 @@
-# Shaarli images
-
 ## Get and run a Shaarli image
 
 ### DockerHub repository

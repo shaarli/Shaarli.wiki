@@ -1,5 +1,3 @@
-# Plugin System
-
 [**I am a developer.** Developer API.](#developer-api)
 
 [**I am a template designer.** Guide for template designer.](#guide-for-template-designer)

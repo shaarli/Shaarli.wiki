@@ -1,5 +1,3 @@
-# Sharing button
-
 ### Add the sharing button (_bookmarklet_) to your browser
 
  * Open your Shaarli and `Login`

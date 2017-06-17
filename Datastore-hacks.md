@@ -1,6 +1,5 @@
-# Datastore hacks
-
 ### Decode datastore content
+
 To display the array representing the data saved in `data/datastore.php`, use the following snippet:
 
 ```php
@@ -19,6 +18,7 @@ php -r 'print(json_encode(unserialize(gzinflate(base64_decode(preg_replace("!.*/
 ```
 
 ### Changing the timestamp for a link
+
 * Look for `<input type="hidden" name="lf_linkdate" value="{$link.linkdate}">` in `tpl/editlink.tpl` (line 14)
 * Replace `type="hidden"` with `type="text"` from this line
 * A new date/time field becomes available in the edit/new link dialog.
